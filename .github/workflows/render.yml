@@ -1,0 +1,122 @@
+name: Render Documentary
+
+on:
+  workflow_dispatch:
+    inputs:
+      size:
+        description: "Output resolution"
+        type: choice
+        options: ["1920x1080", "1280x720"]
+        default: "1920x1080"
+      chunks:
+        description: "Parallel runners (16-20 recommended for 18 min)"
+        type: string
+        default: "18"
+      captions:
+        description: "Burned-in caption style (or none)"
+        type: choice
+        options: ["highlighter", "clean", "paper", "redbar", "none"]
+        default: "highlighter"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Calculate time slices
+        id: calc
+        run: |
+          python3 - << 'EOF'
+          import json, os
+          dur = json.load(open("audio/timing.json"))["total_duration"]
+          n = max(1, min(20, int("${{ inputs.chunks }}")))
+          slices = []
+          for i in range(n):
+              t0 = round(dur * i / n, 3)
+              t1 = round(dur * (i + 1) / n, 3)
+              slices.append({"idx": f"{i:02d}", "t0": str(t0), "t1": str(t1)})
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(slices) + "\n")
+          EOF
+
+  render_chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        slice: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies and cinematic-film
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation
+          pip install -q skia-python numpy pillow scipy
+          git clone --depth 1 -q https://github.com/Moh4696/cinematic-skill.git /tmp/cinematic-skill
+          python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/get_fonts.py --project .
+      - name: Render chunk ${{ matrix.slice.idx }} (${{ matrix.slice.t0 }}s - ${{ matrix.slice.t1 }}s)
+        run: |
+          mkdir -p out
+          python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/render.py \
+            --project . \
+            --t0 ${{ matrix.slice.t0 }} \
+            --t1 ${{ matrix.slice.t1 }} \
+            --size ${{ inputs.size }} \
+            --workers 4 \
+            --out out/part_${{ matrix.slice.idx }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.slice.idx }}
+          path: out/part_${{ matrix.slice.idx }}.mp4
+          retention-days: 7
+
+  join:
+    needs: render_chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: out/parts
+          merge-multiple: true
+      - name: Join chunks and mux audio
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q skia-python numpy pillow
+          git clone --depth 1 -q https://github.com/Moh4696/cinematic-skill.git /tmp/cinematic-skill
+          python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/get_fonts.py --project .
+
+          ls -1 out/parts/part_*.mp4 | sort | sed "s|^|file '$(pwd)/|" | sed "s|$|'|" > out/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i out/concat.txt -c copy out/video_only.mp4
+          ffmpeg -y -v error -i out/video_only.mp4 -i audio/mix.m4a \
+            -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart out/final_clean.mp4
+
+          python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/burn_captions.py \
+            --project . --srt-only --out out/captions.srt
+
+          if [ "${{ inputs.captions }}" != "none" ]; then
+            python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/burn_captions.py \
+              --project . --video out/final_clean.mp4 --audio audio/mix.m4a \
+              --style ${{ inputs.captions }} --workers 4 --out out/final_captioned.mp4
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-documentary
+          path: |
+            out/final_clean.mp4
+            out/final_captioned.mp4
+            out/captions.srt
+          if-no-files-found: warn
+          retention-days: 14
