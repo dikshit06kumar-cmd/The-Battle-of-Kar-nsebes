@@ -1,0 +1,80 @@
+name: Render 2min Preview
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: calc
+        run: |
+          python3 - << 'EOF'
+          import json, os
+          dur = json.load(open("audio/timing.json"))["total_duration"]
+          n = 6
+          slices = [{"idx": f"{i:02d}", "t0": str(round(dur*i/n, 3)), "t1": str(round(dur*(i+1)/n, 3))} for i in range(n)]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(slices) + "\n")
+          EOF
+
+  render_chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        slice: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libgl1 libegl1 libfontconfig1
+          pip install -q skia-python numpy pillow scipy
+          git clone --depth 1 -q https://github.com/Moh4696/cinematic-skill.git /tmp/cinematic-skill
+          python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/get_fonts.py --project .
+          mkdir -p out
+          python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/render.py \
+            --project . --t0 ${{ matrix.slice.t0 }} --t1 ${{ matrix.slice.t1 }} \
+            --size 1920x1080 --workers 4 --crf 22 --out out/part_${{ matrix.slice.idx }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prev-${{ matrix.slice.idx }}
+          path: out/part_${{ matrix.slice.idx }}.mp4
+          retention-days: 3
+
+  publish:
+    needs: render_chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: prev-*
+          path: out/parts
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls -1 out/parts/part_*.mp4 | sort | sed "s|^|file '$(pwd)/|" | sed "s|$|'|" > out/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i out/concat.txt -c copy out/video_only.mp4
+          ffmpeg -y -v error -i out/video_only.mp4 -i audio/mix.m4a \
+            -map 0:v -map 1:a -c:v libx264 -crf 24 -preset medium -pix_fmt yuv420p \
+            -c:a aac -b:a 192k -movflags +faststart \
+            out/Karansebes_Cinematic_2min_Preview_1080p.mp4
+          gh release create "v0.2-preview-${{ github.run_number }}" \
+            out/Karansebes_Cinematic_2min_Preview_1080p.mp4 \
+            --repo ${{ github.repository }} \
+            --title "Battle of Karansebes — 2min Cinematic Preview (1080p)" \
+            --notes "Rich 2:00 1080p 24fps preview (22 timecoded shots, maps, docs, cards, stamps, zero cut-offs)."
