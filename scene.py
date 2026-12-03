@@ -1,93 +1,193 @@
-"""THE BATTLE OF KARÁNSEBES (1788): 2-Minute Symmetrical Cinematic-Film Preview.
+"""THE BATTLE OF KARÁNSEBES (1788): 2-Minute Rich Cinematic-Film Preview.
 
-Fixes every v1.0 issue:
-- 22 unique timecoded shots (0:00..2:00), one new pinned Print per timecode, zero repeats
-- Serpentine S-curve grid (3800px spacing) so adjacent prints overlap in frame during transitions (zero empty dead frames)
-- Generous zoom (0.82-0.86) on 2800px wide prints so top pin, image, and bottom label/counter all sit comfortably inside 5%+ safe margins
-- No burned-in caption strip covering labels
+Combines full cinematic-film variety (GeoMap, RegionFill, Route, XMarker, PaperDoc + highlight,
+Cards, BigText yellow blocks, Counters, Stamps, Chalk, FilmFrame, PenMarks, StringLines)
+with strict symmetry, >=10% safe margins (no cut-offs), and exact 22-beat timecode sync.
 """
-from engine import (HILITE, RUST, WHITE, BigText, Counter, Film, PenMark, Print, Stamp, StringLine)
+from engine import (HILITE, MUSTARD, RUST, WHITE, BigText, Card, Chalk, Counter, Film,
+                    FilmFrame, GeoMap, PaperDoc, PenMark, Print, RegionFill, Route,
+                    Stamp, StringLine, XMarker)
 
+K = 80000
+LBL = dict(size=2.5, label_size=120)
 DARK_INK = (28, 24, 20)
-
-# Serpentine grid coordinates (3800px X step, 3400px Y step)
-POS = [
-    (0, -3400), (3800, -3400), (7600, -3400), (11400, -3400), (15200, -3400), (19000, -3400), (22800, -3400),
-    (22800, 0), (19000, 0), (15200, 0), (11400, 0), (7600, 0), (3800, 0), (0, 0), (-3800, 0),
-    (-3800, 3400), (0, 3400), (3800, 3400), (7600, 3400), (11400, 3400), (15200, 3400), (19000, 3400),
-]
-
-LABELS = {
-    1: "MILITARY DISASTERS",
-    3: "FLANKING MANOEUVRE",
-    4: "FOGGY VALLEY",
-    5: "NOT CHESS",
-    8: "HUMAN STUPIDITY",
-    11: "SEPTEMBER 1788 · KARÁNSEBES",
-    13: "OTTOMAN FRONTIER",
-    14: "NO AMBUSH",
-    15: "MILES AWAY",
-    16: "SCHNAPPS BRAWL",
-    17: "FRIENDLY FIRE",
-    18: "ARTILLERY FIRE",
-    19: "PANDEMONIUM",
-    20: "SEPTEMBER 24 · OTTOMANS",
-}
+CREAM = (244, 240, 232)
 
 
 def build_film(doc):
     L, E = doc.L, doc.E
+    res = doc.res()
     film = Film(doc.duration, fps=24, look="wall")
     shot, cue = film.shot, film.cue
 
-    prints = []
-    for idx in range(1, 23):
-        x, y = POS[idx - 1]
-        t_in = 0.0 if idx == 1 else max(0.0, L(idx) - 0.15)
-        rot = -1.1 if idx % 2 == 1 else 1.1
-        lbl = LABELS.get(idx)
-        pr = film.add(Print(
-            f"P{idx:02d}", x, y, 2800, rot=rot, t_in=t_in,
-            label=lbl, label_t=(L(idx) + 0.35) if lbl else None
-        ))
-        prints.append(pr)
-        if idx > 1:
-            px, py = POS[idx - 2]
-            film.add(StringLine((px, py - 760), (x, y - 760), t_in=L(idx) - 0.1, dur=0.45, sag=0.04, width=14, persist=True))
+    # Map in center: frame [-11640, -11170, 14550, 11170]
+    eur = film.add(GeoMap(doc.map("balkans"), K, look="explainer"))
+    vienna = eur.place("Vienna")
+    karan = eur.place("Karánsebes")
+    belgrade = eur.place("Belgrade")
+    const = eur.place("Constantinople")
 
-    # Key graphic accents placed symmetrically inside the frame
-    # Beat 12: 100,000 MEN counter centered cleanly below P12
-    x12, y12 = POS[11]
-    film.add(Counter(x12, y12 + 1220, 380, 100000, L(12) + 0.2, dur=1.2, caption="IMPERIAL ARMY", rgb=WHITE))
+    def hold(t0, t1, x, y, z, rot=0.0, rad=2800, strg=0.50):
+        shot(t0, x, y, z, rot, rad, strg)
+        if t1 - t0 > 0.7:
+            shot(t1 - 0.15, x, y, z * 1.025, rot * 0.4, rad, strg)
 
-    # Beat 14: NO AMBUSH stamp
-    x14, y14 = POS[13]
-    film.add(Stamp("NO AMBUSH", x14, y14, size=290, rot=-7, t_in=L(14) + 1.2, z=80, rgb=(220, 38, 32)))
+    # ============================================================ CLUSTER 1: NORTH CORK (Beats 1-10)
+    NY = -15200
+    # 1: War room + BigText yellow block
+    film.add(BigText("MILITARY DISASTERS", -11000, NY - 1150, 380, L(1) + 0.1,
+                     type_on=0.5, bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    film.add(Print("P01", -11000, NY + 200, 2500, rot=-1.1, t_in=L(1)))
+    hold(L(1), E(1), -11000, NY - 200, 0.72, -0.3)
 
-    # Beat 16: Pen circle around schnapps brawl
-    x16, y16 = POS[15]
-    film.add(PenMark("ellipse", x16, y16, 2500, 1450, t_in=L(16) + 0.8, dur=0.55, width=20, rot=1.1))
+    # 2: Defeat + DEFEAT stamp
+    film.add(Print("P02", -7200, NY + 200, 2500, rot=1.1, t_in=L(2) - 0.1))
+    film.add(StringLine((-11000, NY - 500), (-7200, NY - 500), t_in=L(2) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    film.add(Stamp("DEFEAT", -7200, NY + 200, size=300, rot=-7, t_in=L(2) + 1.5, z=80, rgb=(220, 38, 32)))
+    hold(L(2) + 0.4, E(2), -7200, NY + 200, 0.74, 0.3)
 
-    # Beat 19: PANDEMONIUM stamp
-    x19, y19 = POS[18]
-    film.add(Stamp("PANDEMONIUM", x19, y19, size=310, rot=-6, t_in=L(19) + 1.5, z=80))
-    cue("boom", L(19) + 1.5, 0.5)
+    # 3: Flanking manoeuvre + Card
+    film.add(Print("P03", -3400, NY + 200, 2400, rot=-1.0, t_in=L(3) - 0.1, label="FLANKING MANOEUVRE", label_t=L(3) + 0.4))
+    film.add(StringLine((-7200, NY - 500), (-3400, NY - 500), t_in=L(3) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(3) + 0.4, E(3), -3400, NY + 250, 0.72, -0.3)
 
-    # Beat 22: SELF-INFLICTED stamp
-    x22, y22 = POS[21]
-    film.add(Stamp("SELF-INFLICTED", x22, y22, size=320, rot=-6, t_in=L(22) + 0.3, z=80, rgb=(220, 38, 32)))
-    cue("boom", L(22) + 0.3, 0.55)
+    # 4: Foggy valley + BigText
+    film.add(Print("P04", 400, NY + 200, 2400, rot=1.2, t_in=L(4) - 0.1))
+    film.add(BigText("SURPRISE AMBUSH?", 400, NY - 1100, 360, L(4) + 0.3,
+                     bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    film.add(StringLine((-3400, NY - 500), (400, NY - 500), t_in=L(4) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(4) + 0.4, E(4), 400, NY - 150, 0.72, 0.3)
 
-    # Camera & spotlight: smooth, centered, generous 12-19% margin on all 4 sides
-    for idx in range(1, 23):
-        x, y = POS[idx - 1]
-        cy = y + (240 if idx == 12 else 60)
-        z0 = 0.82 if idx != 12 else 0.78
-        t0, t1 = L(idx), E(idx)
-        # Land on the new print right at L(idx) + 0.35s, hold gently with 2% drift until E(idx) - 0.25s
-        t_land = t0 if idx == 1 else t0 + 0.45
-        shot(t_land, x, cy, z0, -0.4 if idx % 2 else 0.4, 2400, 0.52)
-        if t1 - t_land > 0.6:
-            shot(t1 - 0.20, x, cy, z0 * 1.025, 0.2 if idx % 2 else -0.2, 2400, 0.52)
+    # 5: Chess + NOT CHESS strike
+    film.add(Print("P05", 4200, NY + 200, 2400, rot=-1.1, t_in=L(5) - 0.1))
+    film.add(BigText("GAME OF CHESS", 4200, NY + 1250, 350, L(5) + 0.2,
+                     bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    film.add(PenMark("strike", 4200, NY + 1100, 2200, 0, t_in=L(5) + 1.5, dur=0.4, width=24))
+    film.add(StringLine((400, NY - 500), (4200, NY - 500), t_in=L(5) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(5) + 0.4, E(5), 4200, NY + 450, 0.70, -0.2)
+
+    # 6: Commanders + Card
+    film.add(Print("P06", 8000, NY - 100, 2300, rot=1.0, t_in=L(6) - 0.1))
+    film.add(Card(8000, NY + 1350, 2300, 950, L(6) + 0.3, title="THE MYTH",
+                  lines=("Stone-faced masterminds", "Total troop control"), accent=RUST, title_size=110, body_size=78))
+    film.add(StringLine((4200, NY - 500), (8000, NY - 600), t_in=L(6) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(6) + 0.4, E(6), 8000, NY + 550, 0.68, 0.2)
+
+    # 7: Reality of war + PaperDoc with highlighter swipe
+    film.add(Print("P07", 11600, NY + 200, 2300, rot=-1.1, t_in=L(7) - 0.1))
+    doc7 = film.add(PaperDoc(14600, NY + 200, 2200, 2600, rot=1.2, t_in=L(7) + 0.2, rows=12, sentence_row=4, sentence_size=78,
+                             header=(("MILITARY REALITY", 110, "serif"), ("COMBAT PSYCHOLOGY", 68, "mono")),
+                             sentence="Human beings in high-stress situations do not behave like rational chess pieces."))
+    for k, ((hx, hy), hw) in enumerate(doc7.phrase_spans(res, "high-stress situations")):
+        film.add(PenMark("highlight", hx, hy - 22, hw + 40, 0, t_in=L(7) + 1.4 + 0.2 * k, dur=0.35, width=90, rot=1.2, seed=3 + k))
+    film.add(StringLine((8000, NY - 600), (11600, NY - 450), t_in=L(7) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(7) + 0.4, E(7), 13100, NY + 200, 0.64, 0.0, 3600, 0.48)
+
+    # 8: Wounded + BigText HUMAN STUPIDITY
+    film.add(Print("P08", 18000, NY + 200, 2400, rot=1.0, t_in=L(8) - 0.1))
+    film.add(BigText("HUMAN STUPIDITY", 18000, NY - 1100, 380, L(8) + 0.8,
+                     bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    film.add(StringLine((14600, NY - 500), (18000, NY - 500), t_in=L(8) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(8) + 0.4, E(8), 18000, NY - 150, 0.72, 0.2)
+
+    # 9: River crossing disaster + Chalk tally
+    film.add(Print("P09", 21800, NY, 2400, rot=-1.1, t_in=L(9) - 0.1))
+    film.add(Chalk(21300, NY + 1250, [L(9) + 0.4, L(9) + 1.0, L(9) + 1.6, L(9) + 2.2],
+                   height=190, gap=80, rgb=CREAM, width=18))
+    film.add(StringLine((18000, NY - 500), (21800, NY - 650), t_in=L(9) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(9) + 0.4, E(9), 21800, NY + 350, 0.72, -0.3)
+
+    # 10: Panoramic battlefield + FilmFrame
+    p10 = film.add(Print("P10", 25600, NY + 200, 2400, rot=1.0, t_in=L(10) - 0.1))
+    film.add(FilmFrame(p10, t_in=L(10) + 0.2))
+    film.add(StringLine((21800, NY - 650), (25600, NY - 450), t_in=L(10) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(10) + 0.4, E(10), 25600, NY + 200, 0.72, 0.2)
+
+    # ============================================================ CLUSTER 2: EUROPE MAP (Beats 11-15)
+    # 11: Karánsebes Sept 1788 on the Balkans GeoMap
+    film.add(RegionFill(eur, ["Austria", "Hungary", "Romania", "Serbia", "Croatia"], RUST, L(11) - 0.2, to_rgb=MUSTARD, t_change=L(15)))
+    film.add(XMarker(*karan, "KARÁNSEBES", t_in=L(11) + 0.1, side="left", **LBL))
+    film.add(BigText("SEPTEMBER 1788", karan[0], karan[1] - 1250, 400, L(11) + 0.3,
+                     type_on=0.4, bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    film.add(Print("P11", karan[0] + 4500, karan[1] - 100, 2200, rot=-1.2, t_in=L(11) + 0.5))
+    film.add(StringLine(karan, (karan[0] + 3400, karan[1] - 700), t_in=L(11) + 0.5, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(11) + 0.5, E(11), karan[0] + 2000, karan[1] - 250, 0.54, 0.0, 4400, 0.38)
+
+    # 12: 100,000 Imperial Army + Counter
+    film.add(XMarker(*vienna, "VIENNA", t_in=L(12) - 0.1, side="left", **LBL))
+    film.add(Print("P12", vienna[0] + 1200, vienna[1] - 200, 2300, rot=1.1, t_in=L(12) - 0.1))
+    film.add(Counter(vienna[0] + 1200, vienna[1] + 1000, 380, 100000, L(12) + 0.3, dur=1.2, caption="IMPERIAL ARMY", rgb=WHITE))
+    hold(L(12) + 0.4, E(12), vienna[0] + 1200, vienna[1] + 250, 0.70, -0.2, 3000, 0.45)
+
+    # 13: Route from Vienna to Karansebes + night march print
+    film.add(Route(vienna, karan, t_in=L(13) - 0.1, dur=1.2, bend=0.14, width=38))
+    film.add(Print("P13", belgrade[0] - 1200, belgrade[1] + 1200, 2200, rot=-1.2, t_in=L(13) + 0.3,
+                   label="OTTOMAN FRONTIER", label_t=L(13) + 0.8))
+    hold(L(13) + 0.4, E(13), belgrade[0] - 500, belgrade[1] + 800, 0.62, 0.2, 3400, 0.45)
+
+    # 14: Empty forest + NO AMBUSH stamp
+    film.add(Print("P14", belgrade[0] + 3200, belgrade[1] + 3200, 2300, rot=1.1, t_in=L(14) - 0.1))
+    film.add(Stamp("NO AMBUSH", belgrade[0] + 3200, belgrade[1] + 3200, size=300, rot=-7, t_in=L(14) + 1.0, z=80, rgb=(220, 38, 32)))
+    hold(L(14) + 0.4, E(14), belgrade[0] + 3200, belgrade[1] + 3200, 0.72, -0.2, 2800, 0.50)
+
+    # 15: Distant Ottoman camp near Constantinople
+    film.add(XMarker(*const, "OTTOMAN ARMY", t_in=L(15) - 0.1, side="bottom", **LBL))
+    film.add(Print("P15", const[0], const[1] - 1200, 2300, rot=-1.0, t_in=L(15) - 0.1, label="MILES AWAY", label_t=L(15) + 0.5))
+    hold(L(15) + 0.4, E(15), const[0], const[1] - 800, 0.68, 0.2, 3200, 0.48)
+
+    # ============================================================ CLUSTER 3: SOUTH CORK (Beats 16-22)
+    SY = 15200
+    # 16: Schnapps brawl + PenMark ellipse + BigText
+    film.add(Print("P16", -10800, SY, 2400, rot=1.1, t_in=L(16) - 0.1))
+    film.add(PenMark("ellipse", -10800, SY, 2200, 1300, t_in=L(16) + 0.6, dur=0.5, width=20, rot=1.1))
+    film.add(BigText("SCHNAPPS BRAWL", -10800, SY - 1200, 360, L(16) + 0.2,
+                     bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    film.add(StringLine(karan, (-10800, SY - 700), t_in=L(16) - 0.1, dur=0.5, sag=0.04, width=14, persist=True))
+    hold(L(16) + 0.4, E(16), -10800, SY - 200, 0.72, -0.3)
+
+    # 17: Friendly fire + Card
+    film.add(Print("P17", -6800, SY - 150, 2300, rot=-1.1, t_in=L(17) - 0.1))
+    film.add(Card(-6800, SY + 1350, 2300, 950, L(17) + 0.3, title="FRIENDLY FIRE",
+                  lines=("Language barrier", "Retreating hussars mistaken"), accent=RUST, title_size=110, body_size=76))
+    film.add(StringLine((-10800, SY - 700), (-6800, SY - 750), t_in=L(17) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(17) + 0.4, E(17), -6800, SY + 500, 0.68, 0.3)
+
+    # 18: Artillery fire + POINT-BLANK stamp
+    film.add(Print("P18", -2800, SY, 2400, rot=1.0, t_in=L(18) - 0.1, label="ARTILLERY FIRE", label_t=L(18) + 0.4))
+    film.add(Stamp("POINT-BLANK", -2800, SY, size=290, rot=-8, t_in=L(18) + 1.0, z=80, rgb=(220, 38, 32)))
+    film.add(StringLine((-6800, SY - 750), (-2800, SY - 650), t_in=L(18) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(18) + 0.4, E(18), -2800, SY + 100, 0.72, -0.2)
+
+    # 19: Pandemonium + Stamp + BigText
+    film.add(Print("P19", 1200, SY, 2400, rot=-1.1, t_in=L(19) - 0.1))
+    film.add(Stamp("PANDEMONIUM", 1200, SY, size=300, rot=6, t_in=L(19) + 1.2, z=80, rgb=(220, 38, 32)))
+    film.add(BigText("EMPEROR IN CREEK", 1200, SY + 1250, 340, L(19) + 0.3,
+                     bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
+    cue("boom", L(19) + 1.2, 0.5)
+    film.add(StringLine((-2800, SY - 650), (1200, SY - 650), t_in=L(19) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(19) + 0.4, E(19), 1200, SY + 350, 0.70, 0.2)
+
+    # 20: Ottoman scouts 2 days later + PaperDoc
+    film.add(Print("P20", 5200, SY, 2300, rot=1.0, t_in=L(20) - 0.1))
+    doc20 = film.add(PaperDoc(8000, SY, 2200, 2600, rot=-1.2, t_in=L(20) + 0.3, rows=12, sentence_row=4, sentence_size=78,
+                              header=(("SEPTEMBER 24, 1788", 110, "serif"), ("OTTOMAN ARRIVAL", 68, "mono")),
+                              sentence="Two days later they found thousands of dead and wounded soldiers in the grass."))
+    for k, ((hx, hy), hw) in enumerate(doc20.phrase_spans(res, "thousands of dead and wounded")):
+        film.add(PenMark("highlight", hx, hy - 22, hw + 40, 0, t_in=L(20) + 1.6 + 0.2 * k, dur=0.35, width=90, rot=-1.2, seed=7 + k))
+    film.add(StringLine((1200, SY - 650), (5200, SY - 650), t_in=L(20) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(20) + 0.4, E(20), 6600, SY, 0.64, 0.0, 3600, 0.48)
+
+    # 21: Abandoned cannons aftermath + Counter
+    film.add(Print("P21", 11800, SY - 100, 2300, rot=1.1, t_in=L(21) - 0.1))
+    film.add(Counter(11800, SY + 1150, 380, 1000, L(21) + 0.3, dur=1.2, prefix="~", suffix="+", caption="LOST & ABANDONED", rgb=WHITE))
+    film.add(StringLine((8000, SY - 650), (11800, SY - 750), t_in=L(21) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(21) + 0.4, E(21), 11800, SY + 350, 0.70, -0.2)
+
+    # 22: Self-inflicted stamp + pull back across board
+    film.add(Print("P22", 15600, SY, 2400, rot=-1.1, t_in=L(22) - 0.1))
+    film.add(Stamp("SELF-INFLICTED", 15600, SY, size=310, rot=-6, t_in=L(22) + 0.2, z=80, rgb=(220, 38, 32)))
+    cue("boom", L(22) + 0.2, 0.55)
+    film.add(StringLine((11800, SY - 750), (15600, SY - 650), t_in=L(22) - 0.1, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(22) + 0.3, E(22), 15600, SY, 0.72, 0.0, 2800, 0.50)
 
     return film
