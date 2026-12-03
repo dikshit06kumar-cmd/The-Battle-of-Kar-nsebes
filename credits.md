@@ -30,3 +30,43 @@
 
 Post-Work: User:W.wolny | Public domain | https://commons.wikimedia.org/wiki/File:Crossing_the_Rhine_in_Buffaloes_at_Wesel.jpg |
 | P26 | Ghost Army Congressional Gold Medal | Bedelstein | Public domain | https://commons.wikimedia.org/wiki/File:Ghost_Army_Medal.jpg |
+| P27 | Ruins of the Reichstag in Berlin, June 1945 | No 5 Army Film & Photographic Unit, Hewitt (Sgt) | Public domain | https://commons.wikimedia.org/wiki/File:Ruins_of_the_Reichstag_in_Berlin,_3_June_1945._BU8573.jpg |
+| P28 | Atlantic Wall beach obstructions in Normandy, June 1944 | USN | Public domain | https://commons.wikimedia.org/wiki/File:Atlantic_Wall_beach_obstructions_in_Normandy_in_June_1944.jpg |
+| P29 | Normandy beach obstacles, June 9, 1944 | US Coast Guard | Public domain | https://commons.wikimedia.org/wiki/File:Normandy_beach_obstacles_1944-06-09_2.jpg |
+| P30 | Erwin Rommel, German Field Marshal, 1943 | Winkelmann | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J16362,_Erwin_Rommel.jpg |
+| P31 | Gerd von Rundstedt, German Field Marshal | Unknown authorUnknown author | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0220,_Gerd_von_Rundstedt_in_Gefangenschaft.jpg |
+| P32 | Royal Navy clearance unit blowing up German beach obstacles, Normandy 1944 | John Alfred Hampton | Public domain | https://commons.wikimedia.org/wiki/File:Royal_Navy_personnel_of_an_ostacle_clearance_unit_blowing_up_German_beach_obstacles_at_La_Riviere,_Normandy,_9_June_1944._A23993.jpg |
+| P33 | Aerial photo of Normandy invasion coast, June 6, 1944 | USAAF | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Normandy_invasion_coast_1944.jpg |
+| P34 | Normandy hedgerow tank-dozer, July 13, 1944 | Signal Corps Archive from Ireland and United States | Public domain | https://commons.wikimedia.org/wiki/File:SC_192280_-_This_U.S._Army_tank-dozer_is_shown_ramming_a_hedgerow_somewhere_in_Normandy._23rd_Armored_Engineer_Battalion,_3rd_Armored_Division._13_July,_1944._(50064556386).jpg |
+| P35 | Pratt Institute main building, Brooklyn | Jonathan Bowen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pratt_Institute_main_building.JPG |
+| P36 | Art Students League of New York | Jim.henderson | Public domain | https://commons.wikimedia.org/wiki/File:Art_Students_League_sun_jeh.JPG |
+| P37 | WWII combat artist charcoal drawing | http/www.history.navy.mil/ac/wwii/history/88-189-eb.jpg
+
+From the collections of the Naval Historical Center. USNHC # 88-189-eb | Public domain | https://commons.wikimedia.org/wiki/File:WWII_aircraft_carrier_deck_88-189-eb.jpg |
+| P38 | American 105mm Howitzer M3 near Aachen | World War II In View | Public domain | https://commons.wikimedia.org/wiki/File:American_105mm_Howitzer_M3_shelling_enemy_positions_near_Aachen,_Germany._(55319293215).jpg |
+| P39 | M2A1 105mm Howitzer | Dsdugan | CC0 | https://commons.wikimedia.org/wiki/File:16_26_049_WWII_museum.jpg |
+| P40 | Aerial view of Saint-Pierre-du-Mont Airfield, Normandy, June 1944 | U.S. Army Air Forces photo 342-FH-3A18988-53283AC | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_view_of_Saint-Pierre-du-Mont_Airfield,_Normandy,_France,_circa_in_June_1944_(342-FH-3A18988-53283AC).jpg |
+| P41 | American tank moving through a Normandy hedgerow, July 1944 | Signal Corps Archive | Public domain | https://commons.wikimedia.org/wiki/File:SC_192066_-_An_American_tank_of_the_709th_Tank_Bn.,_8th_Inf._Div.,_equipped_with_a_hedgerow_plow_made_from_German_beach_blocks,_moves_through_a_Normandy_hedge._31_July,_1944.jpg |
+| P42 | White camouflage net over 2.5-ton truck, Luxembourg, Jan 1945 | Signal Corps Archive from United States | Public domain | https://commons.wikimedia.org/wiki/File:SC_199077_-_Pvt._Floyd_A._Pilcheo,_of_Calhoun,_Ga.,_a_member_of_an_anti-aircraft_unit_adjusts_the_white_camouflage_net_over_a_2%C2%BD_ton_truck._8_January,_1945._(52518780726).jpg |
+| P43 | NBC parabolic microphone | Acme Newspictures | Public domain | https://commons.wikimedia.org/wiki/File:NBC_parabolic_microphone_1932_DNC_S-l1600.jpg |
+| P44 | Pyrox wire recorder | Commander Keane | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pyrox_Wire_Recorder_1.jpg |
+| P45 | Silvertone magnetic recording wire spools | ArnoldReinhold | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Silvertone_Recording_Wire.agr.jpg |
+| P46 | US Army Signal Corps soldiers repairing lines in Carentan, 1944 | PhotosNormandie | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:US_Army_Signal_Corps_soldiers_repair_telephone_lines_in_Carentan.jpg |
+| P47 | Morse code telegraph key and oscillator | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Lafayette_99-25603_Code_Oscillator_with_Morse_Code_key_-_Fort_Devens_Museum_-_DSC07180.JPG |
+| P48 | Soldier with foxhole radio, 1944 | United States Army | Public domain | https://commons.wikimedia.org/wiki/File:Anonymous_soldier_with_a_foxhole_radio,_Anzio_Beachhead.jpg |
+| P49 | American troops moving into French village supported by tank, June 1944 | Signal Corps Archive from United States | Public domain | https://commons.wikimedia.org/wiki/File:SC_270658_-_American_troops_move_into_French_village_supported_by_a_tank_in_the_background_(52291658696).jpg |
+| P50 | Line of US WWII 2.5-ton GMC CCKW trucks | FJThomas1945 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Line_of_US_WWII_Chemical_Warfare_Trucks.jpg |
+| P51 | American troops advancing through French village, Aug 1944 | Signal Corps Archive from United States | Public domain | https://commons.wikimedia.org/wiki/File:SC_337263_-_American_troops_move_into_the_village_while_it_is_under_fire._The_tank_halts_momentarily_to_secure_additional_ammunition._Angers,_France._10_August,_1944._(52203942221).jpg |
+| P52 | M2 .50 caliber machine gun and crew near Malmedy, Dec 1944 | U.S. Signal Corps | Public domain | https://commons.wikimedia.org/wiki/File:111-SC-360934_-_A_.50_caliber_machine_gun_and_crew_are_set_to_repel_attack_by_advancing_Germans_near_Malmedy,_22nd_December,_1944._120th_Regiment,_30th_Division.jpg |
+| P53 | German Paratrooper Gen. Hermann-Bernhard Ramcke | Bundesarchiv_Bild_101I-548-0725-28,_Nordafrika,_Bernhard-Hermann_Ramcke.jpg: Stocker, Dr.
+derivative work: MisterBee1966 (talk) | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-548-0725-28,_Nordafrika,_Bernhard-Hermann_Ramcke_(cropped).jpg |
+| P54 | Major General Troy H. Middleton, 1944 | US Army Center for Military History | Public domain | https://commons.wikimedia.org/wiki/File:Troy_Houston_Middleton_1944.jpg |
+| P55 | Infantry marching through main street of Aix, France, Aug 1944 | Signal Corps Archive from United States | Public domain | https://commons.wikimedia.org/wiki/File:SC_270620_-_Infantry_marches_through_the_main_street_of_Aix,_France._This_city_fell_to_the_3rd_Div._today._21_August,_1944._(52277219493).jpg |
+| P56 | Krinkelt snow scene, Battle of the Bulge, Dec 1944 | U.S. Army Center for Military History | Public domain | https://commons.wikimedia.org/wiki/File:Krinkelt_Snow_Scene.jpg |
+| P57 | 101st Airborne receiving airdropped supplies at Bastogne, Dec 1944 | United States Army Signal Corps | Public domain | https://commons.wikimedia.org/wiki/File:101st_airborne_receives_airdropped_supplies_during_bastogne.jpg |
+| P58 | Field Marshal Bernard Montgomery, 1945 | Edward George William Malindine | Public domain | https://commons.wikimedia.org/wiki/File:Field_Marshal_Sir_Bernard_Montgomery,_1945_TR2731.jpg |
+| P59 | US Navy ferrying troops across the Rhine River, March 1945 | United States Army Signal Corps, restored by Adam Cuerden | Public domain | https://commons.wikimedia.org/wiki/File:Rhine_Crossing_-_US_Navy_ferrying_troops_across_the_Rhine_River_at_Oberwesel,_Germany.jpg |
+| P60 | 8.8 cm FlaK 41 anti-aircraft gun | Mark Pellegrini | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:8.8_cm_Flak_41_1.jpg |
+| P61 | The Pentagon, Arlington, Virginia | David B. Gleason from Chicago, IL | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg |
+| P62 | President Joe Biden signing legislation, 2022 | The White House | Public domain | https://commons.wikimedia.org/wiki/File:President_Joe_Biden_Ukraine_Democracy_Defense_Lend-Lease_Act_of_2022.jpg |
+| P63 | Commemorative plate Ghost Army Bettembourg | Zinneke | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Commemorative_plate_Ghost_Army_Bettembourg_2024-05.jpg |
