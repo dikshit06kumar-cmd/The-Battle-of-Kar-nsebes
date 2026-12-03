@@ -107,33 +107,33 @@ def build_film(doc):
     # 11: Karánsebes Sept 1788 on the Balkans GeoMap
     film.add(RegionFill(eur, ["Austria", "Hungary", "Romania", "Serbia", "Croatia"], RUST, L(11) - 0.2, to_rgb=MUSTARD, t_change=L(15)))
     film.add(XMarker(*karan, "KARÁNSEBES", t_in=L(11) + 0.1, side="left", **LBL))
-    film.add(BigText("SEPTEMBER 1788", karan[0], karan[1] - 1250, 400, L(11) + 0.3,
+    film.add(BigText("SEPTEMBER 1788", karan[0] + 1000, karan[1] - 1250, 380, L(11) + 0.3,
                      type_on=0.4, bar=HILITE, bar_h=0.92, rgb=DARK_INK, shadow=False))
-    film.add(Print("P11", karan[0] + 4500, karan[1] - 100, 2200, rot=-1.2, t_in=L(11) + 0.5))
-    film.add(StringLine(karan, (karan[0] + 3400, karan[1] - 700), t_in=L(11) + 0.5, dur=0.4, sag=0.04, width=14, persist=True))
-    hold(L(11) + 0.5, E(11), karan[0] + 2000, karan[1] - 250, 0.54, 0.0, 4400, 0.38)
+    film.add(Print("P11", karan[0] + 4200, karan[1] - 100, 2200, rot=-1.2, t_in=L(11) + 0.5))
+    film.add(StringLine(karan, (karan[0] + 3100, karan[1] - 700), t_in=L(11) + 0.5, dur=0.4, sag=0.04, width=14, persist=True))
+    hold(L(11) + 0.5, E(11), karan[0] + 1200, karan[1] - 250, 0.38, 0.0, 6200, 0.32)
 
     # 12: 100,000 Imperial Army + Counter
     film.add(XMarker(*vienna, "VIENNA", t_in=L(12) - 0.1, side="left", **LBL))
-    film.add(Print("P12", vienna[0] + 1200, vienna[1] - 200, 2300, rot=1.1, t_in=L(12) - 0.1))
-    film.add(Counter(vienna[0] + 1200, vienna[1] + 1000, 380, 100000, L(12) + 0.3, dur=1.2, caption="IMPERIAL ARMY", rgb=WHITE))
-    hold(L(12) + 0.4, E(12), vienna[0] + 1200, vienna[1] + 250, 0.70, -0.2, 3000, 0.45)
+    film.add(Print("P12", vienna[0] + 1600, vienna[1] - 200, 2300, rot=1.1, t_in=L(12) - 0.1))
+    film.add(Counter(vienna[0] + 1600, vienna[1] + 1000, 380, 100000, L(12) + 0.3, dur=1.2, caption="IMPERIAL ARMY", rgb=WHITE))
+    hold(L(12) + 0.4, E(12), vienna[0] + 700, vienna[1] + 250, 0.52, -0.2, 4200, 0.42)
 
     # 13: Route from Vienna to Karansebes + night march print
     film.add(Route(vienna, karan, t_in=L(13) - 0.1, dur=1.2, bend=0.14, width=38))
     film.add(Print("P13", belgrade[0] - 1200, belgrade[1] + 1200, 2200, rot=-1.2, t_in=L(13) + 0.3,
                    label="OTTOMAN FRONTIER", label_t=L(13) + 0.8))
-    hold(L(13) + 0.4, E(13), belgrade[0] - 500, belgrade[1] + 800, 0.62, 0.2, 3400, 0.45)
+    hold(L(13) + 0.4, E(13), belgrade[0] - 600, belgrade[1] + 800, 0.54, 0.2, 4000, 0.42)
 
     # 14: Empty forest + NO AMBUSH stamp
     film.add(Print("P14", belgrade[0] + 3200, belgrade[1] + 3200, 2300, rot=1.1, t_in=L(14) - 0.1))
     film.add(Stamp("NO AMBUSH", belgrade[0] + 3200, belgrade[1] + 3200, size=300, rot=-7, t_in=L(14) + 1.0, z=80, rgb=(220, 38, 32)))
-    hold(L(14) + 0.4, E(14), belgrade[0] + 3200, belgrade[1] + 3200, 0.72, -0.2, 2800, 0.50)
+    hold(L(14) + 0.4, E(14), belgrade[0] + 3200, belgrade[1] + 3200, 0.66, -0.2, 3200, 0.48)
 
     # 15: Distant Ottoman camp near Constantinople
     film.add(XMarker(*const, "OTTOMAN ARMY", t_in=L(15) - 0.1, side="bottom", **LBL))
     film.add(Print("P15", const[0], const[1] - 1200, 2300, rot=-1.0, t_in=L(15) - 0.1, label="MILES AWAY", label_t=L(15) + 0.5))
-    hold(L(15) + 0.4, E(15), const[0], const[1] - 800, 0.68, 0.2, 3200, 0.48)
+    hold(L(15) + 0.4, E(15), const[0], const[1] - 750, 0.56, 0.2, 3800, 0.45)
 
     # ============================================================ CLUSTER 3: SOUTH CORK (Beats 16-22)
     SY = 15200
