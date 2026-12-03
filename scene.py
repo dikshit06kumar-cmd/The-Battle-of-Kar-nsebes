@@ -132,8 +132,8 @@ def build_film(doc):
 
     # 15: Distant Ottoman camp near Constantinople
     film.add(XMarker(*const, "OTTOMAN ARMY", t_in=L(15) - 0.1, side="bottom", **LBL))
-    film.add(Print("P15", const[0], const[1] - 1200, 2300, rot=-1.0, t_in=L(15) - 0.1, label="MILES AWAY", label_t=L(15) + 0.5))
-    hold(L(15) + 0.4, E(15), const[0], const[1] - 750, 0.56, 0.2, 3800, 0.45)
+    film.add(Print("P15", const[0], const[1] - 1550, 2200, rot=-1.0, t_in=L(15) - 0.1, label="MILES AWAY", label_t=L(15) + 0.5))
+    hold(L(15) + 0.4, E(15), const[0], const[1] - 600, 0.40, 0.0, 5600, 0.35)
 
     # ============================================================ CLUSTER 3: SOUTH CORK (Beats 16-22)
     SY = 15200
