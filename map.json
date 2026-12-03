@@ -1,0 +1,21 @@
+{
+  "maps": [
+    {
+      "name": "western_europe",
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+      "object": "countries",
+      "projection": {"type": "equirect", "lon0": 2, "lat0": 49.5},
+      "keep": ["United Kingdom", "France", "Belgium", "Luxembourg", "Germany", "Netherlands", "Switzerland", "Spain"],
+      "frame": [-6, 44, 11, 54],
+      "places": {
+        "Pas-de-Calais": [50.95, 1.85],
+        "Normandy": [49.37, -0.88],
+        "Brest": [48.39, -4.49],
+        "Luxembourg": [49.61, 6.13],
+        "Metz": [49.12, 6.18],
+        "Bastogne": [50.00, 5.72],
+        "Wesel": [51.66, 6.62]
+      }
+    }
+  ]
+}

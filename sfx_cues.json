@@ -1,0 +1,511 @@
+{
+ "duration": 693.152,
+ "cues": [
+  {
+   "type": "pop",
+   "t": 0.0,
+   "gain": 0.8
+  },
+  {
+   "type": "ticks",
+   "t": 1.2,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 8.8,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 8.8,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 8.8,
+   "gain": 0.8
+  },
+  {
+   "type": "stamp",
+   "t": 9.5,
+   "gain": 1.0
+  },
+  {
+   "type": "whoosh",
+   "t": 19.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 19.8,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 19.8,
+   "gain": 0.5
+  },
+  {
+   "type": "ticks",
+   "t": 20.2,
+   "gain": 0.6
+  },
+  {
+   "type": "ticks",
+   "t": 24.2,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 29.8,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 29.9,
+   "gain": 0.6
+  },
+  {
+   "type": "slide",
+   "t": 29.9,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 40.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 46.2,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 55.8,
+   "gain": 0.71
+  },
+  {
+   "type": "pop",
+   "t": 60.0,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 60.3,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 64.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 69.0,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 79.8,
+   "gain": 0.74
+  },
+  {
+   "type": "pop",
+   "t": 80.0,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 80.2,
+   "gain": 0.4
+  },
+  {
+   "type": "ticks",
+   "t": 101.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 106.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 107.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 113.0,
+   "gain": 0.8
+  },
+  {
+   "type": "marker",
+   "t": 114.2,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 121.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 122.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 122.3,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 125.8,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 129.3,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 132.8,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 144.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 145.3,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 147.8,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 150.3,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 152.8,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 161.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 162.0,
+   "gain": 0.8
+  },
+  {
+   "type": "ticks",
+   "t": 173.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 197.8,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 198.0,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 198.0,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 203.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 221.8,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 222.0,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 222.0,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 228.0,
+   "gain": 1.0
+  },
+  {
+   "type": "whoosh",
+   "t": 236.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 245.0,
+   "gain": 0.8
+  },
+  {
+   "type": "ticks",
+   "t": 269.0,
+   "gain": 0.6
+  },
+  {
+   "type": "ticks",
+   "t": 274.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 287.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 288.0,
+   "gain": 0.8
+  },
+  {
+   "type": "stamp",
+   "t": 321.0,
+   "gain": 1.0
+  },
+  {
+   "type": "whoosh",
+   "t": 329.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 330.0,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 330.0,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 335.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 360.733,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 370.0,
+   "gain": 0.6
+  },
+  {
+   "type": "stamp",
+   "t": 375.0,
+   "gain": 1.0
+  },
+  {
+   "type": "whoosh",
+   "t": 386.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 387.0,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 387.3,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 400.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 409.0,
+   "gain": 0.8
+  },
+  {
+   "type": "ticks",
+   "t": 415.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 428.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 429.0,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 429.4,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 434.0,
+   "gain": 0.6
+  },
+  {
+   "type": "ticks",
+   "t": 454.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 479.867,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 480.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 490.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 490.3,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "t": 504.0,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 527.833,
+   "gain": 0.53
+  },
+  {
+   "type": "pop",
+   "t": 528.0,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 532.0,
+   "gain": 0.8
+  },
+  {
+   "type": "ticks",
+   "t": 547.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 565.8,
+   "gain": 0.65
+  },
+  {
+   "type": "pop",
+   "t": 566.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 586.0,
+   "gain": 0.8
+  },
+  {
+   "type": "stamp",
+   "t": 591.0,
+   "gain": 1.0
+  },
+  {
+   "type": "whoosh",
+   "t": 595.767,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 596.0,
+   "gain": 0.6
+  },
+  {
+   "type": "ticks",
+   "t": 602.0,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "t": 628.767,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 629.0,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 634.0,
+   "gain": 0.8
+  },
+  {
+   "type": "stamp",
+   "t": 634.8,
+   "gain": 1.0
+  },
+  {
+   "type": "marker",
+   "t": 651.0,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "t": 655.8,
+   "gain": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 656.0,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 656.0,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 688.733,
+   "gain": 0.8
+  }
+ ],
+ "room_tone": []
+}

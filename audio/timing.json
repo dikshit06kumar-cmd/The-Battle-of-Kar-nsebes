@@ -1,0 +1,1268 @@
+{
+  "total_duration": 693.152,
+  "lead_in": 0.0,
+  "tail_out": 0.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_opening",
+      "caption": "World War II was the deadliest conflict in human history. Over 70 million people died,",
+      "vo": "World War II was the deadliest conflict in human history. Over number million people died,",
+      "start": 0.0,
+      "end": 5.0,
+      "duration": 5
+    },
+    {
+      "id": 2,
+      "scene": "T01_opening",
+      "caption": "but some of the most critical battles on the Western Front were fought by an American army",
+      "vo": "but some of the most critical battles on the Western Front were fought by an American army",
+      "start": 5.0,
+      "end": 9.0,
+      "duration": 4
+    },
+    {
+      "id": 3,
+      "scene": "T01_opening",
+      "caption": "that didn't have real tanks, didn't have real artillery, and almost never fired a single",
+      "vo": "that didn't have real tanks, didn't have real artillery, and almost never fired a single",
+      "start": 9.0,
+      "end": 14.0,
+      "duration": 5
+    },
+    {
+      "id": 4,
+      "scene": "T01_opening",
+      "caption": "live bullet. 1,100 men, made up largely of painters, illustrators, sound engineers,",
+      "vo": "live bullet. number,number men, made up largely of painters, illustrators, sound engineers,",
+      "start": 14.0,
+      "end": 20.0,
+      "duration": 6
+    },
+    {
+      "id": 5,
+      "scene": "T01_opening",
+      "caption": "architects, and actors recruited from art schools across America, fooled the German",
+      "vo": "architects, and actors recruited from art schools across America, fooled the German",
+      "start": 20.0,
+      "end": 24.0,
+      "duration": 4
+    },
+    {
+      "id": 6,
+      "scene": "T01_opening",
+      "caption": "high command across 22 battlefield operations. Armed with 93-pound inflatable rubber Sherman",
+      "vo": "high command across number battlefield operations. Armed with number-pound inflatable rubber Sherman",
+      "start": 24.0,
+      "end": 30.0,
+      "duration": 6
+    },
+    {
+      "id": 7,
+      "scene": "T01_opening",
+      "caption": "tanks, 500-pound loudspeakers, and fake radio networks, they staged illusions so convincing",
+      "vo": "tanks, number-pound loudspeakers, and fake radio networks, they staged illusions so convincing",
+      "start": 30.0,
+      "end": 35.0,
+      "duration": 5
+    },
+    {
+      "id": 8,
+      "scene": "T01_opening",
+      "caption": "that German commanders were misled into guarding against an army that was literally full of hot air.",
+      "vo": "that German commanders were misled into guarding against an army that was literally full of hot air.",
+      "start": 35.0,
+      "end": 41.0,
+      "duration": 6
+    },
+    {
+      "id": 9,
+      "scene": "T02_1944_fortitude",
+      "caption": "To understand them, you have to understand early 1944. Nazi Germany had spent two years",
+      "vo": "To understand them, you have to understand early number. Nazi Germany had spent two years",
+      "start": 41.0,
+      "end": 46.0,
+      "duration": 5
+    },
+    {
+      "id": 10,
+      "scene": "T02_1944_fortitude",
+      "caption": "building the Atlantic Wall, a chain of concrete pillboxes, artillery batteries, tank traps,",
+      "vo": "building the Atlantic Wall, a chain of concrete pillboxes, artillery batteries, tank traps,",
+      "start": 46.0,
+      "end": 51.0,
+      "duration": 5
+    },
+    {
+      "id": 11,
+      "scene": "T02_1944_fortitude",
+      "caption": "and millions of landmines stretching from Norway to the Spanish border. If Rundstedt and Rommel",
+      "vo": "and millions of landmines stretching from Norway to the Spanish border. If Rundstedt and Rommel",
+      "start": 51.0,
+      "end": 56.0,
+      "duration": 5
+    },
+    {
+      "id": 12,
+      "scene": "T02_1944_fortitude",
+      "caption": "knew the precise beach where the Allies were landing, they could seal off the beachhead",
+      "vo": "knew the precise beach where the Allies were landing, they could seal off the beachhead",
+      "start": 56.0,
+      "end": 60.0,
+      "duration": 4
+    },
+    {
+      "id": 13,
+      "scene": "T02_1944_fortitude",
+      "caption": "and throw the invasion back into the sea. The Allies had already proved deception worked",
+      "vo": "and throw the invasion back into the sea. The Allies had already proved deception worked",
+      "start": 60.0,
+      "end": 64.0,
+      "duration": 4
+    },
+    {
+      "id": 14,
+      "scene": "T02_1944_fortitude",
+      "caption": "through Operation Fortitude, the phantom first United States Army group under Patton in southeast",
+      "vo": "through Operation Fortitude, the phantom first United States Army group under Patton in southeast",
+      "start": 64.0,
+      "end": 69.0,
+      "duration": 5
+    },
+    {
+      "id": 15,
+      "scene": "T02_1944_fortitude",
+      "caption": "England, with fake planes, mock barracks, and fake radio chatter to convince Hitler the invasion",
+      "vo": "England, with fake planes, mock barracks, and fake radio chatter to convince Hitler the invasion",
+      "start": 69.0,
+      "end": 75.0,
+      "duration": 6
+    },
+    {
+      "id": 16,
+      "scene": "T02_1944_fortitude",
+      "caption": "would hit Pas-de-Calais, not Normandy. It worked. Hitler kept powerful reserves pinned at Pas-de-Calais",
+      "vo": "would hit Pas-de-Calais, not Normandy. It worked. Hitler kept powerful reserves pinned at Pas-de-Calais",
+      "start": 75.0,
+      "end": 80.0,
+      "duration": 5
+    },
+    {
+      "id": 17,
+      "scene": "T02_1944_fortitude",
+      "caption": "for weeks after June 6, 1944. Once ashore, the battle became fluid and fast. Real divisions had",
+      "vo": "for weeks after June number, number. Once ashore, the battle became fluid and fast. Real divisions had",
+      "start": 80.0,
+      "end": 86.0,
+      "duration": 6
+    },
+    {
+      "id": 18,
+      "scene": "T02_1944_fortitude",
+      "caption": "to pull out to rest, refit, or redeploy in secret. The moment one slipped away at night, it left a",
+      "vo": "to pull out to rest, refit, or redeploy in secret. The moment one slipped away at night, it left a",
+      "start": 86.0,
+      "end": 91.0,
+      "duration": 5
+    },
+    {
+      "id": 19,
+      "scene": "T02_1944_fortitude",
+      "caption": "gaping hole. If German reconnaissance spotted it, a panzer counterattack could split the American",
+      "vo": "gaping hole. If German reconnaissance spotted it, a panzer counterattack could split the American",
+      "start": 91.0,
+      "end": 96.0,
+      "duration": 5
+    },
+    {
+      "id": 20,
+      "scene": "T02_1944_fortitude",
+      "caption": "armies in two. The Allies needed a mobile ghost unit that could rush in, mimic a division of 15",
+      "vo": "armies in two. The Allies needed a mobile ghost unit that could rush in, mimic a division of number",
+      "start": 96.0,
+      "end": 101.0,
+      "duration": 5
+    },
+    {
+      "id": 21,
+      "scene": "T02_1944_fortitude",
+      "caption": "to 20,000 men for three or four days, then vanish. The idea came from Colonel Billy Harris and Major",
+      "vo": "to number,number men for three or four days, then vanish. The idea came from Colonel Billy Harris and Major",
+      "start": 101.0,
+      "end": 107.0,
+      "duration": 6
+    },
+    {
+      "id": 22,
+      "scene": "T03_recruitment",
+      "caption": "Ralph Ingersoll. In January 1944, the Army activated the 23rd Headquarters Special Troops.",
+      "vo": "Ralph Ingersoll. In January number, the Army activated the numberrd Headquarters Special Troops.",
+      "start": 107.0,
+      "end": 113.0,
+      "duration": 6
+    },
+    {
+      "id": 23,
+      "scene": "T03_recruitment",
+      "caption": "Recruiters didn't go to infantry camps. They went to the Pratt Institute, Cooper Union, the Art",
+      "vo": "Recruiters didn't go to infantry camps. They went to the Pratt Institute, Cooper Union, the Art",
+      "start": 113.0,
+      "end": 117.0,
+      "duration": 4
+    },
+    {
+      "id": 24,
+      "scene": "T03_recruitment",
+      "caption": "Students League of New York, Madison Avenue agencies, theatre companies, and Hollywood sound studios.",
+      "vo": "Students League of New York, Madison Avenue agencies, theatre companies, and Hollywood sound studios.",
+      "start": 117.0,
+      "end": 122.0,
+      "duration": 5
+    },
+    {
+      "id": 25,
+      "scene": "T03_recruitment",
+      "caption": "The roster became a who's who of mid-century American art. Private Bill Blass, later a fashion",
+      "vo": "The roster became a who's who of mid-century American art. Private Bill Blass, later a fashion",
+      "start": 122.0,
+      "end": 128.0,
+      "duration": 6
+    },
+    {
+      "id": 26,
+      "scene": "T03_recruitment",
+      "caption": "empire, designed camouflage. Ellsworth Kelly, later a celebrated minimalist painter, studied light and",
+      "vo": "empire, designed camouflage. Ellsworth Kelly, later a celebrated minimalist painter, studied light and",
+      "start": 128.0,
+      "end": 133.0,
+      "duration": 5
+    },
+    {
+      "id": 27,
+      "scene": "T03_recruitment",
+      "caption": "shadow on decoys. Arthur Singer, later the bird guide illustrator, painted foliage on fake",
+      "vo": "shadow on decoys. Arthur Singer, later the bird guide illustrator, painted foliage on fake",
+      "start": 133.0,
+      "end": 138.0,
+      "duration": 5
+    },
+    {
+      "id": 28,
+      "scene": "T03_recruitment",
+      "caption": "vehicles. Art Kane, who took the iconic 1958 jazz photograph, worked in visual deception. The 23rd",
+      "vo": "vehicles. Art Kane, who took the iconic number jazz photograph, worked in visual deception. The numberrd",
+      "start": 138.0,
+      "end": 145.0,
+      "duration": 7
+    },
+    {
+      "id": 29,
+      "scene": "T03_recruitment",
+      "caption": "had 82 officers and 1,023 enlisted men, about 1,100 in total in four parts. The 603rd Engineer",
+      "vo": "had number officers and number,number enlisted men, about number,number in total in four parts. The numberrd Engineer",
+      "start": 145.0,
+      "end": 151.0,
+      "duration": 6
+    },
+    {
+      "id": 30,
+      "scene": "T03_recruitment",
+      "caption": "Camouflage Battalion for visual deception, the 3132 Signal Service Company for sound, the Signal",
+      "vo": "Camouflage Battalion for visual deception, the number Signal Service Company for sound, the Signal",
+      "start": 151.0,
+      "end": 157.0,
+      "duration": 6
+    },
+    {
+      "id": 31,
+      "scene": "T03_recruitment",
+      "caption": "Company Special for radio, and the 406th Combat Engineer Company for security and atmosphere.",
+      "vo": "Company Special for radio, and the numberth Combat Engineer Company for security and atmosphere.",
+      "start": 157.0,
+      "end": 162.0,
+      "duration": 5
+    },
+    {
+      "id": 32,
+      "scene": "T04_visual_decoys",
+      "caption": "Visual deception was the 603rd's job, and its signature weapon was the inflatable M4 Sherman.",
+      "vo": "Visual deception was the numberrd's job, and its signature weapon was the inflatable Mnumber Sherman.",
+      "start": 162.0,
+      "end": 168.0,
+      "duration": 6
+    },
+    {
+      "id": 33,
+      "scene": "T04_visual_decoys",
+      "caption": "Early decoys were crude wood and burlap, slow to build and easy to break. Partnering with Goodyear",
+      "vo": "Early decoys were crude wood and burlap, slow to build and easy to break. Partnering with Goodyear",
+      "start": 168.0,
+      "end": 173.0,
+      "duration": 5
+    },
+    {
+      "id": 34,
+      "scene": "T04_visual_decoys",
+      "caption": "and Firestone, the 23rd made pneumatic decoys. A rubber Sherman weighed only 93 pounds. Two men",
+      "vo": "and Firestone, the numberrd made pneumatic decoys. A rubber Sherman weighed only number pounds. Two men",
+      "start": 173.0,
+      "end": 178.0,
+      "duration": 5
+    },
+    {
+      "id": 35,
+      "scene": "T04_visual_decoys",
+      "caption": "could fold it, stuff it in a bag, and toss it on a truck. With a small petrol compressor, in about",
+      "vo": "could fold it, stuff it in a bag, and toss it on a truck. With a small petrol compressor, in about",
+      "start": 178.0,
+      "end": 183.0,
+      "duration": 5
+    },
+    {
+      "id": 36,
+      "scene": "T04_visual_decoys",
+      "caption": "20 minutes, it became a full-scale tank, with tracks, a canvas turret, and a wooden dowel for a",
+      "vo": "number minutes, it became a full-scale tank, with tracks, a canvas turret, and a wooden dowel for a",
+      "start": 183.0,
+      "end": 188.0,
+      "duration": 5
+    },
+    {
+      "id": 37,
+      "scene": "T04_visual_decoys",
+      "caption": "gun. They also made inflatable howitzers, anti-aircraft guns, trucks, ambulances,",
+      "vo": "gun. They also made inflatable howitzers, anti-aircraft guns, trucks, ambulances,",
+      "start": 188.0,
+      "end": 194.0,
+      "duration": 6
+    },
+    {
+      "id": 38,
+      "scene": "T04_visual_decoys",
+      "caption": "and fuel bladders. Up close, at 10 feet, you could tell it was fake. The rubber sagged,",
+      "vo": "and fuel bladders. Up close, at number feet, you could tell it was fake. The rubber sagged,",
+      "start": 194.0,
+      "end": 198.0,
+      "duration": 4
+    },
+    {
+      "id": 39,
+      "scene": "T04_visual_decoys",
+      "caption": "there were no steel bolts. But from thousands of feet up, a camera sees outlines, silhouettes,",
+      "vo": "there were no steel bolts. But from thousands of feet up, a camera sees outlines, silhouettes,",
+      "start": 198.0,
+      "end": 203.0,
+      "duration": 5
+    },
+    {
+      "id": 40,
+      "scene": "T04_visual_decoys",
+      "caption": "and shadows, not metal texture. The rubber Shermans were exact scale and cast the precise",
+      "vo": "and shadows, not metal texture. The rubber Shermans were exact scale and cast the precise",
+      "start": 203.0,
+      "end": 207.0,
+      "duration": 4
+    },
+    {
+      "id": 41,
+      "scene": "T04_visual_decoys",
+      "caption": "shadow of real armour. And because the men were artists, they parked them properly, tucked along",
+      "vo": "shadow of real armour. And because the men were artists, they parked them properly, tucked along",
+      "start": 207.0,
+      "end": 213.0,
+      "duration": 6
+    },
+    {
+      "id": 42,
+      "scene": "T04_visual_decoys",
+      "caption": "tree lines and hedges, under camouflage netting, sometimes deliberately leaving a corner flipped",
+      "vo": "tree lines and hedges, under camouflage netting, sometimes deliberately leaving a corner flipped",
+      "start": 213.0,
+      "end": 218.0,
+      "duration": 5
+    },
+    {
+      "id": 43,
+      "scene": "T04_visual_decoys",
+      "caption": "up, because German analysts were trained to spot imperfect camouflage and would read it as",
+      "vo": "up, because German analysts were trained to spot imperfect camouflage and would read it as",
+      "start": 218.0,
+      "end": 222.0,
+      "duration": 4
+    },
+    {
+      "id": 44,
+      "scene": "T04_visual_decoys",
+      "caption": "authentic. A real 30-tonne tank also leaves deep tracks, so the 406th used trackmakers to carve",
+      "vo": "authentic. A real number-tonne tank also leaves deep tracks, so the numberth used trackmakers to carve",
+      "start": 222.0,
+      "end": 228.0,
+      "duration": 6
+    },
+    {
+      "id": 45,
+      "scene": "T04_visual_decoys",
+      "caption": "tread marks into the dirt. When decoys had to move, two men could lift a 30-tonne tank like a sofa,",
+      "vo": "tread marks into the dirt. When decoys had to move, two men could lift a number-tonne tank like a sofa,",
+      "start": 228.0,
+      "end": 233.0,
+      "duration": 5
+    },
+    {
+      "id": 46,
+      "scene": "T04_visual_decoys",
+      "caption": "until an officer yelled at them to drop it before a French farmer saw the impossible.",
+      "vo": "until an officer yelled at them to drop it before a French farmer saw the impossible.",
+      "start": 233.0,
+      "end": 237.0,
+      "duration": 4
+    },
+    {
+      "id": 47,
+      "scene": "T05_sonic_deception",
+      "caption": "Visuals alone weren't enough. In fog or bad weather, planes couldn't fly,",
+      "vo": "Visuals alone weren't enough. In fog or bad weather, planes couldn't fly,",
+      "start": 237.0,
+      "end": 241.0,
+      "duration": 4
+    },
+    {
+      "id": 48,
+      "scene": "T05_sonic_deception",
+      "caption": "and German listening posts with parabolic microphones listened through the dark for armour.",
+      "vo": "and German listening posts with parabolic microphones listened through the dark for armour.",
+      "start": 241.0,
+      "end": 245.0,
+      "duration": 4
+    },
+    {
+      "id": 49,
+      "scene": "T05_sonic_deception",
+      "caption": "That was the 3132nd's job. With help from Bell Telephone Laboratories,",
+      "vo": "That was the numbernd's job. With help from Bell Telephone Laboratories,",
+      "start": 245.0,
+      "end": 249.0,
+      "duration": 4
+    },
+    {
+      "id": 50,
+      "scene": "T05_sonic_deception",
+      "caption": "sound engineers recorded real armoured divisions on wire recorders, long before cassette tape.",
+      "vo": "sound engineers recorded real armoured divisions on wire recorders, long before cassette tape.",
+      "start": 249.0,
+      "end": 254.0,
+      "duration": 5
+    },
+    {
+      "id": 51,
+      "scene": "T05_sonic_deception",
+      "caption": "Diesel engines coughing and freezing mud, treads screeching on cobblestones, men digging foxholes,",
+      "vo": "Diesel engines coughing and freezing mud, treads screeching on cobblestones, men digging foxholes,",
+      "start": 254.0,
+      "end": 259.0,
+      "duration": 5
+    },
+    {
+      "id": 52,
+      "scene": "T05_sonic_deception",
+      "caption": "mess kits clattering, hammers building pontoon bridges, hundreds of men marching on gravel.",
+      "vo": "mess kits clattering, hammers building pontoon bridges, hundreds of men marching on gravel.",
+      "start": 259.0,
+      "end": 264.0,
+      "duration": 5
+    },
+    {
+      "id": 53,
+      "scene": "T05_sonic_deception",
+      "caption": "The tracks were mastered onto 16-inch discs and wire spools, sorted by weather, distance,",
+      "vo": "The tracks were mastered onto number-inch discs and wire spools, sorted by weather, distance,",
+      "start": 264.0,
+      "end": 269.0,
+      "duration": 5
+    },
+    {
+      "id": 54,
+      "scene": "T05_sonic_deception",
+      "caption": "and terrain. The 3132nd mounted massive, 500-pound speakers on M3 half-tracks,",
+      "vo": "and terrain. The numbernd mounted massive, number-pound speakers on Mnumber half-tracks,",
+      "start": 269.0,
+      "end": 274.0,
+      "duration": 5
+    },
+    {
+      "id": 55,
+      "scene": "T05_sonic_deception",
+      "caption": "with a range of up to 15 miles. On a dark river valley, an engineer could fade the sound of",
+      "vo": "with a range of up to number miles. On a dark river valley, an engineer could fade the sound of",
+      "start": 274.0,
+      "end": 279.0,
+      "duration": 5
+    },
+    {
+      "id": 56,
+      "scene": "T05_sonic_deception",
+      "caption": "idling tanks from one half-track to the next, 500 yards down the road. And to a German listening",
+      "vo": "idling tanks from one half-track to the next, number yards down the road. And to a German listening",
+      "start": 279.0,
+      "end": 284.0,
+      "duration": 5
+    },
+    {
+      "id": 57,
+      "scene": "T05_sonic_deception",
+      "caption": "post across the river, a whole tank column was rumbling past from left to right.",
+      "vo": "post across the river, a whole tank column was rumbling past from left to right.",
+      "start": 284.0,
+      "end": 288.0,
+      "duration": 4
+    },
+    {
+      "id": 58,
+      "scene": "T06_radio_atmosphere",
+      "caption": "Then there was radio. Every division had its own radio network. And every Morse operator",
+      "vo": "Then there was radio. Every division had its own radio network. And every Morse operator",
+      "start": 288.0,
+      "end": 292.0,
+      "duration": 4
+    },
+    {
+      "id": 59,
+      "scene": "T06_radio_atmosphere",
+      "caption": "had a personal style. Speed, rhythm, pauses, pressure, called his fist. German intelligence",
+      "vo": "had a personal style. Speed, rhythm, pauses, pressure, called his fist. German intelligence",
+      "start": 292.0,
+      "end": 297.0,
+      "duration": 5
+    },
+    {
+      "id": 60,
+      "scene": "T06_radio_atmosphere",
+      "caption": "kept index cards on individual operators. If a division went radio silent, the Germans knew it",
+      "vo": "kept index cards on individual operators. If a division went radio silent, the Germans knew it",
+      "start": 297.0,
+      "end": 302.0,
+      "duration": 5
+    },
+    {
+      "id": 61,
+      "scene": "T06_radio_atmosphere",
+      "caption": "was moving. So weeks before a real division pulled out, Ghost Army operators sat beside",
+      "vo": "was moving. So weeks before a real division pulled out, Ghost Army operators sat beside",
+      "start": 302.0,
+      "end": 306.0,
+      "duration": 4
+    },
+    {
+      "id": 62,
+      "scene": "T06_radio_atmosphere",
+      "caption": "its operators learning to forge their fists. When the real division slipped away under radio",
+      "vo": "its operators learning to forge their fists. When the real division slipped away under radio",
+      "start": 306.0,
+      "end": 311.0,
+      "duration": 5
+    },
+    {
+      "id": 63,
+      "scene": "T06_radio_atmosphere",
+      "caption": "silence, the Ghost Army stayed behind, used the same call signs, and kept sending routine traffic.",
+      "vo": "silence, the Ghost Army stayed behind, used the same call signs, and kept sending routine traffic.",
+      "start": 311.0,
+      "end": 316.0,
+      "duration": 5
+    },
+    {
+      "id": 64,
+      "scene": "T06_radio_atmosphere",
+      "caption": "Supply requests for socks and grease, weather reports, patrol skirmishes, fake confusion.",
+      "vo": "Supply requests for socks and grease, weather reports, patrol skirmishes, fake confusion.",
+      "start": 316.0,
+      "end": 321.0,
+      "duration": 5
+    },
+    {
+      "id": 65,
+      "scene": "T06_radio_atmosphere",
+      "caption": "German monitors checked the fists and reported to Berlin that the division was still in its",
+      "vo": "German monitors checked the fists and reported to Berlin that the division was still in its",
+      "start": 321.0,
+      "end": 325.0,
+      "duration": 4
+    },
+    {
+      "id": 66,
+      "scene": "T07_danger_brest",
+      "caption": "trenches. The last layer was atmosphere, pure acting. If a town supposedly held a division,",
+      "vo": "trenches. The last layer was atmosphere, pure acting. If a town supposedly held a division,",
+      "start": 325.0,
+      "end": 330.0,
+      "duration": 5
+    },
+    {
+      "id": 67,
+      "scene": "T07_danger_brest",
+      "caption": "people expected to see soldiers. A convoy of four or five empty trucks would drive through",
+      "vo": "people expected to see soldiers. A convoy of four or five empty trucks would drive through",
+      "start": 330.0,
+      "end": 335.0,
+      "duration": 5
+    },
+    {
+      "id": 68,
+      "scene": "T07_danger_brest",
+      "caption": "a French village, two men poking their heads out under the tarp to look like 30 infantrymen. Then",
+      "vo": "a French village, two men poking their heads out under the tarp to look like number infantrymen. Then",
+      "start": 335.0,
+      "end": 339.0,
+      "duration": 4
+    },
+    {
+      "id": 69,
+      "scene": "T07_danger_brest",
+      "caption": "drive into the woods, change bumper stencils and shoulder patches, and drive back through",
+      "vo": "drive into the woods, change bumper stencils and shoulder patches, and drive back through",
+      "start": 339.0,
+      "end": 343.0,
+      "duration": 4
+    },
+    {
+      "id": 70,
+      "scene": "T07_danger_brest",
+      "caption": "20 minutes later as a different unit. Officers in pressed uniforms with fake general stars",
+      "vo": "number minutes later as a different unit. Officers in pressed uniforms with fake general stars",
+      "start": 343.0,
+      "end": 348.0,
+      "duration": 5
+    },
+    {
+      "id": 71,
+      "scene": "T07_danger_brest",
+      "caption": "would sit in bistros, unfold maps with big red arrows, order wine, and whisper just loud",
+      "vo": "would sit in bistros, unfold maps with big red arrows, order wine, and whisper just loud",
+      "start": 348.0,
+      "end": 353.0,
+      "duration": 5
+    },
+    {
+      "id": 72,
+      "scene": "T07_danger_brest",
+      "caption": "enough for the waiter to hear that the main push was ready by dawn. Within an hour, the",
+      "vo": "enough for the waiter to hear that the main push was ready by dawn. Within an hour, the",
+      "start": 353.0,
+      "end": 357.0,
+      "duration": 4
+    },
+    {
+      "id": 73,
+      "scene": "T07_danger_brest",
+      "caption": "rumour was on its way to a German intelligence bunker. They did all of this dangerously close",
+      "vo": "rumour was on its way to a German intelligence bunker. They did all of this dangerously close",
+      "start": 357.0,
+      "end": 361.0,
+      "duration": 4
+    },
+    {
+      "id": 74,
+      "scene": "T07_danger_brest",
+      "caption": "to the front, often within artillery range, with nothing between them and the German army but",
+      "vo": "to the front, often within artillery range, with nothing between them and the German army but",
+      "start": 361.0,
+      "end": 365.0,
+      "duration": 4
+    },
+    {
+      "id": 75,
+      "scene": "T07_danger_brest",
+      "caption": "rubber and canvas. They carried only .50 calibre machine guns for protection. If the Germans had",
+      "vo": "rubber and canvas. They carried only .number calibre machine guns for protection. If the Germans had",
+      "start": 365.0,
+      "end": 370.0,
+      "duration": 5
+    },
+    {
+      "id": 76,
+      "scene": "T07_danger_brest",
+      "caption": "discovered the deception and attacked in force, a unit of 1,100 lightly armed artists would have",
+      "vo": "discovered the deception and attacked in force, a unit of number,number lightly armed artists would have",
+      "start": 370.0,
+      "end": 375.0,
+      "duration": 5
+    },
+    {
+      "id": 77,
+      "scene": "T07_danger_brest",
+      "caption": "been slaughtered. That danger was the price of the illusion, and it never went away, from Normandy to",
+      "vo": "been slaughtered. That danger was the price of the illusion, and it never went away, from Normandy to",
+      "start": 375.0,
+      "end": 380.0,
+      "duration": 5
+    },
+    {
+      "id": 78,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "the Rhine. Their baptism by fire was Brest in August 1944. About 38,000 German troops under",
+      "vo": "the Rhine. Their baptism by fire was Brest in August number. About number,number German troops under",
+      "start": 380.0,
+      "end": 387.0,
+      "duration": 7
+    },
+    {
+      "id": 79,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "paratrooper general Hermann Bernhard Ramcke held the port and concrete fortifications. Major",
+      "vo": "paratrooper general Hermann Bernhard Ramcke held the port and concrete fortifications. Major",
+      "start": 387.0,
+      "end": 392.0,
+      "duration": 5
+    },
+    {
+      "id": 80,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "General Troy Middleton's 8th Corps planned to attack on August 25th. The Ghost Army's job was",
+      "vo": "General Troy Middleton's numberth Corps planned to attack on August numberth. The Ghost Army's job was",
+      "start": 392.0,
+      "end": 396.0,
+      "duration": 4
+    },
+    {
+      "id": 81,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "to inflate the apparent size of the American force and draw German attention to the flanks",
+      "vo": "to inflate the apparent size of the American force and draw German attention to the flanks",
+      "start": 396.0,
+      "end": 400.0,
+      "duration": 4
+    },
+    {
+      "id": 82,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "by pretending to be two tank battalions from the 6th Armoured Division, which had actually withdrawn",
+      "vo": "by pretending to be two tank battalions from the numberth Armoured Division, which had actually withdrawn",
+      "start": 400.0,
+      "end": 404.0,
+      "duration": 4
+    },
+    {
+      "id": 83,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "two weeks earlier. They inflated dummy tanks, played armoured sounds, and faked radio traffic.",
+      "vo": "two weeks earlier. They inflated dummy tanks, played armoured sounds, and faked radio traffic.",
+      "start": 404.0,
+      "end": 409.0,
+      "duration": 5
+    },
+    {
+      "id": 84,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "It did draw attention to the flanks, but it did not make Ramcke surrender, and it did not weaken",
+      "vo": "It did draw attention to the flanks, but it did not make Ramcke surrender, and it did not weaken",
+      "start": 409.0,
+      "end": 415.0,
+      "duration": 6
+    },
+    {
+      "id": 85,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "the centre enough to end the siege. Ramcke had 38,000 men, not 21,000, and held out for 27 more",
+      "vo": "the centre enough to end the siege. Ramcke had number,number men, not number,number, and held out for number more",
+      "start": 415.0,
+      "end": 422.0,
+      "duration": 7
+    },
+    {
+      "id": 86,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "days. Brest did not fall until September 18, 1944. In September 1944 came Operation Bettenberg on the",
+      "vo": "days. Brest did not fall until September number, number. In September number came Operation Bettenberg on the",
+      "start": 422.0,
+      "end": 429.0,
+      "duration": 7
+    },
+    {
+      "id": 87,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "Moselle in Luxembourg. Patton's 3rd Army had outrun its fuel, and 20th Corps was attacking Metz",
+      "vo": "Moselle in Luxembourg. Patton's numberrd Army had outrun its fuel, and numberth Corps was attacking Metz",
+      "start": 429.0,
+      "end": 434.0,
+      "duration": 5
+    },
+    {
+      "id": 88,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "while the 90th Infantry contained it from the west. That left only part of the 3rd Cavalry",
+      "vo": "while the numberth Infantry contained it from the west. That left only part of the numberrd Cavalry",
+      "start": 434.0,
+      "end": 439.0,
+      "duration": 5
+    },
+    {
+      "id": 89,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "Group to fill a 50-mile gap to the north, nearly 70 miles between the 90th's command post and the",
+      "vo": "Group to fill a number-mile gap to the north, nearly number miles between the numberth's command post and the",
+      "start": 439.0,
+      "end": 445.0,
+      "duration": 6
+    },
+    {
+      "id": 90,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "nearest V Corps division. The Ghost Army was thrown into the gap, in the guise of the 6th",
+      "vo": "nearest V Corps division. The Ghost Army was thrown into the gap, in the guise of the numberth",
+      "start": 445.0,
+      "end": 449.0,
+      "duration": 4
+    },
+    {
+      "id": 91,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "Armoured Division, to draw pressure away from Metz and reinforce the 43rd Cavalry Squadron.",
+      "vo": "Armoured Division, to draw pressure away from Metz and reinforce the numberrd Cavalry Squadron.",
+      "start": 449.0,
+      "end": 454.0,
+      "duration": 5
+    },
+    {
+      "id": 92,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "Originally scheduled for 60 hours, it was held for seven days and nights. They inflated rubber",
+      "vo": "Originally scheduled for number hours, it was held for seven days and nights. They inflated rubber",
+      "start": 454.0,
+      "end": 459.0,
+      "duration": 5
+    },
+    {
+      "id": 93,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "howitzers, painted fake observation posts, moved sound trucks from hill to hill, and flooded the",
+      "vo": "howitzers, painted fake observation posts, moved sound trucks from hill to hill, and flooded the",
+      "start": 459.0,
+      "end": 465.0,
+      "duration": 6
+    },
+    {
+      "id": 94,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "airwaves with fake 6th armoured traffic. German patrols saw smoke from mess kitchens, tank barrels",
+      "vo": "airwaves with fake numberth armoured traffic. German patrols saw smoke from mess kitchens, tank barrels",
+      "start": 465.0,
+      "end": 470.0,
+      "duration": 5
+    },
+    {
+      "id": 95,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "and tree lines, and heard sentries in the fog. They concluded the 6th Armoured was dug in deep",
+      "vo": "and tree lines, and heard sentries in the fog. They concluded the numberth Armoured was dug in deep",
+      "start": 470.0,
+      "end": 475.0,
+      "duration": 5
+    },
+    {
+      "id": 96,
+      "scene": "T08_bettenberg_bulge",
+      "caption": "and never attacked that sector. It worked as a diversion, but Metz was not captured then.",
+      "vo": "and never attacked that sector. It worked as a diversion, but Metz was not captured then.",
+      "start": 475.0,
+      "end": 480.0,
+      "duration": 5
+    },
+    {
+      "id": 97,
+      "scene": "T09_viersen_rhine",
+      "caption": "That would take months longer. Then came December 1944 and the Battle of the Bulge. On December 16,",
+      "vo": "That would take months longer. Then came December number and the Battle of the Bulge. On December number,",
+      "start": 480.0,
+      "end": 485.0,
+      "duration": 5
+    },
+    {
+      "id": 98,
+      "scene": "T09_viersen_rhine",
+      "caption": "Hitler threw a quarter of a million men and thousands of tanks through the Ardennes.",
+      "vo": "Hitler threw a quarter of a million men and thousands of tanks through the Ardennes.",
+      "start": 485.0,
+      "end": 490.0,
+      "duration": 5
+    },
+    {
+      "id": 99,
+      "scene": "T09_viersen_rhine",
+      "caption": "Patton promised to turn the 3rd Army 90 degrees north and march over 100 miles through blizzards",
+      "vo": "Patton promised to turn the numberrd Army number degrees north and march over number miles through blizzards",
+      "start": 490.0,
+      "end": 495.0,
+      "duration": 5
+    },
+    {
+      "id": 100,
+      "scene": "T09_viersen_rhine",
+      "caption": "to relieve the 101st Airborne at Bastogne. His 80th Infantry and 4th Armoured Divisions",
+      "vo": "to relieve the numberst Airborne at Bastogne. His numberth Infantry and numberth Armoured Divisions",
+      "start": 495.0,
+      "end": 500.0,
+      "duration": 5
+    },
+    {
+      "id": 101,
+      "scene": "T09_viersen_rhine",
+      "caption": "were committed to counterattack the south flank of the salient. On December 22,",
+      "vo": "were committed to counterattack the south flank of the salient. On December number,",
+      "start": 500.0,
+      "end": 504.0,
+      "duration": 4
+    },
+    {
+      "id": 102,
+      "scene": "T09_viersen_rhine",
+      "caption": "the Ghost Army got Operation Kodak, a radio-only deception. No inflatable tanks,",
+      "vo": "the Ghost Army got Operation Kodak, a radio-only deception. No inflatable tanks,",
+      "start": 504.0,
+      "end": 509.0,
+      "duration": 5
+    },
+    {
+      "id": 103,
+      "scene": "T09_viersen_rhine",
+      "caption": "no sound trucks in the snow. Signal trucks were set up southeast of the real divisions",
+      "vo": "no sound trucks in the snow. Signal trucks were set up southeast of the real divisions",
+      "start": 509.0,
+      "end": 513.0,
+      "duration": 4
+    },
+    {
+      "id": 104,
+      "scene": "T09_viersen_rhine",
+      "caption": "to make German radio intelligence think the 80th and 4th Armoured were sitting in reserve near",
+      "vo": "to make German radio intelligence think the numberth and numberth Armoured were sitting in reserve near",
+      "start": 513.0,
+      "end": 518.0,
+      "duration": 5
+    },
+    {
+      "id": 105,
+      "scene": "T09_viersen_rhine",
+      "caption": "Eckendorf, not moving north. That helped mask Patton's move, and his divisions raced north",
+      "vo": "Eckendorf, not moving north. That helped mask Patton's move, and his divisions raced north",
+      "start": 518.0,
+      "end": 523.0,
+      "duration": 5
+    },
+    {
+      "id": 106,
+      "scene": "T09_viersen_rhine",
+      "caption": "and broke the siege at Bastogne. The masterpiece came in March 1945, Operation Viersen. Montgomery",
+      "vo": "and broke the siege at Bastogne. The masterpiece came in March number, Operation Viersen. Montgomery",
+      "start": 523.0,
+      "end": 528.0,
+      "duration": 5
+    },
+    {
+      "id": 107,
+      "scene": "T09_viersen_rhine",
+      "caption": "was preparing Operation Plunder, the Rhine Crossing, and the American assault was led by",
+      "vo": "was preparing Operation Plunder, the Rhine Crossing, and the American assault was led by",
+      "start": 528.0,
+      "end": 532.0,
+      "duration": 4
+    },
+    {
+      "id": 108,
+      "scene": "T09_viersen_rhine",
+      "caption": "the 30th and 79th Infantry Divisions, due to cross near Wesel. The Ghost Army was to impersonate",
+      "vo": "the numberth and numberth Infantry Divisions, due to cross near Wesel. The Ghost Army was to impersonate",
+      "start": 532.0,
+      "end": 537.0,
+      "duration": 5
+    },
+    {
+      "id": 109,
+      "scene": "T09_viersen_rhine",
+      "caption": "those two divisions, about 40,000 men in total, and convince the Germans the crossing would happen",
+      "vo": "those two divisions, about number,number men in total, and convince the Germans the crossing would happen",
+      "start": 537.0,
+      "end": 542.0,
+      "duration": 5
+    },
+    {
+      "id": 110,
+      "scene": "T09_viersen_rhine",
+      "caption": "somewhere else. It was the largest deception the Ghost Army ever staged, near Viersen,",
+      "vo": "somewhere else. It was the largest deception the Ghost Army ever staged, near Viersen,",
+      "start": 542.0,
+      "end": 547.0,
+      "duration": 5
+    },
+    {
+      "id": 111,
+      "scene": "T09_viersen_rhine",
+      "caption": "10 miles south of the real crossing. 1,100 men deployed over 600 decoys, hundreds of rubber",
+      "vo": "number miles south of the real crossing. number,number men deployed over number decoys, hundreds of rubber",
+      "start": 547.0,
+      "end": 552.0,
+      "duration": 5
+    },
+    {
+      "id": 112,
+      "scene": "T09_viersen_rhine",
+      "caption": "tanks, tank destroyers, artillery parks, and mock trucks, plus canvas field hospitals with red",
+      "vo": "tanks, tank destroyers, artillery parks, and mock trucks, plus canvas field hospitals with red",
+      "start": 552.0,
+      "end": 557.0,
+      "duration": 5
+    },
+    {
+      "id": 113,
+      "scene": "T09_viersen_rhine",
+      "caption": "crosses and fake supply depots full of painted ammunition crates. Under smoke screens and",
+      "vo": "crosses and fake supply depots full of painted ammunition crates. Under smoke screens and",
+      "start": 557.0,
+      "end": 562.0,
+      "duration": 5
+    },
+    {
+      "id": 114,
+      "scene": "T09_viersen_rhine",
+      "caption": "darkness, sound crews blasted recordings of assault craft, pontoon hammers, and idling",
+      "vo": "darkness, sound crews blasted recordings of assault craft, pontoon hammers, and idling",
+      "start": 562.0,
+      "end": 566.0,
+      "duration": 4
+    },
+    {
+      "id": 115,
+      "scene": "T09_viersen_rhine",
+      "caption": "outboard engines, while radio operators faked a whole network of two division headquarters,",
+      "vo": "outboard engines, while radio operators faked a whole network of two division headquarters,",
+      "start": 566.0,
+      "end": 571.0,
+      "duration": 5
+    },
+    {
+      "id": 116,
+      "scene": "T09_viersen_rhine",
+      "caption": "regiments, and artillery battalions. German reconnaissance reported the main effort was",
+      "vo": "regiments, and artillery battalions. German reconnaissance reported the main effort was",
+      "start": 571.0,
+      "end": 575.0,
+      "duration": 4
+    },
+    {
+      "id": 117,
+      "scene": "T09_viersen_rhine",
+      "caption": "massing to the south. In German artillery, anti-tank units and reserves were shifted",
+      "vo": "massing to the south. In German artillery, anti-tank units and reserves were shifted",
+      "start": 575.0,
+      "end": 579.0,
+      "duration": 4
+    },
+    {
+      "id": 118,
+      "scene": "T09_viersen_rhine",
+      "caption": "10 miles south to meet it. On the night of March 23, 1945, the real 30th and 79th crossed at Wesel",
+      "vo": "number miles south to meet it. On the night of March number, number, the real numberth and numberth crossed at Wesel",
+      "start": 579.0,
+      "end": 586.0,
+      "duration": 7
+    },
+    {
+      "id": 119,
+      "scene": "T09_viersen_rhine",
+      "caption": "with staggering speed and minimal casualties. While 10 miles south, German guns fired on rubber",
+      "vo": "with staggering speed and minimal casualties. While number miles south, German guns fired on rubber",
+      "start": 586.0,
+      "end": 591.0,
+      "duration": 5
+    },
+    {
+      "id": 120,
+      "scene": "T09_viersen_rhine",
+      "caption": "and canvas instead of steel. Across 11 months in Europe, the 23rd suffered three men killed",
+      "vo": "and canvas instead of steel. Across number months in Europe, the numberrd suffered three men killed",
+      "start": 591.0,
+      "end": 596.0,
+      "duration": 5
+    },
+    {
+      "id": 121,
+      "scene": "T10_legacy",
+      "caption": "and about 30 wounded. Historians estimate their 22 operations saved between 15,000 and 30,000",
+      "vo": "and about number wounded. Historians estimate their number operations saved between number,number and number,number",
+      "start": 596.0,
+      "end": 602.0,
+      "duration": 6
+    },
+    {
+      "id": 122,
+      "scene": "T10_legacy",
+      "caption": "American lives by drawing fire away, plugging gaps, and misleading counterattacks. Think about",
+      "vo": "American lives by drawing fire away, plugging gaps, and misleading counterattacks. Think about",
+      "start": 602.0,
+      "end": 607.0,
+      "duration": 5
+    },
+    {
+      "id": 123,
+      "scene": "T10_legacy",
+      "caption": "that. Tens of thousands of young men came home, married, raised children, and lived full lives,",
+      "vo": "that. Tens of thousands of young men came home, married, raised children, and lived full lives,",
+      "start": 607.0,
+      "end": 612.0,
+      "duration": 5
+    },
+    {
+      "id": 124,
+      "scene": "T10_legacy",
+      "caption": "never knowing they didn't catch an 88mm shell in a frozen foxhole because 20-year-old art students",
+      "vo": "never knowing they didn't catch an numbermm shell in a frozen foxhole because number-year-old art students",
+      "start": 612.0,
+      "end": 618.0,
+      "duration": 6
+    },
+    {
+      "id": 125,
+      "scene": "T10_legacy",
+      "caption": "had stayed up all night in the rain inflating a rubber tank and playing diesel engines on a wire",
+      "vo": "had stayed up all night in the rain inflating a rubber tank and playing diesel engines on a wire",
+      "start": 618.0,
+      "end": 623.0,
+      "duration": 5
+    },
+    {
+      "id": 126,
+      "scene": "T10_legacy",
+      "caption": "recorder. When the war ended in May 1945, there were no ticker tape parades for the Ghost Army.",
+      "vo": "recorder. When the war ended in May number, there were no ticker tape parades for the Ghost Army.",
+      "start": 623.0,
+      "end": 629.0,
+      "duration": 6
+    },
+    {
+      "id": 127,
+      "scene": "T10_legacy",
+      "caption": "No headlines, no medals. The Pentagon classified the whole unit top secret, and the men signed",
+      "vo": "No headlines, no medals. The Pentagon classified the whole unit top secret, and the men signed",
+      "start": 629.0,
+      "end": 634.0,
+      "duration": 5
+    },
+    {
+      "id": 128,
+      "scene": "T10_legacy",
+      "caption": "non-disclosure agreements. They couldn't tell journalists, friends, even their wives and",
+      "vo": "non-disclosure agreements. They couldn't tell journalists, friends, even their wives and",
+      "start": 634.0,
+      "end": 638.0,
+      "duration": 4
+    },
+    {
+      "id": 129,
+      "scene": "T10_legacy",
+      "caption": "children what they'd done. They went back to sketchbooks, design studios, and canvas.",
+      "vo": "children what they'd done. They went back to sketchbooks, design studios, and canvas.",
+      "start": 638.0,
+      "end": 642.0,
+      "duration": 4
+    },
+    {
+      "id": 130,
+      "scene": "T10_legacy",
+      "caption": "For more than half a century, when grandchildren asked what they'd done during the Second World",
+      "vo": "For more than half a century, when grandchildren asked what they'd done during the Second World",
+      "start": 642.0,
+      "end": 646.0,
+      "duration": 4
+    },
+    {
+      "id": 131,
+      "scene": "T10_legacy",
+      "caption": "War, they just smiled and said they'd handled camouflage and supply logistics. It wasn't until",
+      "vo": "War, they just smiled and said they'd handled camouflage and supply logistics. It wasn't until",
+      "start": 646.0,
+      "end": 651.0,
+      "duration": 5
+    },
+    {
+      "id": 132,
+      "scene": "T10_legacy",
+      "caption": "1996 that the government declassified the mission, and in 2022, President Joe Biden signed",
+      "vo": "number that the government declassified the mission, and in number, President Joe Biden signed",
+      "start": 651.0,
+      "end": 656.0,
+      "duration": 5
+    },
+    {
+      "id": 133,
+      "scene": "T10_legacy",
+      "caption": "the Ghost Army Congressional Gold Medal Act, awarding the nation's highest civilian honour to",
+      "vo": "the Ghost Army Congressional Gold Medal Act, awarding the nation's highest civilian honour to",
+      "start": 656.0,
+      "end": 661.0,
+      "duration": 5
+    },
+    {
+      "id": 134,
+      "scene": "T10_legacy",
+      "caption": "the handful of surviving veterans still alive to receive it. Most of the men had already passed",
+      "vo": "the handful of surviving veterans still alive to receive it. Most of the men had already passed",
+      "start": 661.0,
+      "end": 665.0,
+      "duration": 4
+    },
+    {
+      "id": 135,
+      "scene": "T10_legacy",
+      "caption": "away, but their truth was finally in the history books. In the darkest chapters of the 20th century,",
+      "vo": "away, but their truth was finally in the history books. In the darkest chapters of the numberth century,",
+      "start": 665.0,
+      "end": 670.0,
+      "duration": 5
+    },
+    {
+      "id": 136,
+      "scene": "T10_legacy",
+      "caption": "1,100 dreamers, painters, and sound engineers proved that violence can be outmanoeuvred by",
+      "vo": "number,number dreamers, painters, and sound engineers proved that violence can be outmanoeuvred by",
+      "start": 670.0,
+      "end": 676.0,
+      "duration": 6
+    },
+    {
+      "id": 137,
+      "scene": "T10_legacy",
+      "caption": "imagination, that art can be an instrument of salvation, and that sometimes the quietest,",
+      "vo": "imagination, that art can be an instrument of salvation, and that sometimes the quietest,",
+      "start": 676.0,
+      "end": 680.0,
+      "duration": 4
+    },
+    {
+      "id": 138,
+      "scene": "T10_legacy",
+      "caption": "most heroic thing you can do on a battlefield is to save 30,000 lives with nothing more than",
+      "vo": "most heroic thing you can do on a battlefield is to save number,number lives with nothing more than",
+      "start": 680.0,
+      "end": 685.0,
+      "duration": 5
+    },
+    {
+      "id": 139,
+      "scene": "T10_legacy",
+      "caption": "an air compressor, a paintbrush, and the courage to make the impossible look real.",
+      "vo": "an air compressor, a paintbrush, and the courage to make the impossible look real.",
+      "start": 685.0,
+      "end": 689.0,
+      "duration": 4
+    },
+    {
+      "id": 140,
+      "scene": "T10_legacy",
+      "caption": "If you want me to make more videos like this, subscribe and watch the next video right here.",
+      "vo": "If you want me to make more videos like this, subscribe and watch the next video right here.",
+      "start": 689.0,
+      "end": 693.152,
+      "duration": 4.152
+    }
+  ]
+}

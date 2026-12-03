@@ -1,0 +1,1035 @@
+{
+  "title": "The Ghost Army (1944-1945)",
+  "takes": [
+    {
+      "take": "T01_opening",
+      "lines": [
+        {
+          "id": 1,
+          "text": "World War II was the deadliest conflict in human history. Over 70 million people died,",
+          "spoken": "World War II was the deadliest conflict in human history. Over number million people died,",
+          "hero": "Beat 1 (0s)",
+          "typed": ""
+        },
+        {
+          "id": 2,
+          "text": "but some of the most critical battles on the Western Front were fought by an American army",
+          "spoken": "but some of the most critical battles on the Western Front were fought by an American army",
+          "hero": "Beat 2 (5s)",
+          "typed": ""
+        },
+        {
+          "id": 3,
+          "text": "that didn't have real tanks, didn't have real artillery, and almost never fired a single",
+          "spoken": "that didn't have real tanks, didn't have real artillery, and almost never fired a single",
+          "hero": "Beat 3 (9s)",
+          "typed": ""
+        },
+        {
+          "id": 4,
+          "text": "live bullet. 1,100 men, made up largely of painters, illustrators, sound engineers,",
+          "spoken": "live bullet. number,number men, made up largely of painters, illustrators, sound engineers,",
+          "hero": "Beat 4 (14s)",
+          "typed": ""
+        },
+        {
+          "id": 5,
+          "text": "architects, and actors recruited from art schools across America, fooled the German",
+          "spoken": "architects, and actors recruited from art schools across America, fooled the German",
+          "hero": "Beat 5 (20s)",
+          "typed": ""
+        },
+        {
+          "id": 6,
+          "text": "high command across 22 battlefield operations. Armed with 93-pound inflatable rubber Sherman",
+          "spoken": "high command across number battlefield operations. Armed with number-pound inflatable rubber Sherman",
+          "hero": "Beat 6 (24s)",
+          "typed": ""
+        },
+        {
+          "id": 7,
+          "text": "tanks, 500-pound loudspeakers, and fake radio networks, they staged illusions so convincing",
+          "spoken": "tanks, number-pound loudspeakers, and fake radio networks, they staged illusions so convincing",
+          "hero": "Beat 7 (30s)",
+          "typed": ""
+        },
+        {
+          "id": 8,
+          "text": "that German commanders were misled into guarding against an army that was literally full of hot air.",
+          "spoken": "that German commanders were misled into guarding against an army that was literally full of hot air.",
+          "hero": "Beat 8 (35s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T02_1944_fortitude",
+      "lines": [
+        {
+          "id": 9,
+          "text": "To understand them, you have to understand early 1944. Nazi Germany had spent two years",
+          "spoken": "To understand them, you have to understand early number. Nazi Germany had spent two years",
+          "hero": "Beat 9 (41s)",
+          "typed": ""
+        },
+        {
+          "id": 10,
+          "text": "building the Atlantic Wall, a chain of concrete pillboxes, artillery batteries, tank traps,",
+          "spoken": "building the Atlantic Wall, a chain of concrete pillboxes, artillery batteries, tank traps,",
+          "hero": "Beat 10 (46s)",
+          "typed": ""
+        },
+        {
+          "id": 11,
+          "text": "and millions of landmines stretching from Norway to the Spanish border. If Rundstedt and Rommel",
+          "spoken": "and millions of landmines stretching from Norway to the Spanish border. If Rundstedt and Rommel",
+          "hero": "Beat 11 (51s)",
+          "typed": ""
+        },
+        {
+          "id": 12,
+          "text": "knew the precise beach where the Allies were landing, they could seal off the beachhead",
+          "spoken": "knew the precise beach where the Allies were landing, they could seal off the beachhead",
+          "hero": "Beat 12 (56s)",
+          "typed": ""
+        },
+        {
+          "id": 13,
+          "text": "and throw the invasion back into the sea. The Allies had already proved deception worked",
+          "spoken": "and throw the invasion back into the sea. The Allies had already proved deception worked",
+          "hero": "Beat 13 (60s)",
+          "typed": ""
+        },
+        {
+          "id": 14,
+          "text": "through Operation Fortitude, the phantom first United States Army group under Patton in southeast",
+          "spoken": "through Operation Fortitude, the phantom first United States Army group under Patton in southeast",
+          "hero": "Beat 14 (64s)",
+          "typed": ""
+        },
+        {
+          "id": 15,
+          "text": "England, with fake planes, mock barracks, and fake radio chatter to convince Hitler the invasion",
+          "spoken": "England, with fake planes, mock barracks, and fake radio chatter to convince Hitler the invasion",
+          "hero": "Beat 15 (69s)",
+          "typed": ""
+        },
+        {
+          "id": 16,
+          "text": "would hit Pas-de-Calais, not Normandy. It worked. Hitler kept powerful reserves pinned at Pas-de-Calais",
+          "spoken": "would hit Pas-de-Calais, not Normandy. It worked. Hitler kept powerful reserves pinned at Pas-de-Calais",
+          "hero": "Beat 16 (75s)",
+          "typed": ""
+        },
+        {
+          "id": 17,
+          "text": "for weeks after June 6, 1944. Once ashore, the battle became fluid and fast. Real divisions had",
+          "spoken": "for weeks after June number, number. Once ashore, the battle became fluid and fast. Real divisions had",
+          "hero": "Beat 17 (80s)",
+          "typed": ""
+        },
+        {
+          "id": 18,
+          "text": "to pull out to rest, refit, or redeploy in secret. The moment one slipped away at night, it left a",
+          "spoken": "to pull out to rest, refit, or redeploy in secret. The moment one slipped away at night, it left a",
+          "hero": "Beat 18 (86s)",
+          "typed": ""
+        },
+        {
+          "id": 19,
+          "text": "gaping hole. If German reconnaissance spotted it, a panzer counterattack could split the American",
+          "spoken": "gaping hole. If German reconnaissance spotted it, a panzer counterattack could split the American",
+          "hero": "Beat 19 (91s)",
+          "typed": ""
+        },
+        {
+          "id": 20,
+          "text": "armies in two. The Allies needed a mobile ghost unit that could rush in, mimic a division of 15",
+          "spoken": "armies in two. The Allies needed a mobile ghost unit that could rush in, mimic a division of number",
+          "hero": "Beat 20 (96s)",
+          "typed": ""
+        },
+        {
+          "id": 21,
+          "text": "to 20,000 men for three or four days, then vanish. The idea came from Colonel Billy Harris and Major",
+          "spoken": "to number,number men for three or four days, then vanish. The idea came from Colonel Billy Harris and Major",
+          "hero": "Beat 21 (101s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T03_recruitment",
+      "lines": [
+        {
+          "id": 22,
+          "text": "Ralph Ingersoll. In January 1944, the Army activated the 23rd Headquarters Special Troops.",
+          "spoken": "Ralph Ingersoll. In January number, the Army activated the numberrd Headquarters Special Troops.",
+          "hero": "Beat 22 (107s)",
+          "typed": ""
+        },
+        {
+          "id": 23,
+          "text": "Recruiters didn't go to infantry camps. They went to the Pratt Institute, Cooper Union, the Art",
+          "spoken": "Recruiters didn't go to infantry camps. They went to the Pratt Institute, Cooper Union, the Art",
+          "hero": "Beat 23 (113s)",
+          "typed": ""
+        },
+        {
+          "id": 24,
+          "text": "Students League of New York, Madison Avenue agencies, theatre companies, and Hollywood sound studios.",
+          "spoken": "Students League of New York, Madison Avenue agencies, theatre companies, and Hollywood sound studios.",
+          "hero": "Beat 24 (117s)",
+          "typed": ""
+        },
+        {
+          "id": 25,
+          "text": "The roster became a who's who of mid-century American art. Private Bill Blass, later a fashion",
+          "spoken": "The roster became a who's who of mid-century American art. Private Bill Blass, later a fashion",
+          "hero": "Beat 25 (122s)",
+          "typed": ""
+        },
+        {
+          "id": 26,
+          "text": "empire, designed camouflage. Ellsworth Kelly, later a celebrated minimalist painter, studied light and",
+          "spoken": "empire, designed camouflage. Ellsworth Kelly, later a celebrated minimalist painter, studied light and",
+          "hero": "Beat 26 (128s)",
+          "typed": ""
+        },
+        {
+          "id": 27,
+          "text": "shadow on decoys. Arthur Singer, later the bird guide illustrator, painted foliage on fake",
+          "spoken": "shadow on decoys. Arthur Singer, later the bird guide illustrator, painted foliage on fake",
+          "hero": "Beat 27 (133s)",
+          "typed": ""
+        },
+        {
+          "id": 28,
+          "text": "vehicles. Art Kane, who took the iconic 1958 jazz photograph, worked in visual deception. The 23rd",
+          "spoken": "vehicles. Art Kane, who took the iconic number jazz photograph, worked in visual deception. The numberrd",
+          "hero": "Beat 28 (138s)",
+          "typed": ""
+        },
+        {
+          "id": 29,
+          "text": "had 82 officers and 1,023 enlisted men, about 1,100 in total in four parts. The 603rd Engineer",
+          "spoken": "had number officers and number,number enlisted men, about number,number in total in four parts. The numberrd Engineer",
+          "hero": "Beat 29 (145s)",
+          "typed": ""
+        },
+        {
+          "id": 30,
+          "text": "Camouflage Battalion for visual deception, the 3132 Signal Service Company for sound, the Signal",
+          "spoken": "Camouflage Battalion for visual deception, the number Signal Service Company for sound, the Signal",
+          "hero": "Beat 30 (151s)",
+          "typed": ""
+        },
+        {
+          "id": 31,
+          "text": "Company Special for radio, and the 406th Combat Engineer Company for security and atmosphere.",
+          "spoken": "Company Special for radio, and the numberth Combat Engineer Company for security and atmosphere.",
+          "hero": "Beat 31 (157s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T04_visual_decoys",
+      "lines": [
+        {
+          "id": 32,
+          "text": "Visual deception was the 603rd's job, and its signature weapon was the inflatable M4 Sherman.",
+          "spoken": "Visual deception was the numberrd's job, and its signature weapon was the inflatable Mnumber Sherman.",
+          "hero": "Beat 32 (162s)",
+          "typed": ""
+        },
+        {
+          "id": 33,
+          "text": "Early decoys were crude wood and burlap, slow to build and easy to break. Partnering with Goodyear",
+          "spoken": "Early decoys were crude wood and burlap, slow to build and easy to break. Partnering with Goodyear",
+          "hero": "Beat 33 (168s)",
+          "typed": ""
+        },
+        {
+          "id": 34,
+          "text": "and Firestone, the 23rd made pneumatic decoys. A rubber Sherman weighed only 93 pounds. Two men",
+          "spoken": "and Firestone, the numberrd made pneumatic decoys. A rubber Sherman weighed only number pounds. Two men",
+          "hero": "Beat 34 (173s)",
+          "typed": ""
+        },
+        {
+          "id": 35,
+          "text": "could fold it, stuff it in a bag, and toss it on a truck. With a small petrol compressor, in about",
+          "spoken": "could fold it, stuff it in a bag, and toss it on a truck. With a small petrol compressor, in about",
+          "hero": "Beat 35 (178s)",
+          "typed": ""
+        },
+        {
+          "id": 36,
+          "text": "20 minutes, it became a full-scale tank, with tracks, a canvas turret, and a wooden dowel for a",
+          "spoken": "number minutes, it became a full-scale tank, with tracks, a canvas turret, and a wooden dowel for a",
+          "hero": "Beat 36 (183s)",
+          "typed": ""
+        },
+        {
+          "id": 37,
+          "text": "gun. They also made inflatable howitzers, anti-aircraft guns, trucks, ambulances,",
+          "spoken": "gun. They also made inflatable howitzers, anti-aircraft guns, trucks, ambulances,",
+          "hero": "Beat 37 (188s)",
+          "typed": ""
+        },
+        {
+          "id": 38,
+          "text": "and fuel bladders. Up close, at 10 feet, you could tell it was fake. The rubber sagged,",
+          "spoken": "and fuel bladders. Up close, at number feet, you could tell it was fake. The rubber sagged,",
+          "hero": "Beat 38 (194s)",
+          "typed": ""
+        },
+        {
+          "id": 39,
+          "text": "there were no steel bolts. But from thousands of feet up, a camera sees outlines, silhouettes,",
+          "spoken": "there were no steel bolts. But from thousands of feet up, a camera sees outlines, silhouettes,",
+          "hero": "Beat 39 (198s)",
+          "typed": ""
+        },
+        {
+          "id": 40,
+          "text": "and shadows, not metal texture. The rubber Shermans were exact scale and cast the precise",
+          "spoken": "and shadows, not metal texture. The rubber Shermans were exact scale and cast the precise",
+          "hero": "Beat 40 (203s)",
+          "typed": ""
+        },
+        {
+          "id": 41,
+          "text": "shadow of real armour. And because the men were artists, they parked them properly, tucked along",
+          "spoken": "shadow of real armour. And because the men were artists, they parked them properly, tucked along",
+          "hero": "Beat 41 (207s)",
+          "typed": ""
+        },
+        {
+          "id": 42,
+          "text": "tree lines and hedges, under camouflage netting, sometimes deliberately leaving a corner flipped",
+          "spoken": "tree lines and hedges, under camouflage netting, sometimes deliberately leaving a corner flipped",
+          "hero": "Beat 42 (213s)",
+          "typed": ""
+        },
+        {
+          "id": 43,
+          "text": "up, because German analysts were trained to spot imperfect camouflage and would read it as",
+          "spoken": "up, because German analysts were trained to spot imperfect camouflage and would read it as",
+          "hero": "Beat 43 (218s)",
+          "typed": ""
+        },
+        {
+          "id": 44,
+          "text": "authentic. A real 30-tonne tank also leaves deep tracks, so the 406th used trackmakers to carve",
+          "spoken": "authentic. A real number-tonne tank also leaves deep tracks, so the numberth used trackmakers to carve",
+          "hero": "Beat 44 (222s)",
+          "typed": ""
+        },
+        {
+          "id": 45,
+          "text": "tread marks into the dirt. When decoys had to move, two men could lift a 30-tonne tank like a sofa,",
+          "spoken": "tread marks into the dirt. When decoys had to move, two men could lift a number-tonne tank like a sofa,",
+          "hero": "Beat 45 (228s)",
+          "typed": ""
+        },
+        {
+          "id": 46,
+          "text": "until an officer yelled at them to drop it before a French farmer saw the impossible.",
+          "spoken": "until an officer yelled at them to drop it before a French farmer saw the impossible.",
+          "hero": "Beat 46 (233s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T05_sonic_deception",
+      "lines": [
+        {
+          "id": 47,
+          "text": "Visuals alone weren't enough. In fog or bad weather, planes couldn't fly,",
+          "spoken": "Visuals alone weren't enough. In fog or bad weather, planes couldn't fly,",
+          "hero": "Beat 47 (237s)",
+          "typed": ""
+        },
+        {
+          "id": 48,
+          "text": "and German listening posts with parabolic microphones listened through the dark for armour.",
+          "spoken": "and German listening posts with parabolic microphones listened through the dark for armour.",
+          "hero": "Beat 48 (241s)",
+          "typed": ""
+        },
+        {
+          "id": 49,
+          "text": "That was the 3132nd's job. With help from Bell Telephone Laboratories,",
+          "spoken": "That was the numbernd's job. With help from Bell Telephone Laboratories,",
+          "hero": "Beat 49 (245s)",
+          "typed": ""
+        },
+        {
+          "id": 50,
+          "text": "sound engineers recorded real armoured divisions on wire recorders, long before cassette tape.",
+          "spoken": "sound engineers recorded real armoured divisions on wire recorders, long before cassette tape.",
+          "hero": "Beat 50 (249s)",
+          "typed": ""
+        },
+        {
+          "id": 51,
+          "text": "Diesel engines coughing and freezing mud, treads screeching on cobblestones, men digging foxholes,",
+          "spoken": "Diesel engines coughing and freezing mud, treads screeching on cobblestones, men digging foxholes,",
+          "hero": "Beat 51 (254s)",
+          "typed": ""
+        },
+        {
+          "id": 52,
+          "text": "mess kits clattering, hammers building pontoon bridges, hundreds of men marching on gravel.",
+          "spoken": "mess kits clattering, hammers building pontoon bridges, hundreds of men marching on gravel.",
+          "hero": "Beat 52 (259s)",
+          "typed": ""
+        },
+        {
+          "id": 53,
+          "text": "The tracks were mastered onto 16-inch discs and wire spools, sorted by weather, distance,",
+          "spoken": "The tracks were mastered onto number-inch discs and wire spools, sorted by weather, distance,",
+          "hero": "Beat 53 (264s)",
+          "typed": ""
+        },
+        {
+          "id": 54,
+          "text": "and terrain. The 3132nd mounted massive, 500-pound speakers on M3 half-tracks,",
+          "spoken": "and terrain. The numbernd mounted massive, number-pound speakers on Mnumber half-tracks,",
+          "hero": "Beat 54 (269s)",
+          "typed": ""
+        },
+        {
+          "id": 55,
+          "text": "with a range of up to 15 miles. On a dark river valley, an engineer could fade the sound of",
+          "spoken": "with a range of up to number miles. On a dark river valley, an engineer could fade the sound of",
+          "hero": "Beat 55 (274s)",
+          "typed": ""
+        },
+        {
+          "id": 56,
+          "text": "idling tanks from one half-track to the next, 500 yards down the road. And to a German listening",
+          "spoken": "idling tanks from one half-track to the next, number yards down the road. And to a German listening",
+          "hero": "Beat 56 (279s)",
+          "typed": ""
+        },
+        {
+          "id": 57,
+          "text": "post across the river, a whole tank column was rumbling past from left to right.",
+          "spoken": "post across the river, a whole tank column was rumbling past from left to right.",
+          "hero": "Beat 57 (284s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T06_radio_atmosphere",
+      "lines": [
+        {
+          "id": 58,
+          "text": "Then there was radio. Every division had its own radio network. And every Morse operator",
+          "spoken": "Then there was radio. Every division had its own radio network. And every Morse operator",
+          "hero": "Beat 58 (288s)",
+          "typed": ""
+        },
+        {
+          "id": 59,
+          "text": "had a personal style. Speed, rhythm, pauses, pressure, called his fist. German intelligence",
+          "spoken": "had a personal style. Speed, rhythm, pauses, pressure, called his fist. German intelligence",
+          "hero": "Beat 59 (292s)",
+          "typed": ""
+        },
+        {
+          "id": 60,
+          "text": "kept index cards on individual operators. If a division went radio silent, the Germans knew it",
+          "spoken": "kept index cards on individual operators. If a division went radio silent, the Germans knew it",
+          "hero": "Beat 60 (297s)",
+          "typed": ""
+        },
+        {
+          "id": 61,
+          "text": "was moving. So weeks before a real division pulled out, Ghost Army operators sat beside",
+          "spoken": "was moving. So weeks before a real division pulled out, Ghost Army operators sat beside",
+          "hero": "Beat 61 (302s)",
+          "typed": ""
+        },
+        {
+          "id": 62,
+          "text": "its operators learning to forge their fists. When the real division slipped away under radio",
+          "spoken": "its operators learning to forge their fists. When the real division slipped away under radio",
+          "hero": "Beat 62 (306s)",
+          "typed": ""
+        },
+        {
+          "id": 63,
+          "text": "silence, the Ghost Army stayed behind, used the same call signs, and kept sending routine traffic.",
+          "spoken": "silence, the Ghost Army stayed behind, used the same call signs, and kept sending routine traffic.",
+          "hero": "Beat 63 (311s)",
+          "typed": ""
+        },
+        {
+          "id": 64,
+          "text": "Supply requests for socks and grease, weather reports, patrol skirmishes, fake confusion.",
+          "spoken": "Supply requests for socks and grease, weather reports, patrol skirmishes, fake confusion.",
+          "hero": "Beat 64 (316s)",
+          "typed": ""
+        },
+        {
+          "id": 65,
+          "text": "German monitors checked the fists and reported to Berlin that the division was still in its",
+          "spoken": "German monitors checked the fists and reported to Berlin that the division was still in its",
+          "hero": "Beat 65 (321s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T07_danger_brest",
+      "lines": [
+        {
+          "id": 66,
+          "text": "trenches. The last layer was atmosphere, pure acting. If a town supposedly held a division,",
+          "spoken": "trenches. The last layer was atmosphere, pure acting. If a town supposedly held a division,",
+          "hero": "Beat 66 (325s)",
+          "typed": ""
+        },
+        {
+          "id": 67,
+          "text": "people expected to see soldiers. A convoy of four or five empty trucks would drive through",
+          "spoken": "people expected to see soldiers. A convoy of four or five empty trucks would drive through",
+          "hero": "Beat 67 (330s)",
+          "typed": ""
+        },
+        {
+          "id": 68,
+          "text": "a French village, two men poking their heads out under the tarp to look like 30 infantrymen. Then",
+          "spoken": "a French village, two men poking their heads out under the tarp to look like number infantrymen. Then",
+          "hero": "Beat 68 (335s)",
+          "typed": ""
+        },
+        {
+          "id": 69,
+          "text": "drive into the woods, change bumper stencils and shoulder patches, and drive back through",
+          "spoken": "drive into the woods, change bumper stencils and shoulder patches, and drive back through",
+          "hero": "Beat 69 (339s)",
+          "typed": ""
+        },
+        {
+          "id": 70,
+          "text": "20 minutes later as a different unit. Officers in pressed uniforms with fake general stars",
+          "spoken": "number minutes later as a different unit. Officers in pressed uniforms with fake general stars",
+          "hero": "Beat 70 (343s)",
+          "typed": ""
+        },
+        {
+          "id": 71,
+          "text": "would sit in bistros, unfold maps with big red arrows, order wine, and whisper just loud",
+          "spoken": "would sit in bistros, unfold maps with big red arrows, order wine, and whisper just loud",
+          "hero": "Beat 71 (348s)",
+          "typed": ""
+        },
+        {
+          "id": 72,
+          "text": "enough for the waiter to hear that the main push was ready by dawn. Within an hour, the",
+          "spoken": "enough for the waiter to hear that the main push was ready by dawn. Within an hour, the",
+          "hero": "Beat 72 (353s)",
+          "typed": ""
+        },
+        {
+          "id": 73,
+          "text": "rumour was on its way to a German intelligence bunker. They did all of this dangerously close",
+          "spoken": "rumour was on its way to a German intelligence bunker. They did all of this dangerously close",
+          "hero": "Beat 73 (357s)",
+          "typed": ""
+        },
+        {
+          "id": 74,
+          "text": "to the front, often within artillery range, with nothing between them and the German army but",
+          "spoken": "to the front, often within artillery range, with nothing between them and the German army but",
+          "hero": "Beat 74 (361s)",
+          "typed": ""
+        },
+        {
+          "id": 75,
+          "text": "rubber and canvas. They carried only .50 calibre machine guns for protection. If the Germans had",
+          "spoken": "rubber and canvas. They carried only .number calibre machine guns for protection. If the Germans had",
+          "hero": "Beat 75 (365s)",
+          "typed": ""
+        },
+        {
+          "id": 76,
+          "text": "discovered the deception and attacked in force, a unit of 1,100 lightly armed artists would have",
+          "spoken": "discovered the deception and attacked in force, a unit of number,number lightly armed artists would have",
+          "hero": "Beat 76 (370s)",
+          "typed": ""
+        },
+        {
+          "id": 77,
+          "text": "been slaughtered. That danger was the price of the illusion, and it never went away, from Normandy to",
+          "spoken": "been slaughtered. That danger was the price of the illusion, and it never went away, from Normandy to",
+          "hero": "Beat 77 (375s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T08_bettenberg_bulge",
+      "lines": [
+        {
+          "id": 78,
+          "text": "the Rhine. Their baptism by fire was Brest in August 1944. About 38,000 German troops under",
+          "spoken": "the Rhine. Their baptism by fire was Brest in August number. About number,number German troops under",
+          "hero": "Beat 78 (380s)",
+          "typed": ""
+        },
+        {
+          "id": 79,
+          "text": "paratrooper general Hermann Bernhard Ramcke held the port and concrete fortifications. Major",
+          "spoken": "paratrooper general Hermann Bernhard Ramcke held the port and concrete fortifications. Major",
+          "hero": "Beat 79 (387s)",
+          "typed": ""
+        },
+        {
+          "id": 80,
+          "text": "General Troy Middleton's 8th Corps planned to attack on August 25th. The Ghost Army's job was",
+          "spoken": "General Troy Middleton's numberth Corps planned to attack on August numberth. The Ghost Army's job was",
+          "hero": "Beat 80 (392s)",
+          "typed": ""
+        },
+        {
+          "id": 81,
+          "text": "to inflate the apparent size of the American force and draw German attention to the flanks",
+          "spoken": "to inflate the apparent size of the American force and draw German attention to the flanks",
+          "hero": "Beat 81 (396s)",
+          "typed": ""
+        },
+        {
+          "id": 82,
+          "text": "by pretending to be two tank battalions from the 6th Armoured Division, which had actually withdrawn",
+          "spoken": "by pretending to be two tank battalions from the numberth Armoured Division, which had actually withdrawn",
+          "hero": "Beat 82 (400s)",
+          "typed": ""
+        },
+        {
+          "id": 83,
+          "text": "two weeks earlier. They inflated dummy tanks, played armoured sounds, and faked radio traffic.",
+          "spoken": "two weeks earlier. They inflated dummy tanks, played armoured sounds, and faked radio traffic.",
+          "hero": "Beat 83 (404s)",
+          "typed": ""
+        },
+        {
+          "id": 84,
+          "text": "It did draw attention to the flanks, but it did not make Ramcke surrender, and it did not weaken",
+          "spoken": "It did draw attention to the flanks, but it did not make Ramcke surrender, and it did not weaken",
+          "hero": "Beat 84 (409s)",
+          "typed": ""
+        },
+        {
+          "id": 85,
+          "text": "the centre enough to end the siege. Ramcke had 38,000 men, not 21,000, and held out for 27 more",
+          "spoken": "the centre enough to end the siege. Ramcke had number,number men, not number,number, and held out for number more",
+          "hero": "Beat 85 (415s)",
+          "typed": ""
+        },
+        {
+          "id": 86,
+          "text": "days. Brest did not fall until September 18, 1944. In September 1944 came Operation Bettenberg on the",
+          "spoken": "days. Brest did not fall until September number, number. In September number came Operation Bettenberg on the",
+          "hero": "Beat 86 (422s)",
+          "typed": ""
+        },
+        {
+          "id": 87,
+          "text": "Moselle in Luxembourg. Patton's 3rd Army had outrun its fuel, and 20th Corps was attacking Metz",
+          "spoken": "Moselle in Luxembourg. Patton's numberrd Army had outrun its fuel, and numberth Corps was attacking Metz",
+          "hero": "Beat 87 (429s)",
+          "typed": ""
+        },
+        {
+          "id": 88,
+          "text": "while the 90th Infantry contained it from the west. That left only part of the 3rd Cavalry",
+          "spoken": "while the numberth Infantry contained it from the west. That left only part of the numberrd Cavalry",
+          "hero": "Beat 88 (434s)",
+          "typed": ""
+        },
+        {
+          "id": 89,
+          "text": "Group to fill a 50-mile gap to the north, nearly 70 miles between the 90th's command post and the",
+          "spoken": "Group to fill a number-mile gap to the north, nearly number miles between the numberth's command post and the",
+          "hero": "Beat 89 (439s)",
+          "typed": ""
+        },
+        {
+          "id": 90,
+          "text": "nearest V Corps division. The Ghost Army was thrown into the gap, in the guise of the 6th",
+          "spoken": "nearest V Corps division. The Ghost Army was thrown into the gap, in the guise of the numberth",
+          "hero": "Beat 90 (445s)",
+          "typed": ""
+        },
+        {
+          "id": 91,
+          "text": "Armoured Division, to draw pressure away from Metz and reinforce the 43rd Cavalry Squadron.",
+          "spoken": "Armoured Division, to draw pressure away from Metz and reinforce the numberrd Cavalry Squadron.",
+          "hero": "Beat 91 (449s)",
+          "typed": ""
+        },
+        {
+          "id": 92,
+          "text": "Originally scheduled for 60 hours, it was held for seven days and nights. They inflated rubber",
+          "spoken": "Originally scheduled for number hours, it was held for seven days and nights. They inflated rubber",
+          "hero": "Beat 92 (454s)",
+          "typed": ""
+        },
+        {
+          "id": 93,
+          "text": "howitzers, painted fake observation posts, moved sound trucks from hill to hill, and flooded the",
+          "spoken": "howitzers, painted fake observation posts, moved sound trucks from hill to hill, and flooded the",
+          "hero": "Beat 93 (459s)",
+          "typed": ""
+        },
+        {
+          "id": 94,
+          "text": "airwaves with fake 6th armoured traffic. German patrols saw smoke from mess kitchens, tank barrels",
+          "spoken": "airwaves with fake numberth armoured traffic. German patrols saw smoke from mess kitchens, tank barrels",
+          "hero": "Beat 94 (465s)",
+          "typed": ""
+        },
+        {
+          "id": 95,
+          "text": "and tree lines, and heard sentries in the fog. They concluded the 6th Armoured was dug in deep",
+          "spoken": "and tree lines, and heard sentries in the fog. They concluded the numberth Armoured was dug in deep",
+          "hero": "Beat 95 (470s)",
+          "typed": ""
+        },
+        {
+          "id": 96,
+          "text": "and never attacked that sector. It worked as a diversion, but Metz was not captured then.",
+          "spoken": "and never attacked that sector. It worked as a diversion, but Metz was not captured then.",
+          "hero": "Beat 96 (475s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T09_viersen_rhine",
+      "lines": [
+        {
+          "id": 97,
+          "text": "That would take months longer. Then came December 1944 and the Battle of the Bulge. On December 16,",
+          "spoken": "That would take months longer. Then came December number and the Battle of the Bulge. On December number,",
+          "hero": "Beat 97 (480s)",
+          "typed": ""
+        },
+        {
+          "id": 98,
+          "text": "Hitler threw a quarter of a million men and thousands of tanks through the Ardennes.",
+          "spoken": "Hitler threw a quarter of a million men and thousands of tanks through the Ardennes.",
+          "hero": "Beat 98 (485s)",
+          "typed": ""
+        },
+        {
+          "id": 99,
+          "text": "Patton promised to turn the 3rd Army 90 degrees north and march over 100 miles through blizzards",
+          "spoken": "Patton promised to turn the numberrd Army number degrees north and march over number miles through blizzards",
+          "hero": "Beat 99 (490s)",
+          "typed": ""
+        },
+        {
+          "id": 100,
+          "text": "to relieve the 101st Airborne at Bastogne. His 80th Infantry and 4th Armoured Divisions",
+          "spoken": "to relieve the numberst Airborne at Bastogne. His numberth Infantry and numberth Armoured Divisions",
+          "hero": "Beat 100 (495s)",
+          "typed": ""
+        },
+        {
+          "id": 101,
+          "text": "were committed to counterattack the south flank of the salient. On December 22,",
+          "spoken": "were committed to counterattack the south flank of the salient. On December number,",
+          "hero": "Beat 101 (500s)",
+          "typed": ""
+        },
+        {
+          "id": 102,
+          "text": "the Ghost Army got Operation Kodak, a radio-only deception. No inflatable tanks,",
+          "spoken": "the Ghost Army got Operation Kodak, a radio-only deception. No inflatable tanks,",
+          "hero": "Beat 102 (504s)",
+          "typed": ""
+        },
+        {
+          "id": 103,
+          "text": "no sound trucks in the snow. Signal trucks were set up southeast of the real divisions",
+          "spoken": "no sound trucks in the snow. Signal trucks were set up southeast of the real divisions",
+          "hero": "Beat 103 (509s)",
+          "typed": ""
+        },
+        {
+          "id": 104,
+          "text": "to make German radio intelligence think the 80th and 4th Armoured were sitting in reserve near",
+          "spoken": "to make German radio intelligence think the numberth and numberth Armoured were sitting in reserve near",
+          "hero": "Beat 104 (513s)",
+          "typed": ""
+        },
+        {
+          "id": 105,
+          "text": "Eckendorf, not moving north. That helped mask Patton's move, and his divisions raced north",
+          "spoken": "Eckendorf, not moving north. That helped mask Patton's move, and his divisions raced north",
+          "hero": "Beat 105 (518s)",
+          "typed": ""
+        },
+        {
+          "id": 106,
+          "text": "and broke the siege at Bastogne. The masterpiece came in March 1945, Operation Viersen. Montgomery",
+          "spoken": "and broke the siege at Bastogne. The masterpiece came in March number, Operation Viersen. Montgomery",
+          "hero": "Beat 106 (523s)",
+          "typed": ""
+        },
+        {
+          "id": 107,
+          "text": "was preparing Operation Plunder, the Rhine Crossing, and the American assault was led by",
+          "spoken": "was preparing Operation Plunder, the Rhine Crossing, and the American assault was led by",
+          "hero": "Beat 107 (528s)",
+          "typed": ""
+        },
+        {
+          "id": 108,
+          "text": "the 30th and 79th Infantry Divisions, due to cross near Wesel. The Ghost Army was to impersonate",
+          "spoken": "the numberth and numberth Infantry Divisions, due to cross near Wesel. The Ghost Army was to impersonate",
+          "hero": "Beat 108 (532s)",
+          "typed": ""
+        },
+        {
+          "id": 109,
+          "text": "those two divisions, about 40,000 men in total, and convince the Germans the crossing would happen",
+          "spoken": "those two divisions, about number,number men in total, and convince the Germans the crossing would happen",
+          "hero": "Beat 109 (537s)",
+          "typed": ""
+        },
+        {
+          "id": 110,
+          "text": "somewhere else. It was the largest deception the Ghost Army ever staged, near Viersen,",
+          "spoken": "somewhere else. It was the largest deception the Ghost Army ever staged, near Viersen,",
+          "hero": "Beat 110 (542s)",
+          "typed": ""
+        },
+        {
+          "id": 111,
+          "text": "10 miles south of the real crossing. 1,100 men deployed over 600 decoys, hundreds of rubber",
+          "spoken": "number miles south of the real crossing. number,number men deployed over number decoys, hundreds of rubber",
+          "hero": "Beat 111 (547s)",
+          "typed": ""
+        },
+        {
+          "id": 112,
+          "text": "tanks, tank destroyers, artillery parks, and mock trucks, plus canvas field hospitals with red",
+          "spoken": "tanks, tank destroyers, artillery parks, and mock trucks, plus canvas field hospitals with red",
+          "hero": "Beat 112 (552s)",
+          "typed": ""
+        },
+        {
+          "id": 113,
+          "text": "crosses and fake supply depots full of painted ammunition crates. Under smoke screens and",
+          "spoken": "crosses and fake supply depots full of painted ammunition crates. Under smoke screens and",
+          "hero": "Beat 113 (557s)",
+          "typed": ""
+        },
+        {
+          "id": 114,
+          "text": "darkness, sound crews blasted recordings of assault craft, pontoon hammers, and idling",
+          "spoken": "darkness, sound crews blasted recordings of assault craft, pontoon hammers, and idling",
+          "hero": "Beat 114 (562s)",
+          "typed": ""
+        },
+        {
+          "id": 115,
+          "text": "outboard engines, while radio operators faked a whole network of two division headquarters,",
+          "spoken": "outboard engines, while radio operators faked a whole network of two division headquarters,",
+          "hero": "Beat 115 (566s)",
+          "typed": ""
+        },
+        {
+          "id": 116,
+          "text": "regiments, and artillery battalions. German reconnaissance reported the main effort was",
+          "spoken": "regiments, and artillery battalions. German reconnaissance reported the main effort was",
+          "hero": "Beat 116 (571s)",
+          "typed": ""
+        },
+        {
+          "id": 117,
+          "text": "massing to the south. In German artillery, anti-tank units and reserves were shifted",
+          "spoken": "massing to the south. In German artillery, anti-tank units and reserves were shifted",
+          "hero": "Beat 117 (575s)",
+          "typed": ""
+        },
+        {
+          "id": 118,
+          "text": "10 miles south to meet it. On the night of March 23, 1945, the real 30th and 79th crossed at Wesel",
+          "spoken": "number miles south to meet it. On the night of March number, number, the real numberth and numberth crossed at Wesel",
+          "hero": "Beat 118 (579s)",
+          "typed": ""
+        },
+        {
+          "id": 119,
+          "text": "with staggering speed and minimal casualties. While 10 miles south, German guns fired on rubber",
+          "spoken": "with staggering speed and minimal casualties. While number miles south, German guns fired on rubber",
+          "hero": "Beat 119 (586s)",
+          "typed": ""
+        },
+        {
+          "id": 120,
+          "text": "and canvas instead of steel. Across 11 months in Europe, the 23rd suffered three men killed",
+          "spoken": "and canvas instead of steel. Across number months in Europe, the numberrd suffered three men killed",
+          "hero": "Beat 120 (591s)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T10_legacy",
+      "lines": [
+        {
+          "id": 121,
+          "text": "and about 30 wounded. Historians estimate their 22 operations saved between 15,000 and 30,000",
+          "spoken": "and about number wounded. Historians estimate their number operations saved between number,number and number,number",
+          "hero": "Beat 121 (596s)",
+          "typed": ""
+        },
+        {
+          "id": 122,
+          "text": "American lives by drawing fire away, plugging gaps, and misleading counterattacks. Think about",
+          "spoken": "American lives by drawing fire away, plugging gaps, and misleading counterattacks. Think about",
+          "hero": "Beat 122 (602s)",
+          "typed": ""
+        },
+        {
+          "id": 123,
+          "text": "that. Tens of thousands of young men came home, married, raised children, and lived full lives,",
+          "spoken": "that. Tens of thousands of young men came home, married, raised children, and lived full lives,",
+          "hero": "Beat 123 (607s)",
+          "typed": ""
+        },
+        {
+          "id": 124,
+          "text": "never knowing they didn't catch an 88mm shell in a frozen foxhole because 20-year-old art students",
+          "spoken": "never knowing they didn't catch an numbermm shell in a frozen foxhole because number-year-old art students",
+          "hero": "Beat 124 (612s)",
+          "typed": ""
+        },
+        {
+          "id": 125,
+          "text": "had stayed up all night in the rain inflating a rubber tank and playing diesel engines on a wire",
+          "spoken": "had stayed up all night in the rain inflating a rubber tank and playing diesel engines on a wire",
+          "hero": "Beat 125 (618s)",
+          "typed": ""
+        },
+        {
+          "id": 126,
+          "text": "recorder. When the war ended in May 1945, there were no ticker tape parades for the Ghost Army.",
+          "spoken": "recorder. When the war ended in May number, there were no ticker tape parades for the Ghost Army.",
+          "hero": "Beat 126 (623s)",
+          "typed": ""
+        },
+        {
+          "id": 127,
+          "text": "No headlines, no medals. The Pentagon classified the whole unit top secret, and the men signed",
+          "spoken": "No headlines, no medals. The Pentagon classified the whole unit top secret, and the men signed",
+          "hero": "Beat 127 (629s)",
+          "typed": ""
+        },
+        {
+          "id": 128,
+          "text": "non-disclosure agreements. They couldn't tell journalists, friends, even their wives and",
+          "spoken": "non-disclosure agreements. They couldn't tell journalists, friends, even their wives and",
+          "hero": "Beat 128 (634s)",
+          "typed": ""
+        },
+        {
+          "id": 129,
+          "text": "children what they'd done. They went back to sketchbooks, design studios, and canvas.",
+          "spoken": "children what they'd done. They went back to sketchbooks, design studios, and canvas.",
+          "hero": "Beat 129 (638s)",
+          "typed": ""
+        },
+        {
+          "id": 130,
+          "text": "For more than half a century, when grandchildren asked what they'd done during the Second World",
+          "spoken": "For more than half a century, when grandchildren asked what they'd done during the Second World",
+          "hero": "Beat 130 (642s)",
+          "typed": ""
+        },
+        {
+          "id": 131,
+          "text": "War, they just smiled and said they'd handled camouflage and supply logistics. It wasn't until",
+          "spoken": "War, they just smiled and said they'd handled camouflage and supply logistics. It wasn't until",
+          "hero": "Beat 131 (646s)",
+          "typed": ""
+        },
+        {
+          "id": 132,
+          "text": "1996 that the government declassified the mission, and in 2022, President Joe Biden signed",
+          "spoken": "number that the government declassified the mission, and in number, President Joe Biden signed",
+          "hero": "Beat 132 (651s)",
+          "typed": ""
+        },
+        {
+          "id": 133,
+          "text": "the Ghost Army Congressional Gold Medal Act, awarding the nation's highest civilian honour to",
+          "spoken": "the Ghost Army Congressional Gold Medal Act, awarding the nation's highest civilian honour to",
+          "hero": "Beat 133 (656s)",
+          "typed": ""
+        },
+        {
+          "id": 134,
+          "text": "the handful of surviving veterans still alive to receive it. Most of the men had already passed",
+          "spoken": "the handful of surviving veterans still alive to receive it. Most of the men had already passed",
+          "hero": "Beat 134 (661s)",
+          "typed": ""
+        },
+        {
+          "id": 135,
+          "text": "away, but their truth was finally in the history books. In the darkest chapters of the 20th century,",
+          "spoken": "away, but their truth was finally in the history books. In the darkest chapters of the numberth century,",
+          "hero": "Beat 135 (665s)",
+          "typed": ""
+        },
+        {
+          "id": 136,
+          "text": "1,100 dreamers, painters, and sound engineers proved that violence can be outmanoeuvred by",
+          "spoken": "number,number dreamers, painters, and sound engineers proved that violence can be outmanoeuvred by",
+          "hero": "Beat 136 (670s)",
+          "typed": ""
+        },
+        {
+          "id": 137,
+          "text": "imagination, that art can be an instrument of salvation, and that sometimes the quietest,",
+          "spoken": "imagination, that art can be an instrument of salvation, and that sometimes the quietest,",
+          "hero": "Beat 137 (676s)",
+          "typed": ""
+        },
+        {
+          "id": 138,
+          "text": "most heroic thing you can do on a battlefield is to save 30,000 lives with nothing more than",
+          "spoken": "most heroic thing you can do on a battlefield is to save number,number lives with nothing more than",
+          "hero": "Beat 138 (680s)",
+          "typed": ""
+        },
+        {
+          "id": 139,
+          "text": "an air compressor, a paintbrush, and the courage to make the impossible look real.",
+          "spoken": "an air compressor, a paintbrush, and the courage to make the impossible look real.",
+          "hero": "Beat 139 (685s)",
+          "typed": ""
+        },
+        {
+          "id": 140,
+          "text": "If you want me to make more videos like this, subscribe and watch the next video right here.",
+          "spoken": "If you want me to make more videos like this, subscribe and watch the next video right here.",
+          "hero": "Beat 140 (689s)",
+          "typed": ""
+        }
+      ]
+    }
+  ]
+}

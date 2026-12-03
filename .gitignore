@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+out/chunks/
+out/probe/
+out/*.mp4
+out/*.jpg
+audio/sfx.wav
+audio/narration.m4a
+audio/takes/
+audio/trimmed/
+audio/lines/
