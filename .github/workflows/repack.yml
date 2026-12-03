@@ -1,0 +1,51 @@
+name: Repack and Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Workflow run ID to download from"
+        type: string
+        default: "47062195731"
+      crf:
+        description: "Video compression (23 = ~500MB, 20 = ~900MB)"
+        type: string
+        default: "23"
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  repack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Run #2 artifact inside GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p work
+          gh run download ${{ inputs.run_id }} --repo ${{ github.repository }} -n final-documentary -D work
+          ls -lh work
+
+      - name: Compress to fast-download 1080p MP4
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -y -v error -i work/final_captioned.mp4 \
+            -c:v libx264 -crf ${{ inputs.crf }} -preset medium -pix_fmt yuv420p \
+            -c:a copy -movflags +faststart \
+            work/Battle_of_Karansebes_1080p.mp4
+          ls -lh work/Battle_of_Karansebes_1080p.mp4
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v1.0-render-${{ github.run_number }}"
+          gh release create "$TAG" \
+            work/Battle_of_Karansebes_1080p.mp4 \
+            work/captions.srt \
+            --repo ${{ github.repository }} \
+            --title "The Battle of Karansebes (1080p)" \
+            --notes "Compressed 1080p render from Run #${{ inputs.run_id }} (CRF ${{ inputs.crf }})."
