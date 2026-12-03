@@ -1,0 +1,1625 @@
+{
+  "title": "The Battle of Karánsebes (1788)",
+  "takes": [
+    {
+      "take": "T01_opening",
+      "lines": [
+        {
+          "id": 1,
+          "text": "Hello. A lot of people have this really interesting concept in their heads whenever they think about military disasters.",
+          "spoken": "Hello. A lot of people have this really interesting concept in their heads whenever they think about military disasters.",
+          "hero": "18th-century siege engraving (Chotyn 1788)",
+          "typed": "MILITARY DISASTERS"
+        },
+        {
+          "id": 2,
+          "text": "Usually, when we picture an army suffering a catastrophic, humiliating defeat,",
+          "spoken": "Usually, when we picture an army suffering a catastrophic, humiliating defeat,",
+          "hero": "Ottoman main army advancing (1788)",
+          "typed": ""
+        },
+        {
+          "id": 3,
+          "text": "our brains immediately imagine a brilliant enemy general executing a genius flanking maneuver,",
+          "spoken": "our brains immediately imagine a brilliant enemy general executing a genius flanking maneuver,",
+          "hero": "Tactical flank arrows on Europe map",
+          "typed": "FLANKING MANEUVER"
+        },
+        {
+          "id": 4,
+          "text": "a devastating surprise ambush in a foggy valley, or an overwhelming technological advantage.",
+          "spoken": "a devastating surprise ambush in a foggy valley, or an overwhelming technological advantage.",
+          "hero": "Ottoman Janissary commander on horseback",
+          "typed": "SURPRISE AMBUSH"
+        },
+        {
+          "id": 5,
+          "text": "I cringe whenever people talk about military history like it's just a game of chess",
+          "spoken": "I cringe whenever people talk about military history like it's just a game of chess",
+          "hero": "Chess/parade-ground framing",
+          "typed": "NOT CHESS"
+        },
+        {
+          "id": 6,
+          "text": "played by stone-faced masterminds who have complete, god-like control over their troops.",
+          "spoken": "played by stone-faced masterminds who have complete, god-like control over their troops.",
+          "hero": "Portrait of Emperor Joseph II",
+          "typed": ""
+        },
+        {
+          "id": 7,
+          "text": "In reality, human beings in high-stress, life-or-death situations do not behave like rational chess pieces on a board.",
+          "spoken": "In reality, human beings in high-stress, life-or-death situations do not behave like rational chess pieces on a board.",
+          "hero": "Habsburg Grenadiers archival print",
+          "typed": ""
+        },
+        {
+          "id": 8,
+          "text": "Throughout history, fear, exhaustion, miscommunication, and plain old human stupidity have destroyed far more armies than tactical genius ever has.",
+          "spoken": "Throughout history, fear, exhaustion, miscommunication, and plain old human stupidity have destroyed far more armies than tactical genius ever has.",
+          "hero": "Big distressed HUMAN STUPIDITY block",
+          "typed": "HUMAN STUPIDITY"
+        },
+        {
+          "id": 9,
+          "text": "And there is perhaps no single event in the entire military history of planet Earth",
+          "spoken": "And there is perhaps no single event in the entire military history of planet Earth",
+          "hero": "Map zooms toward Banat / Romania",
+          "typed": ""
+        },
+        {
+          "id": 10,
+          "text": "that demonstrates this quite as spectacularly as the Battle of Karánsebes in September 1788.",
+          "spoken": "that demonstrates this quite as spectacularly as the Battle of Karánsebes in September seventeen eighty-eight.",
+          "hero": "Karánsebes map pin and 1788 headline",
+          "typed": "SEPTEMBER 1788 · KARÁNSEBES"
+        },
+        {
+          "id": 11,
+          "text": "During the Austro-Turkish War, a massive, professional imperial army of one hundred thousand men—",
+          "spoken": "During the Austro-Turkish War, a massive, professional imperial army of one hundred thousand men—",
+          "hero": "Counter rolling to 100,000 MEN",
+          "typed": "100,000 MEN"
+        },
+        {
+          "id": 12,
+          "text": "commanded in person by the Holy Roman Emperor himself—was marching through the dark",
+          "spoken": "commanded in person by the Holy Roman Emperor himself—was marching through the dark",
+          "hero": "Joseph II portrait tied to Karánsebes",
+          "typed": "JOSEPH II"
+        },
+        {
+          "id": 13,
+          "text": "toward the Ottoman frontier in what is now modern-day Romania.",
+          "spoken": "toward the Ottoman frontier in what is now modern-day Romania.",
+          "hero": "Route toward Banat frontier on map",
+          "typed": "OTTOMAN FRONTIER"
+        },
+        {
+          "id": 14,
+          "text": "They did not get ambushed by elite Turkish Janissaries. They did not walk into a tactical trap.",
+          "spoken": "They did not get ambushed by elite Turkish Janissaries. They did not walk into a tactical trap.",
+          "hero": "Janissary print with pen strike",
+          "typed": "NO AMBUSH"
+        },
+        {
+          "id": 15,
+          "text": "In fact, the Ottoman army wasn't even within miles of the battlefield.",
+          "spoken": "In fact, the Ottoman army wasn't even within miles of the battlefield.",
+          "hero": "Map circle around empty Karánsebes",
+          "typed": ""
+        },
+        {
+          "id": 16,
+          "text": "Instead, the Austrian army managed to get into a drunken brawl over a few barrels of schnapps,",
+          "spoken": "Instead, the Austrian army managed to get into a drunken brawl over a few barrels of schnapps,",
+          "hero": "Wooden barrels print",
+          "typed": "SCHNAPPS BRAWL"
+        },
+        {
+          "id": 17,
+          "text": "mishear their own officers' commands across a language barrier, mistake their own retreating cavalry for Ottoman soldiers,",
+          "spoken": "mishear their own officers' commands across a language barrier, mistake their own retreating cavalry for Ottoman soldiers,",
+          "hero": "Hungarian hussars print",
+          "typed": "FRIENDLY FIRE"
+        },
+        {
+          "id": 18,
+          "text": "open fire on themselves with heavy artillery in the pitch dark,",
+          "spoken": "open fire on themselves with heavy artillery in the pitch dark,",
+          "hero": "18th-century cannon print",
+          "typed": ""
+        },
+        {
+          "id": 19,
+          "text": "knock the Holy Roman Emperor off his horse into a muddy creek,",
+          "spoken": "knock the Holy Roman Emperor off his horse into a muddy creek,",
+          "hero": "18th-century cannon print (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 20,
+          "text": "and completely rout in total pandemonium.",
+          "spoken": "and completely rout in total pandemonium.",
+          "hero": "Stamp: PANDEMONIUM",
+          "typed": "PANDEMONIUM"
+        },
+        {
+          "id": 21,
+          "text": "By the time the actual Ottoman army leisurely rode up to the town two days later,",
+          "spoken": "By the time the actual Ottoman army leisurely rode up to the town two days later,",
+          "hero": "1788 Ottoman army engraving",
+          "typed": "SEPTEMBER 24"
+        },
+        {
+          "id": 22,
+          "text": "they found thousands of dead and wounded soldiers lying in the grass,",
+          "spoken": "they found thousands of dead and wounded soldiers lying in the grass,",
+          "hero": "Chalk tally marks",
+          "typed": ""
+        },
+        {
+          "id": 23,
+          "text": "surrounded by abandoned cannons, overturned baggage wagons, and shattered equipment.",
+          "spoken": "surrounded by abandoned cannons, overturned baggage wagons, and shattered equipment.",
+          "hero": "Abandoned cannon print",
+          "typed": ""
+        },
+        {
+          "id": 24,
+          "text": "The Austrian army had fought a full-scale battle entirely against itself—and lost.",
+          "spoken": "The Austrian army had fought a full-scale battle entirely against itself—and lost.",
+          "hero": "Stamp: SELF-INFLICTED",
+          "typed": "SELF-INFLICTED"
+        }
+      ]
+    },
+    {
+      "take": "T02_historiography",
+      "lines": [
+        {
+          "id": 25,
+          "text": "Now, for over two centuries, this incident has lived in that weird historical twilight zone",
+          "spoken": "Now, for over two centuries, this incident has lived in that weird historical twilight zone",
+          "hero": "Myth vs History headline",
+          "typed": "MYTH VS HISTORY"
+        },
+        {
+          "id": 26,
+          "text": "between unbelievable comedy and military myth.",
+          "spoken": "between unbelievable comedy and military myth.",
+          "hero": "Two cards: COMEDY / MYTH",
+          "typed": ""
+        },
+        {
+          "id": 27,
+          "text": "Some nineteenth-century accounts exaggerated the casualty count to an insane ten thousand dead,",
+          "spoken": "Some nineteenth-century accounts exaggerated the casualty count to an insane ten thousand dead,",
+          "hero": "Counter 10,000 with EXAGGERATED stamp",
+          "typed": "10,000 DEAD?"
+        },
+        {
+          "id": 28,
+          "text": "while modern military historians have dug through the Habsburg imperial war archives to separate the myth from the reality.",
+          "spoken": "while modern military historians have dug through the Habsburg imperial war archives to separate the myth from the reality.",
+          "hero": "Habsburg War Archives PaperDoc",
+          "typed": "VIENNA WAR ARCHIVES"
+        },
+        {
+          "id": 29,
+          "text": "And honestly, what actually happened on that humid September night is significantly more fascinating than the exaggerated cartoon version,",
+          "spoken": "And honestly, what actually happened on that humid September night is significantly more fascinating than the exaggerated cartoon version,",
+          "hero": "Highlighter swipe on archive doc",
+          "typed": ""
+        },
+        {
+          "id": 30,
+          "text": "because it reveals a massive structural vulnerability that haunts multi-ethnic empires and modern organizations alike.",
+          "spoken": "because it reveals a massive structural vulnerability that haunts multi-ethnic empires and modern organizations alike.",
+          "hero": "BigText: STRUCTURAL VULNERABILITY",
+          "typed": "STRUCTURAL VULNERABILITY"
+        }
+      ]
+    },
+    {
+      "take": "T03_geopolitics",
+      "lines": [
+        {
+          "id": 31,
+          "text": "To dive into this disaster correctly,",
+          "spoken": "To dive into this disaster correctly,",
+          "hero": "Wide Europe/Balkans map pull-back",
+          "typed": "LATE 18TH CENTURY"
+        },
+        {
+          "id": 32,
+          "text": "we need to prepare with a bit of a political and military geography lesson on the late eighteenth century.",
+          "spoken": "we need to prepare with a bit of a political and military geography lesson on the late eighteenth century.",
+          "hero": "Wide Europe/Balkans map pull-back (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 33,
+          "text": "In 1787, Catherine the Great of the Russian Empire went to war with the Ottoman Empire.",
+          "spoken": "In seventeen eighty-seven, Catherine the Great of the Russian Empire went to war with the Ottoman Empire.",
+          "hero": "Catherine II portrait + 1787",
+          "typed": "1787 · CATHERINE II"
+        },
+        {
+          "id": 34,
+          "text": "Russia wanted to expand south toward the Black Sea, annex Crimea permanently, and push Ottoman power out of Europe.",
+          "spoken": "Russia wanted to expand south toward the Black Sea, annex Crimea permanently, and push Ottoman power out of Europe.",
+          "hero": "RegionFill Crimea + Route to Black Sea",
+          "typed": "CRIMEA & BLACK SEA"
+        },
+        {
+          "id": 35,
+          "text": "Now, the Holy Roman Emperor at the time was Joseph the Second of Austria, from the House of Habsburg-Lorraine.",
+          "spoken": "Now, the Holy Roman Emperor at the time was Joseph the Second of Austria, from the House of Habsburg-Lorraine.",
+          "hero": "Joseph II portrait at Vienna",
+          "typed": "JOSEPH II · VIENNA"
+        },
+        {
+          "id": 36,
+          "text": "Joseph was an \"enlightened despot\"—a man full of progressive ideas about modernizing society, reforming the bureaucracy, and building state institutions.",
+          "spoken": "Joseph was an \"enlightened despot\"—a man full of progressive ideas about modernizing society, reforming the bureaucracy, and building state institutions.",
+          "hero": "Joseph II signed manuscript print",
+          "typed": "ENLIGHTENED DESPOT"
+        },
+        {
+          "id": 37,
+          "text": "But Joseph also had an aggressive, secret military alliance with Catherine the Great.",
+          "spoken": "But Joseph also had an aggressive, secret military alliance with Catherine the Great.",
+          "hero": "Red string linking Vienna and Crimea/Russia",
+          "typed": "SECRET ALLIANCE"
+        },
+        {
+          "id": 38,
+          "text": "Russia demanded that Austria honor their treaty and open a second front against the Turks in the Balkans.",
+          "spoken": "Russia demanded that Austria honor their treaty and open a second front against the Turks in the Balkans.",
+          "hero": "Route from Austria into Balkans",
+          "typed": "SECOND FRONT"
+        },
+        {
+          "id": 39,
+          "text": "Joseph jumped at the chance. He genuinely fancied himself a great military",
+          "spoken": "Joseph jumped at the chance. He genuinely fancied himself a great military",
+          "hero": "Frederick the Great portrait at Berlin",
+          "typed": "PRUSSIA · 1788"
+        },
+        {
+          "id": 40,
+          "text": "commander in the mold of his legendary rival, Frederick the Great of Prussia.",
+          "spoken": "commander in the mold of his legendary rival, Frederick the Great of Prussia.",
+          "hero": "Frederick the Great portrait at Berlin (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 41,
+          "text": "He dreamed of winning glorious military prestige, marching into Ottoman-controlled territory, and seizing Belgrade.",
+          "spoken": "He dreamed of winning glorious military prestige, marching into Ottoman-controlled territory, and seizing Belgrade.",
+          "hero": "1788 Plan of Belgrade print",
+          "typed": "TARGET: BELGRADE"
+        },
+        {
+          "id": 42,
+          "text": "So in the spring of 1788,",
+          "spoken": "So in the spring of seventeen",
+          "hero": "Counter rolling to 200,000 MEN",
+          "typed": "SPRING 1788 · 200,000"
+        },
+        {
+          "id": 43,
+          "text": "Joseph the Second mobilized one of the largest standing armies the Habsburg monarchy had ever fielded:",
+          "spoken": "eighty-eight, Joseph the Second mobilized one of the largest standing armies the Habsburg monarchy had ever fielded:",
+          "hero": "Counter rolling to 200,000 MEN (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 44,
+          "text": "over two hundred thousand men stretched across the Danube frontier,",
+          "spoken": "over two hundred thousand men stretched across the Danube frontier,",
+          "hero": "Danube frontier map highlight",
+          "typed": ""
+        },
+        {
+          "id": 45,
+          "text": "with an elite striking force of nearly one hundred thousand men marching into the Banat region,",
+          "spoken": "with an elite striking force of nearly one hundred thousand men marching into the Banat region,",
+          "hero": "Route from Belgrade toward Karánsebes",
+          "typed": "BANAT · KARÁNSEBES"
+        },
+        {
+          "id": 46,
+          "text": "near the town of Karánsebes, in modern-day western Romania.",
+          "spoken": "near the town of Karánsebes, in modern-day western Romania.",
+          "hero": "Route from Belgrade toward Karánsebes (cont.)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T04_babel",
+      "lines": [
+        {
+          "id": 47,
+          "text": "There was only one massive, glaring problem: the Habsburg imperial army was a logistical and linguistic nightmare.",
+          "spoken": "There was only one massive, glaring problem: the Habsburg imperial army was a logistical and linguistic nightmare.",
+          "hero": "BigText: ONE PROBLEM",
+          "typed": "LINGUISTIC NIGHTMARE"
+        },
+        {
+          "id": 48,
+          "text": "Look at what the Austrian Empire actually was in 1788. It",
+          "spoken": "Look at what the Austrian Empire actually was in seventeen eighty-eight. It",
+          "hero": "RegionFill across Central Europe",
+          "typed": "PATCHWORK EMPIRE"
+        },
+        {
+          "id": 49,
+          "text": "was not a unified nation-state with a single language and culture.",
+          "spoken": "was not a unified nation-state with a single language and culture.",
+          "hero": "RegionFill across Central Europe (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 50,
+          "text": "It was an enormous, fractured patchwork quilt of dozens of different ethnic groups,",
+          "spoken": "It was an enormous, fractured patchwork quilt of dozens of different ethnic groups,",
+          "hero": "Cards of empire regions",
+          "typed": ""
+        },
+        {
+          "id": 51,
+          "text": "languages, and regional religions stitched together under the Habsburg crown.",
+          "spoken": "languages, and regional religions stitched together under the Habsburg crown.",
+          "hero": "Cards of empire regions (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 52,
+          "text": "In this one hundred thousand-man army, you had Austrian and German officers, Hungarian hussars, Czech infantrymen,",
+          "spoken": "In this one hundred thousand-man army, you had Austrian and German officers, Hungarian hussars, Czech infantrymen,",
+          "hero": "Ethnic unit cards part 1",
+          "typed": "GERMAN · HUNGARIAN · CZECH"
+        },
+        {
+          "id": 53,
+          "text": "Slovak riflemen, Polish grenadiers, Croatian frontier border-guards, Serbian volunteers, Romanian recruits from Transylvania, and Italian regiments from Lombardy.",
+          "spoken": "Slovak riflemen, Polish grenadiers, Croatian frontier border-guards, Serbian volunteers, Romanian recruits from Transylvania, and Italian regiments from Lombardy.",
+          "hero": "Ethnic unit cards part 2",
+          "typed": "9+ LANGUAGES"
+        },
+        {
+          "id": 54,
+          "text": "Think about what that meant for the basic chain of command.",
+          "spoken": "Think about what that meant for the basic chain of command.",
+          "hero": "Red string tangle between unit cards",
+          "typed": "COMMAND CHAIN"
+        },
+        {
+          "id": 55,
+          "text": "In modern militaries, standard operating procedures, unified language training, and radio communications are taken for granted.",
+          "spoken": "In modern militaries, standard operating procedures, unified language training, and radio communications are taken for granted.",
+          "hero": "Modern vs 1788 comparison",
+          "typed": ""
+        },
+        {
+          "id": 56,
+          "text": "In 1788, the official language of command in the Habsburg",
+          "spoken": "In seventeen eighty-eight, the official language of command in the",
+          "hero": "BigText: COMMAND = GERMAN",
+          "typed": "OFFICIAL: GERMAN"
+        },
+        {
+          "id": 57,
+          "text": "army was German. The aristocratic officers spoke German, French, or Italian.",
+          "spoken": "Habsburg army was German. The aristocratic officers spoke German, French, or Italian.",
+          "hero": "BigText: COMMAND = GERMAN (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 58,
+          "text": "But the common foot soldiers—conscripted peasants dragged from distant villages across Central and Eastern",
+          "spoken": "But the common foot soldiers—conscripted peasants dragged from distant villages across Central and Eastern",
+          "hero": "Habsburg soldier print",
+          "typed": ""
+        },
+        {
+          "id": 59,
+          "text": "Europe—barely understood a single word of German beyond a handful of memorized drill commands.",
+          "spoken": "Europe—barely understood a single word of German beyond a handful of memorized drill commands.",
+          "hero": "Habsburg soldier print (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 60,
+          "text": "An Austrian captain might shout a tactical order in German, which had to be translated by a sergeant into Hungarian,",
+          "spoken": "An Austrian captain might shout a tactical order in German, which had to be translated by a sergeant into Hungarian,",
+          "hero": "Translation chain cards (German -> Hungarian)",
+          "typed": "GERMAN -> HUNGARIAN"
+        },
+        {
+          "id": 61,
+          "text": "who then relayed it to a corporal in Romanian, who then tried to explain it to a conscript in Serbian.",
+          "spoken": "who then relayed it to a corporal in Romanian, who then tried to explain it to a conscript in Serbian.",
+          "hero": "Translation chain cards (Romanian -> Serbian)",
+          "typed": "ROMANIAN -> SERBIAN"
+        },
+        {
+          "id": 62,
+          "text": "In broad daylight, during a slow, choreographed parade-ground drill, this system was clumsy, but it functioned.",
+          "spoken": "In broad daylight, during a slow, choreographed parade-ground drill, this system was clumsy, but it functioned.",
+          "hero": "Stamp: CLUMSY",
+          "typed": "DAYLIGHT DRILL"
+        },
+        {
+          "id": 63,
+          "text": "In the middle of the night, in unfamiliar territory,",
+          "spoken": "In the middle of the night, in unfamiliar territory,",
+          "hero": "Spotlight narrows to dark cork",
+          "typed": "NIGHT TERROR"
+        },
+        {
+          "id": 64,
+          "text": "under the psychological terror of an impending enemy attack? It was a disaster waiting for a spark.",
+          "spoken": "under the psychological terror of an impending enemy attack? It was a disaster waiting for a spark.",
+          "hero": "Spotlight narrows to dark cork (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 65,
+          "text": "And the army was already under immense physiological stress. By September 1788, the campaign had been a miserable, grueling slog.",
+          "spoken": "And the army was already under immense physiological stress. By September seventeen eighty-eight, the campaign had been a miserable, grueling slog.",
+          "hero": "Chalk tally of campaign hardships",
+          "typed": "SEPTEMBER 1788"
+        },
+        {
+          "id": 66,
+          "text": "The weather in the Balkan lowlands had been sweltering and humid. Dysentery and malaria were ripping through the ranks,",
+          "spoken": "The weather in the Balkan lowlands had been sweltering and humid. Dysentery and malaria were ripping through the ranks,",
+          "hero": "Card: DYSENTERY & MALARIA",
+          "typed": "DISEASE & EXHAUSTION"
+        },
+        {
+          "id": 67,
+          "text": "sanitation was abysmal, food supplies were rotting, and thousands of men were already sick.",
+          "spoken": "sanitation was abysmal, food supplies were rotting, and thousands of men were already sick.",
+          "hero": "Supply train conditions",
+          "typed": ""
+        },
+        {
+          "id": 68,
+          "text": "The Emperor himself was suffering from severe respiratory illness and exhaustion.",
+          "spoken": "The Emperor himself was suffering from severe respiratory illness and exhaustion.",
+          "hero": "Joseph II & Doctor Quarin engraving",
+          "typed": "ILLNESS"
+        },
+        {
+          "id": 69,
+          "text": "Worse, the soldiers were terrified. The Ottoman army had a terrifying reputation in Europe for ferocious night attacks,",
+          "spoken": "Worse, the soldiers were terrified. The Ottoman army had a terrifying reputation in Europe for ferocious night attacks,",
+          "hero": "Ottoman Janissary/Spahi print",
+          "typed": "OTTOMAN FEAR"
+        },
+        {
+          "id": 70,
+          "text": "ruthless cavalry charges by light horsemen called spahis, and the practice of beheading prisoners.",
+          "spoken": "ruthless cavalry charges by light horsemen called spahis, and the practice of beheading prisoners.",
+          "hero": "Pen circle on Ottoman cavalry",
+          "typed": "SPAHIS"
+        },
+        {
+          "id": 71,
+          "text": "Every single soldier in the Austrian camp was sleep-deprived,",
+          "spoken": "Every single soldier in the Austrian camp was sleep-deprived,",
+          "hero": "Darkened forest/camp vignette",
+          "typed": "HAIR-TRIGGER ALERT"
+        },
+        {
+          "id": 72,
+          "text": "jumpy, and convinced that thousands of Ottoman fighters were lurking in the black forests just over the next hill.",
+          "spoken": "jumpy, and convinced that thousands of Ottoman fighters were lurking in the black forests just over the next hill.",
+          "hero": "Darkened forest/camp vignette (cont.)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T05_schnapps",
+      "lines": [
+        {
+          "id": 73,
+          "text": "On the evening of September 21, 1788, the Austrian army was setting up camp",
+          "spoken": "On the evening of September twenty-first, seventeen eighty-eight, the Austrian army was setting up",
+          "hero": "Date block + Timiș River / Karánsebes pin",
+          "typed": "SEPTEMBER 21, 1788"
+        },
+        {
+          "id": 74,
+          "text": "on the outskirts of the town of Karánsebes, along the banks of the Timiș River.",
+          "spoken": "camp on the outskirts of the town of Karánsebes, along the banks of the Timiș River.",
+          "hero": "Date block + Timiș River / Karánsebes pin (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 75,
+          "text": "The high command ordered a vanguard of Austrian light cavalry—Hungarian hussars—to cross the",
+          "spoken": "The high command ordered a vanguard of Austrian light cavalry—Hungarian hussars—to cross the",
+          "hero": "Hungarian hussars print + crossing arrow",
+          "typed": "HUNGARIAN HUSSARS"
+        },
+        {
+          "id": 76,
+          "text": "river and scout ahead to check for any sign of the Ottoman vanguard.",
+          "spoken": "river and scout ahead to check for any sign of the Ottoman vanguard.",
+          "hero": "Hungarian hussars print + crossing arrow (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 77,
+          "text": "The hussars crossed the river, rode through the fields in the gathering dusk,",
+          "spoken": "The hussars crossed the river, rode through the fields in the gathering dusk,",
+          "hero": "Stamp: NO ENEMY",
+          "typed": "NO OTTOMANS"
+        },
+        {
+          "id": 78,
+          "text": "and searched the treeline. There was no sign of the Ottoman army anywhere.",
+          "spoken": "and searched the treeline. There was no sign of the Ottoman army anywhere.",
+          "hero": "Stamp: NO ENEMY (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 79,
+          "text": "What they did find, however,",
+          "spoken": "What they did find, however,",
+          "hero": "StringLine to merchant camp",
+          "typed": "ROMANI MERCHANTS"
+        },
+        {
+          "id": 80,
+          "text": "was a traveling group of local Romani merchants and traders camped on the other side of the river.",
+          "spoken": "was a traveling group of local Romani merchants and traders camped on the other side of the river.",
+          "hero": "StringLine to merchant camp (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 81,
+          "text": "And those merchants happened to have several large wooden barrels of tuică—a high-proof, local plum brandy, or schnapps.",
+          "spoken": "And those merchants happened to have several large wooden barrels of tuică—a high-proof, local plum brandy, or schnapps.",
+          "hero": "Wooden barrels print + label",
+          "typed": "PLUM SCHNAPPS (ȚUICĂ)"
+        },
+        {
+          "id": 82,
+          "text": "Now, remember: these hussars had been marching for weeks on stale water,",
+          "spoken": "Now, remember: these hussars had been marching for weeks on stale water,",
+          "hero": "Hardship reminder",
+          "typed": ""
+        },
+        {
+          "id": 83,
+          "text": "bad bread, and dysentery rations in the miserable heat.",
+          "spoken": "bad bread, and dysentery rations in the miserable heat.",
+          "hero": "Hardship reminder (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 84,
+          "text": "Seeing barrels of strong alcohol was like finding liquid gold. The hussars pooled their coins,",
+          "spoken": "Seeing barrels of strong alcohol was like finding liquid gold. The hussars pooled their coins,",
+          "hero": "Pen circle around barrels",
+          "typed": "DRINKING"
+        },
+        {
+          "id": 85,
+          "text": "bought the barrels from the merchants, tied their horses up, tapped the casks, and started drinking.",
+          "spoken": "bought the barrels from the merchants, tied their horses up, tapped the casks, and started drinking.",
+          "hero": "Pen circle around barrels (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 86,
+          "text": "A little while later, a detachment of Austrian infantrymen crossed the river on a routine patrol.",
+          "spoken": "A little while later, a detachment of Austrian infantrymen crossed the river on a routine patrol.",
+          "hero": "Austrian infantry print",
+          "typed": "INFANTRY PATROL"
+        },
+        {
+          "id": 87,
+          "text": "They stumbled into the clearing and saw the hussars having a loud, merry, drunken party around the barrels.",
+          "spoken": "They stumbled into the clearing and saw the hussars having a loud, merry, drunken party around the barrels.",
+          "hero": "StringLine between infantry & barrels",
+          "typed": ""
+        },
+        {
+          "id": 88,
+          "text": "Naturally, the foot soldiers walked up and asked for a share. They were hot,",
+          "spoken": "Naturally, the foot soldiers walked up and asked for a share. They were hot,",
+          "hero": "Infantry request",
+          "typed": ""
+        },
+        {
+          "id": 89,
+          "text": "thirsty, and exhausted from dragging heavy muskets all day.",
+          "spoken": "thirsty, and exhausted from dragging heavy muskets all day.",
+          "hero": "Infantry request (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 90,
+          "text": "The hussars, being proud cavalrymen—and thoroughly drunk—flatly refused. They told the infantry to get lost.",
+          "spoken": "The hussars, being proud cavalrymen—and thoroughly drunk—flatly refused. They told the infantry to get lost.",
+          "hero": "Stamp: REFUSED",
+          "typed": "REFUSED"
+        },
+        {
+          "id": 91,
+          "text": "The infantrymen insisted. Words were exchanged. Insults were hurled.",
+          "spoken": "The infantrymen insisted. Words were exchanged. Insults were hurled.",
+          "hero": "Argument escalation",
+          "typed": ""
+        },
+        {
+          "id": 92,
+          "text": "Instead of walking away, the drunken hussars doubled down. They hauled the heavy wooden schnapps barrels into a defensive circle,",
+          "spoken": "Instead of walking away, the drunken hussars doubled down. They hauled the heavy wooden schnapps barrels into a defensive circle,",
+          "hero": "Pen circle around barrels",
+          "typed": "FORTIFIED BOOZE"
+        },
+        {
+          "id": 93,
+          "text": "pulled out their sabers, and set up a makeshift barricade around the booze,",
+          "spoken": "pulled out their sabers, and set up a makeshift barricade around the booze,",
+          "hero": "Barricade diagram / Stamp",
+          "typed": ""
+        },
+        {
+          "id": 94,
+          "text": "declaring that not a single drop of brandy would be given to the infantry.",
+          "spoken": "declaring that not a single drop of brandy would be given to the infantry.",
+          "hero": "Barricade diagram / Stamp (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 95,
+          "text": "Let's pause here and appreciate the sheer absurdity of this moment.",
+          "spoken": "Let's pause here and appreciate the sheer absurdity of this moment.",
+          "hero": "Pull back slightly on schnapps cluster",
+          "typed": "ABSURDITY"
+        },
+        {
+          "id": 96,
+          "text": "You are in hostile territory, on active scout duty for the Holy Roman Empire,",
+          "spoken": "You are in hostile territory, on active scout duty for the Holy Roman Empire,",
+          "hero": "BigText: 100,000 ENEMY?",
+          "typed": ""
+        },
+        {
+          "id": 97,
+          "text": "searching for an enemy army of a hundred thousand Turks,",
+          "spoken": "searching for an enemy army of a hundred thousand Turks,",
+          "hero": "BigText: 100,000 ENEMY? (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 98,
+          "text": "and you have set up a fortified military perimeter to defend barrels of plum schnapps from your own army's infantry.",
+          "spoken": "and you have set up a fortified military perimeter to defend barrels of plum schnapps from your own army's infantry.",
+          "hero": "Pen highlight on barrels",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T06_the_shot",
+      "lines": [
+        {
+          "id": 99,
+          "text": "The argument escalated into a shoving match. Then fists started flying.",
+          "spoken": "The argument escalated into a shoving match. Then fists started flying.",
+          "hero": "Red string snap",
+          "typed": ""
+        },
+        {
+          "id": 100,
+          "text": "And then, in the heat of the scuffle,",
+          "spoken": "And then, in the heat of the scuffle,",
+          "hero": "BigText: ONE GUNSHOT",
+          "typed": "ONE GUNSHOT"
+        },
+        {
+          "id": 101,
+          "text": "an unnamed soldier pulled a pistol or fired a musket into the air.",
+          "spoken": "an unnamed soldier pulled a pistol or fired a musket into the air.",
+          "hero": "BigText: ONE GUNSHOT (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 102,
+          "text": "That single gunshot in the dark changed everything.",
+          "spoken": "That single gunshot in the dark changed everything.",
+          "hero": "Spotlight snaps tight",
+          "typed": ""
+        },
+        {
+          "id": 103,
+          "text": "Across the river, the men were already on hair-trigger alert. When the gunshot echoed through the trees,",
+          "spoken": "Across the river, the men were already on hair-trigger alert. When the gunshot echoed through the trees,",
+          "hero": "Echo across river",
+          "typed": ""
+        },
+        {
+          "id": 104,
+          "text": "someone in the clearing—whether it was an infantryman trying to scare the hussars away from the barrels,",
+          "spoken": "someone in the clearing—whether it was an infantryman trying to scare the hussars away from the barrels,",
+          "hero": "Panicked clearing",
+          "typed": ""
+        },
+        {
+          "id": 105,
+          "text": "or a panicked soldier genuinely thinking they were under attack—",
+          "spoken": "or a panicked soldier genuinely thinking they were under attack—",
+          "hero": "Panicked clearing (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 106,
+          "text": "screamed at the top of his lungs: \"Turci! Turci!\" \"Turks! Turks!\"",
+          "spoken": "screamed at the top of his lungs: \"Turci! Turci!\" \"Turks! Turks!\"",
+          "hero": "BigText: TURCI! TURCI!",
+          "typed": "TURCI! TURCI!"
+        },
+        {
+          "id": 107,
+          "text": "In an instant, the drunken argument vanished. Total, blind, reptilian panic took over.",
+          "spoken": "In an instant, the drunken argument vanished. Total, blind, reptilian panic took over.",
+          "hero": "Stamp: PANIC",
+          "typed": "BLIND PANIC"
+        },
+        {
+          "id": 108,
+          "text": "The hussars abandoned the schnapps, scrambled for their horses, leaped into their saddles,",
+          "spoken": "The hussars abandoned the schnapps, scrambled for their horses, leaped into their saddles,",
+          "hero": "Hussars print + fleeing arrow",
+          "typed": "GALLOP BACK"
+        },
+        {
+          "id": 109,
+          "text": "and spurred their mounts into a dead gallop, fleeing in terror back toward the river and the main camp.",
+          "spoken": "and spurred their mounts into a dead gallop, fleeing in terror back toward the river and the main camp.",
+          "hero": "Hussars print + fleeing arrow (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 110,
+          "text": "The infantrymen, hearing the screams of \"Turks!\" and seeing dozens of horsemen suddenly charging past them in the pitch dark,",
+          "spoken": "The infantrymen, hearing the screams of \"Turks!\" and seeing dozens of horsemen suddenly charging past them in the pitch dark,",
+          "hero": "Infantry confusion",
+          "typed": ""
+        },
+        {
+          "id": 111,
+          "text": "assumed that the Ottoman cavalry was already in the clearing,",
+          "spoken": "assumed that the Ottoman cavalry was already in the clearing,",
+          "hero": "Stamp: ROUT",
+          "typed": ""
+        },
+        {
+          "id": 112,
+          "text": "riding them down. The infantry broke formation and bolted behind the hussars.",
+          "spoken": "riding them down. The infantry broke formation and bolted behind the hussars.",
+          "hero": "Stamp: ROUT (cont.)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T07_halt_allah",
+      "lines": [
+        {
+          "id": 113,
+          "text": "Now, put yourself in the shoes of the main Austrian army camped on the other side of the Timiș River.",
+          "spoken": "Now, put yourself in the shoes of the main Austrian army camped on the other side of the Timiș River.",
+          "hero": "Main camp cluster on cork",
+          "typed": "MAIN CAMP"
+        },
+        {
+          "id": 114,
+          "text": "It is the middle of the night. You are asleep in your tent,",
+          "spoken": "It is the middle of the night. You are asleep in your tent,",
+          "hero": "Dark camp spotlight",
+          "typed": ""
+        },
+        {
+          "id": 115,
+          "text": "sick, exhausted, and terrified of a Turkish night assault.",
+          "spoken": "sick, exhausted, and terrified of a Turkish night assault.",
+          "hero": "Dark camp spotlight (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 116,
+          "text": "Suddenly, you hear the thunderous roar of hundreds of galloping hooves",
+          "spoken": "Suddenly, you hear the thunderous roar of hundreds of galloping hooves",
+          "hero": "Arrow crashing into camp",
+          "typed": ""
+        },
+        {
+          "id": 117,
+          "text": "splashing across the river and smashing into the outskirts of the camp.",
+          "spoken": "splashing across the river and smashing into the outskirts of the camp.",
+          "hero": "Arrow crashing into camp (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 118,
+          "text": "German-speaking officers, woken by the commotion,",
+          "spoken": "German-speaking officers, woken by the commotion,",
+          "hero": "Officers print",
+          "typed": ""
+        },
+        {
+          "id": 119,
+          "text": "ran out of their tents with lanterns and swords drawn, trying to stop the stampede.",
+          "spoken": "ran out of their tents with lanterns and swords drawn, trying to stop the stampede.",
+          "hero": "Officers print (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 120,
+          "text": "Seeing men running wildly through the lines,",
+          "spoken": "Seeing men running wildly through the lines,",
+          "hero": "BigText: HALT! HALT!",
+          "typed": "HALT! HALT!"
+        },
+        {
+          "id": 121,
+          "text": "the officers began shouting their standard drill command to restore order: \"Halt! Halt!\" \"Stop! Stop!\"",
+          "spoken": "the officers began shouting their standard drill command to restore order: \"Halt! Halt!\" \"Stop! Stop!\"",
+          "hero": "BigText: HALT! HALT! (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 122,
+          "text": "And this is where the multi-ethnic, multi-lingual structure of the Habsburg army completely detonated.",
+          "spoken": "And this is where the multi-ethnic, multi-lingual structure of the Habsburg army completely detonated.",
+          "hero": "Red string explosion",
+          "typed": ""
+        },
+        {
+          "id": 123,
+          "text": "Thousands of the conscripted soldiers in the camp did not speak",
+          "spoken": "Thousands of the conscripted soldiers in the camp did not speak",
+          "hero": "Strikethrough on HALT",
+          "typed": ""
+        },
+        {
+          "id": 124,
+          "text": "German. They didn't hear a disciplined officer shouting the German word \"Halt!\"",
+          "spoken": "German. They didn't hear a disciplined officer shouting the German word \"Halt!\"",
+          "hero": "Strikethrough on HALT (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 125,
+          "text": "To their panicked, terror-stricken ears,",
+          "spoken": "To their panicked, terror-stricken ears,",
+          "hero": "BigText: ALLAH! ALLAH!",
+          "typed": "ALLAH! ALLAH!"
+        },
+        {
+          "id": 126,
+          "text": "in the echo of the night, the repeated shouts of \"Halt! Halt!\" sounded like: \"Allah! Allah!\"",
+          "spoken": "in the echo of the night, the repeated shouts of \"Halt! Halt!\" sounded like: \"Allah! Allah!\"",
+          "hero": "BigText: ALLAH! ALLAH! (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 127,
+          "text": "The men genuinely believed that the Ottoman army had penetrated the center of the",
+          "spoken": "The men genuinely believed that the Ottoman army had penetrated the center of the",
+          "hero": "Mass hysteria card",
+          "typed": "MASS HYSTERIA"
+        },
+        {
+          "id": 128,
+          "text": "camp and was screaming Islamic battle cries as they butchered people in their tents.",
+          "spoken": "camp and was screaming Islamic battle cries as they butchered people in their tents.",
+          "hero": "Mass hysteria card (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 129,
+          "text": "What followed was an absolute cascade of mass hysteria.",
+          "spoken": "What followed was an absolute cascade of mass hysteria.",
+          "hero": "Chalk / chaos",
+          "typed": ""
+        },
+        {
+          "id": 130,
+          "text": "A unit of Hungarian or Romanian infantrymen, seeing dark shapes riding toward them at full speed,",
+          "spoken": "A unit of Hungarian or Romanian infantrymen, seeing dark shapes riding toward them at full speed,",
+          "hero": "Volley fire onto hussars",
+          "typed": "FRIENDLY VOLLEY"
+        },
+        {
+          "id": 131,
+          "text": "leveled their muskets into the blackness and fired a massive, coordinated volley directly into the fleeing Austrian hussars.",
+          "spoken": "leveled their muskets into the blackness and fired a massive, coordinated volley directly into the fleeing Austrian hussars.",
+          "hero": "Volley fire onto hussars (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 132,
+          "text": "The hussars, taking heavy musket fire from what was supposed to be their own camp,",
+          "spoken": "The hussars, taking heavy musket fire from what was supposed to be their own camp,",
+          "hero": "Hussars trapped",
+          "typed": ""
+        },
+        {
+          "id": 133,
+          "text": "assumed that the Turks had already captured the camp and were waiting for them in ambush,",
+          "spoken": "assumed that the Turks had already captured the camp and were waiting for them in ambush,",
+          "hero": "Hussars trapped (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 134,
+          "text": "so they drew their sabers and began slashing their way through the infantry to save their own lives.",
+          "spoken": "so they drew their sabers and began slashing their way through the infantry to save their own lives.",
+          "hero": "Saber clash",
+          "typed": ""
+        },
+        {
+          "id": 135,
+          "text": "The friendly fire became completely reciprocal. Regiments began forming defensive squares in the dark,",
+          "spoken": "The friendly fire became completely reciprocal. Regiments began forming defensive squares in the dark,",
+          "hero": "Reciprocal fire diagram",
+          "typed": "RECIPROCAL FIRE"
+        },
+        {
+          "id": 136,
+          "text": "firing blindly into the shadows at any moving silhouette.",
+          "spoken": "firing blindly into the shadows at any moving silhouette.",
+          "hero": "Reciprocal fire diagram (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 137,
+          "text": "Down by the artillery park, an artillery commander was woken by the deafening sounds of continuous musket volleys,",
+          "spoken": "Down by the artillery park, an artillery commander was woken by the deafening sounds of continuous musket volleys,",
+          "hero": "18th-century cannon print",
+          "typed": "ARTILLERY PARK"
+        },
+        {
+          "id": 138,
+          "text": "screams, and horses stampeding through the camp.",
+          "spoken": "screams, and horses stampeding through the camp.",
+          "hero": "18th-century cannon print (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 139,
+          "text": "Looking through the smoke and darkness, he saw an enormous mass of cavalry thundering directly toward the army's supply lines.",
+          "spoken": "Looking through the smoke and darkness, he saw an enormous mass of cavalry thundering directly toward the army's supply lines.",
+          "hero": "Cavalry approaching guns",
+          "typed": ""
+        },
+        {
+          "id": 140,
+          "text": "Without waiting for confirmation, the artillery officers assumed the worst: an Ottoman surprise charge had broken the front line.",
+          "spoken": "Without waiting for confirmation, the artillery officers assumed the worst: an Ottoman surprise charge had broken the front line.",
+          "hero": "Stamp: ASSUMED WORST",
+          "typed": ""
+        },
+        {
+          "id": 141,
+          "text": "They shouted orders. Gun crews wheeled their heavy bronze cannons around,",
+          "spoken": "They shouted orders. Gun crews wheeled their heavy bronze cannons around,",
+          "hero": "Cannon print + FIRE stamp",
+          "typed": "POINT-BLANK CANNON"
+        },
+        {
+          "id": 142,
+          "text": "loaded canister shot and solid iron cannonballs, and opened fire at point-blank range into the center of their own camp.",
+          "spoken": "loaded canister shot and solid iron cannonballs, and opened fire at point-blank range into the center of their own camp.",
+          "hero": "Cannon print + FIRE stamp (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 143,
+          "text": "Canister shot is essentially a giant shotgun shell packed with dozens of lead balls. At close range,",
+          "spoken": "Canister shot is essentially a giant shotgun shell packed with dozens of lead balls. At close range,",
+          "hero": "Card: CANISTER SHOT",
+          "typed": "CANISTER SHOT"
+        },
+        {
+          "id": 144,
+          "text": "it shreds through flesh and timber.",
+          "spoken": "it shreds through flesh and timber.",
+          "hero": "Card: CANISTER SHOT (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 145,
+          "text": "The artillery volleys ripped through tents, shattered baggage wagons,",
+          "spoken": "The artillery volleys ripped through tents, shattered baggage wagons,",
+          "hero": "Devastation tally",
+          "typed": ""
+        },
+        {
+          "id": 146,
+          "text": "and tore through lines of Austrian soldiers who had no idea where the fire was coming from.",
+          "spoken": "and tore through lines of Austrian soldiers who had no idea where the fire was coming from.",
+          "hero": "Devastation tally (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 147,
+          "text": "Now, add one more layer of chaos to the fire: the supply train.",
+          "spoken": "Now, add one more layer of chaos to the fire: the supply train.",
+          "hero": "Supply train cluster",
+          "typed": "SUPPLY TRAIN"
+        },
+        {
+          "id": 148,
+          "text": "Tied up in the center of the camp were hundreds of horses,",
+          "spoken": "Tied up in the center of the camp were hundreds of horses,",
+          "hero": "Pack train card",
+          "typed": ""
+        },
+        {
+          "id": 149,
+          "text": "pack mules, and draft oxen carrying the army's ammunition, food, and equipment.",
+          "spoken": "pack mules, and draft oxen carrying the army's ammunition, food, and equipment.",
+          "hero": "Pack train card (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 150,
+          "text": "When the cannons began firing, the animals completely lost their minds. Draft",
+          "spoken": "When the cannons began firing, the animals completely lost their minds. Draft",
+          "hero": "Stampeding animals",
+          "typed": "STAMPEDE"
+        },
+        {
+          "id": 151,
+          "text": "horses snapped their tethers and began stampeding in blind terror through the camp,",
+          "spoken": "horses snapped their tethers and began stampeding in blind terror through the camp,",
+          "hero": "Stampeding animals (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 152,
+          "text": "trampling tents, knocking over campfires, and smashing into lines of soldiers.",
+          "spoken": "trampling tents, knocking over campfires, and smashing into lines of soldiers.",
+          "hero": "Chaos across camp",
+          "typed": ""
+        },
+        {
+          "id": 153,
+          "text": "In the pitch dark,",
+          "spoken": "In the pitch dark,",
+          "hero": "Mistaken identity",
+          "typed": ""
+        },
+        {
+          "id": 154,
+          "text": "soldiers saw giant beasts crashing through the smoke, mistook the stampeding draft animals for charging Turkish cavalry,",
+          "spoken": "soldiers saw giant beasts crashing through the smoke, mistook the stampeding draft animals for charging Turkish cavalry,",
+          "hero": "Mistaken identity (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 155,
+          "text": "and emptied their muskets into the pack trains, causing ammunition wagons to catch fire and explode like fireworks.",
+          "spoken": "and emptied their muskets into the pack trains, causing ammunition wagons to catch fire and explode like fireworks.",
+          "hero": "BigText: AMMO EXPLOSIONS",
+          "typed": "EXPLODING WAGONS"
+        },
+        {
+          "id": 156,
+          "text": "The battle was now raging on all sides. Regiments were firing on regiments.",
+          "spoken": "The battle was now raging on all sides. Regiments were firing on regiments.",
+          "hero": "Crossfire strings",
+          "typed": ""
+        },
+        {
+          "id": 157,
+          "text": "Units from different provinces,",
+          "spoken": "Units from different provinces,",
+          "hero": "Language barrier chaos",
+          "typed": ""
+        },
+        {
+          "id": 158,
+          "text": "unable to communicate across the language barrier, treated every non-German or non-Hungarian voice as an enemy invader.",
+          "spoken": "unable to communicate across the language barrier, treated every non-German or non-Hungarian voice as an enemy invader.",
+          "hero": "Language barrier chaos (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 159,
+          "text": "And right in the dead center of this self-inflicted nightmare was the Holy Roman Emperor, Joseph the Second.",
+          "spoken": "And right in the dead center of this self-inflicted nightmare was the Holy Roman Emperor, Joseph the Second.",
+          "hero": "Joseph II portrait in center",
+          "typed": "EMPEROR JOSEPH II"
+        },
+        {
+          "id": 160,
+          "text": "Joseph rushed out of his imperial headquarters, mounted his horse,",
+          "spoken": "Joseph rushed out of his imperial headquarters, mounted his horse,",
+          "hero": "Emperor rides into chaos",
+          "typed": ""
+        },
+        {
+          "id": 161,
+          "text": "and rode into the maelstrom accompanied by his personal adjutants, desperately trying to stop the madness and restore order.",
+          "spoken": "and rode into the maelstrom accompanied by his personal adjutants, desperately trying to stop the madness and restore order.",
+          "hero": "Emperor rides into chaos (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 162,
+          "text": "It was completely useless. The imperial party was swallowed by a tidal wave of retreating, terrified soldiers and stampeding horses.",
+          "spoken": "It was completely useless. The imperial party was swallowed by a tidal wave of retreating, terrified soldiers and stampeding horses.",
+          "hero": "Stamp: SWALLOWED",
+          "typed": ""
+        },
+        {
+          "id": 163,
+          "text": "In the crushing press of the panic, the Emperor's aide-de-camp,",
+          "spoken": "In the crushing press of the panic, the Emperor's aide-de-camp,",
+          "hero": "Casualty notes",
+          "typed": "LIECHTENSTEIN INJURED"
+        },
+        {
+          "id": 164,
+          "text": "Prince Joseph of Liechtenstein, was thrown from his horse and severely",
+          "spoken": "Prince Joseph of Liechtenstein, was thrown from his horse and severely",
+          "hero": "Casualty notes (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 165,
+          "text": "injured. Another officer standing near the Emperor was shot and killed.",
+          "spoken": "injured. Another officer standing near the Emperor was shot and killed.",
+          "hero": "Casualty notes (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 166,
+          "text": "The Emperor himself was knocked clean off his mount in the chaos,",
+          "spoken": "The Emperor himself was knocked clean off his mount in the chaos,",
+          "hero": "BigText: KNOCKED INTO CREEK",
+          "typed": "MUDDY CREEK"
+        },
+        {
+          "id": 167,
+          "text": "tumbled down an embankment, and landed face-first in the muddy waters of a small stream.",
+          "spoken": "tumbled down an embankment, and landed face-first in the muddy waters of a small stream.",
+          "hero": "BigText: KNOCKED INTO CREEK (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 168,
+          "text": "Bruised, wet, humiliated, and separated from his staff,",
+          "spoken": "Bruised, wet, humiliated, and separated from his staff,",
+          "hero": "Route fleeing toward Caransebeș",
+          "typed": "EMPEROR FLEES"
+        },
+        {
+          "id": 169,
+          "text": "the ruler of the Holy Roman Empire had to crawl out of the creek,",
+          "spoken": "the ruler of the Holy Roman Empire had to crawl out of the creek,",
+          "hero": "Route fleeing toward Caransebeș (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 170,
+          "text": "find a stray horse, and flee into the night toward the safety of Caransebeș.",
+          "spoken": "find a stray horse, and flee into the night toward the safety of Caransebeș.",
+          "hero": "Route fleeing toward Caransebeș (cont.)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T08_aftermath",
+      "lines": [
+        {
+          "id": 171,
+          "text": "By sunrise on September 22, the panic had run its course, mainly because the entire Austrian army had completely dissolved.",
+          "spoken": "By sunrise on September twenty-second, the panic had run its course, mainly because the entire Austrian army had completely dissolved.",
+          "hero": "BigText: SEPTEMBER 22 · SUNRISE",
+          "typed": "SEPTEMBER 22"
+        },
+        {
+          "id": 172,
+          "text": "The plains outside Karánsebes were an apocalyptic scene of self-inflicted devastation.",
+          "spoken": "The plains outside Karánsebes were an apocalyptic scene of self-inflicted devastation.",
+          "hero": "Aftermath cluster",
+          "typed": "DEVASTATION"
+        },
+        {
+          "id": 173,
+          "text": "The fields were littered with shattered baggage wagons, dead draft oxen,",
+          "spoken": "The fields were littered with shattered baggage wagons, dead draft oxen,",
+          "hero": "Aftermath details",
+          "typed": ""
+        },
+        {
+          "id": 174,
+          "text": "smoking ammunition carts, and hundreds of Austrian soldiers who had been shot,",
+          "spoken": "smoking ammunition carts, and hundreds of Austrian soldiers who had been shot,",
+          "hero": "Aftermath details (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 175,
+          "text": "bayoneted, or trampled to death by their own comrades.",
+          "spoken": "bayoneted, or trampled to death by their own comrades.",
+          "hero": "Aftermath details (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 176,
+          "text": "The army had scattered in every direction, discarding their muskets, knapsacks, and boots to run faster.",
+          "spoken": "The army had scattered in every direction, discarding their muskets, knapsacks, and boots to run faster.",
+          "hero": "Stamp: DISSOLVED",
+          "typed": "SCATTERED"
+        },
+        {
+          "id": 177,
+          "text": "Two days later, on September 24,",
+          "spoken": "Two days later, on September twenty-fourth,",
+          "hero": "Ottoman army engraving + Sept 24",
+          "typed": "SEPTEMBER 24 · OTTOMANS ARRIVE"
+        },
+        {
+          "id": 178,
+          "text": "the actual Ottoman army, commanded by Grand Vizier Koca Yusuf Pasha, finally arrived outside Karánsebes.",
+          "spoken": "the actual Ottoman army, commanded by Grand Vizier Koca Yusuf Pasha, finally arrived outside Karánsebes.",
+          "hero": "Ottoman army engraving + Sept 24 (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 179,
+          "text": "The Turkish scouts approached the area expecting a brutal, bloody clash against a hundred-thousand-strong Habsburg imperial force.",
+          "spoken": "The Turkish scouts approached the area expecting a brutal, bloody clash against a hundred-thousand-strong Habsburg imperial force.",
+          "hero": "Ottoman expectation",
+          "typed": ""
+        },
+        {
+          "id": 180,
+          "text": "Instead, they found absolute silence.",
+          "spoken": "Instead, they found absolute silence.",
+          "hero": "BigText: ABSOLUTE SILENCE",
+          "typed": "SILENCE"
+        },
+        {
+          "id": 181,
+          "text": "The Austrian army was completely gone. Lying in the mud were hundreds of abandoned cannons,",
+          "spoken": "The Austrian army was completely gone. Lying in the mud were hundreds of abandoned cannons,",
+          "hero": "Abandoned cannon print",
+          "typed": "ABANDONED CANNONS"
+        },
+        {
+          "id": 182,
+          "text": "thousands of rounds of unspent ammunition, fully stocked supply wagons,",
+          "spoken": "thousands of rounds of unspent ammunition, fully stocked supply wagons,",
+          "hero": "Abandoned cannon print (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 183,
+          "text": "and the bodies of Austrian soldiers who had died without a single Ottoman soldier ever raising a sword.",
+          "spoken": "and the bodies of Austrian soldiers who had died without a single Ottoman soldier ever raising a sword.",
+          "hero": "Zero Ottoman shots",
+          "typed": ""
+        },
+        {
+          "id": 184,
+          "text": "The Grand Vizier simply walked in,",
+          "spoken": "The Grand Vizier simply walked in,",
+          "hero": "Stamp: CAPTURED WITHOUT A FIGHT",
+          "typed": "NO BATTLE FOUGHT"
+        },
+        {
+          "id": 185,
+          "text": "took possession of the town, and captured the abandoned artillery without having to fight a battle.",
+          "spoken": "took possession of the town, and captured the abandoned artillery without having to fight a battle.",
+          "hero": "Stamp: CAPTURED WITHOUT A FIGHT (cont.)",
+          "typed": ""
+        }
+      ]
+    },
+    {
+      "take": "T09_truth_and_lesson",
+      "lines": [
+        {
+          "id": 186,
+          "text": "Now, let's address the historical myth-busting aspect of this story,",
+          "spoken": "Now, let's address the historical myth-busting aspect of this story,",
+          "hero": "Myth-busting cluster",
+          "typed": "MYTH BUSTING"
+        },
+        {
+          "id": 187,
+          "text": "because if you search the internet or read older military history books,",
+          "spoken": "because if you search the internet or read older military history books,",
+          "hero": "Myth-busting cluster (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 188,
+          "text": "you will frequently see claims that the Austrian army suffered ten thousand casualties at Karánsebes.",
+          "spoken": "you will frequently see claims that the Austrian army suffered ten thousand casualties at Karánsebes.",
+          "hero": "Counter 10,000 + MYTH stamp",
+          "typed": "10,000 CASUALTIES?"
+        },
+        {
+          "id": 189,
+          "text": "Modern military historians, most notably Austrian researchers and scholars like Matthew Mayer,",
+          "spoken": "Modern military historians, most notably Austrian researchers and scholars like Matthew Mayer,",
+          "hero": "PaperDoc: Austrian War Archives",
+          "typed": "WAR ARCHIVES · VIENNA"
+        },
+        {
+          "id": 190,
+          "text": "have thoroughly investigated the surviving records of the Austrian War Archives in Vienna to determine the true human toll.",
+          "spoken": "have thoroughly investigated the surviving records of the Austrian War Archives in Vienna to determine the true human toll.",
+          "hero": "PaperDoc: Austrian War Archives (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 191,
+          "text": "The claim of ten thousand casualties was an exaggeration popularized decades later by",
+          "spoken": "The claim of ten thousand casualties was an exaggeration popularized decades later by",
+          "hero": "Stamp: EXAGGERATED",
+          "typed": "19TH-CENTURY SATIRE"
+        },
+        {
+          "id": 192,
+          "text": "nineteenth-century writers and political satirists looking to mock Joseph the Second's disastrous military leadership.",
+          "spoken": "nineteenth-century writers and political satirists looking to mock Joseph the Second's disastrous military leadership.",
+          "hero": "Stamp: EXAGGERATED (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 193,
+          "text": "The official military muster rolls and hospital records from the 1788 campaign",
+          "spoken": "The official military muster rolls and hospital records from the seventeen eighty-eight",
+          "hero": "PaperDoc highlight",
+          "typed": ""
+        },
+        {
+          "id": 194,
+          "text": "show that the actual death toll from the night of the friendly-fire disaster",
+          "spoken": "campaign show that the actual death toll from the night of the friendly-fire disaster",
+          "hero": "PaperDoc highlight (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 195,
+          "text": "was likely between one hundred and fifty and twelve hundred men killed or wounded,",
+          "spoken": "was likely between one hundred and fifty and twelve hundred men killed or wounded,",
+          "hero": "Counter: 150 – 1,200 KILLED/WOUNDED",
+          "typed": "150–1,200 CASUALTIES"
+        },
+        {
+          "id": 196,
+          "text": "with several hundred more going missing or deserting into the hills.",
+          "spoken": "with several hundred more going missing or deserting into the hills.",
+          "hero": "Counter: 150 – 1,200 KILLED/WOUNDED (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 197,
+          "text": "However, reducing the disaster to just the body count completely misses the true military magnitude of what happened.",
+          "spoken": "However, reducing the disaster to just the body count completely misses the true military magnitude of what happened.",
+          "hero": "BigText: OPERATIONAL COLLAPSE",
+          "typed": "OPERATIONAL COLLAPSE"
+        },
+        {
+          "id": 198,
+          "text": "The loss at Karánsebes wasn't measured purely in corpses; it was measured in total operational collapse.",
+          "spoken": "The loss at Karánsebes wasn't measured purely in corpses; it was measured in total operational collapse.",
+          "hero": "Belgrade 1789 surrender print",
+          "typed": ""
+        },
+        {
+          "id": 199,
+          "text": "The entire southern campaign of the Holy Roman Empire was ruined in a single",
+          "spoken": "The entire southern campaign of the Holy Roman Empire was ruined in a single",
+          "hero": "Stamp: PARALYZED",
+          "typed": ""
+        },
+        {
+          "id": 200,
+          "text": "night. An army of one hundred thousand men—the pride of the Habsburg military—was completely paralyzed,",
+          "spoken": "night. An army of one hundred thousand men—the pride of the Habsburg military—was completely paralyzed,",
+          "hero": "Stamp: PARALYZED (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 201,
+          "text": "its morale broken, its heavy artillery abandoned, and its supply network obliterated.",
+          "spoken": "its morale broken, its heavy artillery abandoned, and its supply network obliterated.",
+          "hero": "Broken supply network",
+          "typed": ""
+        },
+        {
+          "id": 202,
+          "text": "Emperor Joseph the Second's health never recovered. The physical exhaustion,",
+          "spoken": "Emperor Joseph the Second's health never recovered. The physical exhaustion,",
+          "hero": "Joseph II & Doctor Quarin print",
+          "typed": "BROKEN HEALTH"
+        },
+        {
+          "id": 203,
+          "text": "respiratory infection, and deep psychological humiliation of the campaign broke him.",
+          "spoken": "respiratory infection, and deep psychological humiliation of the campaign broke him.",
+          "hero": "Joseph II & Doctor Quarin print (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 204,
+          "text": "He returned to Vienna a sick and defeated man,",
+          "spoken": "He returned to Vienna a sick and defeated man,",
+          "hero": "Route back to Vienna + 1790",
+          "typed": "DIED 1790 · AGE 48"
+        },
+        {
+          "id": 205,
+          "text": "dying just two years later in 1790 at the age of forty-eight.",
+          "spoken": "dying just two years later in seventeen ninety at the age of forty-eight.",
+          "hero": "Route back to Vienna + 1790 (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 206,
+          "text": "On his deathbed, deeply aware of his failed military ambitions and contested domestic reforms,",
+          "spoken": "On his deathbed, deeply aware of his failed military ambitions and contested domestic reforms,",
+          "hero": "PaperDoc: Joseph II Epitaph",
+          "typed": "EPITAPH"
+        },
+        {
+          "id": 207,
+          "text": "he famously asked for his epitaph to read:",
+          "spoken": "he famously asked for his epitaph to read:",
+          "hero": "PaperDoc: Joseph II Epitaph (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 208,
+          "text": "\"Here lies Joseph the Second, who failed in all he undertook.\"",
+          "spoken": "\"Here lies Joseph the Second, who failed in all he undertook.\"",
+          "hero": "Highlighter on epitaph quote",
+          "typed": ""
+        },
+        {
+          "id": 209,
+          "text": "When you step back and look at the Battle of Karánsebes,",
+          "spoken": "When you step back and look at the Battle of Karánsebes,",
+          "hero": "Pull-back beginning",
+          "typed": "SYSTEMIC VULNERABILITY"
+        },
+        {
+          "id": 210,
+          "text": "it serves as the ultimate case study in systemic vulnerability.",
+          "spoken": "it serves as the ultimate case study in systemic vulnerability.",
+          "hero": "Pull-back beginning (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 211,
+          "text": "The Austrian high command had spent decades focusing on the external machinery of war—they cast heavy bronze cannons,",
+          "spoken": "The Austrian high command had spent decades focusing on the external machinery of war—they cast heavy bronze cannons,",
+          "hero": "External machinery card",
+          "typed": "EXTERNAL FORCES"
+        },
+        {
+          "id": 212,
+          "text": "drilled soldiers on parade grounds, and drafted hundreds of thousands of men into uniform.",
+          "spoken": "drilled soldiers on parade grounds, and drafted hundreds of thousands of men into uniform.",
+          "hero": "External machinery card (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 213,
+          "text": "But they completely ignored the internal human glue that makes any organization function:",
+          "spoken": "But they completely ignored the internal human glue that makes any organization function:",
+          "hero": "Internal human glue card",
+          "typed": "COMMUNICATION & TRUST"
+        },
+        {
+          "id": 214,
+          "text": "clear communication, shared language, trust between units, and psychological stability under pressure.",
+          "spoken": "clear communication, shared language, trust between units, and psychological stability under pressure.",
+          "hero": "Internal human glue card (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 215,
+          "text": "They built an army of a hundred thousand moving parts that could not speak to one another,",
+          "spoken": "They built an army of a hundred thousand moving parts that could not speak to one another,",
+          "hero": "100,000 moving parts",
+          "typed": ""
+        },
+        {
+          "id": 216,
+          "text": "placed them in a high-stress pressure cooker, and expected them to behave like clockwork.",
+          "spoken": "placed them in a high-stress pressure cooker, and expected them to behave like clockwork.",
+          "hero": "100,000 moving parts (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 217,
+          "text": "And the moment a few barrels of alcohol and a single misunderstanding introduced chaos into the system,",
+          "spoken": "And the moment a few barrels of alcohol and a single misunderstanding introduced chaos into the system,",
+          "hero": "String back to schnapps",
+          "typed": ""
+        },
+        {
+          "id": 218,
+          "text": "the lack of communication turned fear into panic, panic into paranoia, and paranoia into a catastrophic, self-inflicted bloodbath.",
+          "spoken": "the lack of communication turned fear into panic, panic into paranoia, and paranoia into a catastrophic, self-inflicted bloodbath.",
+          "hero": "FEAR -> PANIC -> PARANOIA",
+          "typed": "FEAR -> PANIC -> PARANOIA"
+        },
+        {
+          "id": 219,
+          "text": "It is one of the darkest, most absurd reminders in human history that",
+          "spoken": "It is one of the darkest, most absurd reminders in human history that",
+          "hero": "Wide cork wall pull-back",
+          "typed": ""
+        },
+        {
+          "id": 220,
+          "text": "before an army or a society worries about the enemy over the horizon,",
+          "spoken": "before an army or a society worries about the enemy over the horizon,",
+          "hero": "Wide cork wall pull-back (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 221,
+          "text": "it better make sure it can understand the person standing right next to it in the dark.",
+          "spoken": "it better make sure it can understand the person standing right next to it in the dark.",
+          "hero": "Full cork wall composition",
+          "typed": "UNDERSTAND YOUR NEIGHBOR"
+        },
+        {
+          "id": 222,
+          "text": "Thank you for listening. All of the sources I used in this",
+          "spoken": "Thank you for listening. All of the sources I used in this",
+          "hero": "Credits & sources hold",
+          "typed": "SOURCES IN DESCRIPTION"
+        },
+        {
+          "id": 223,
+          "text": "video will be available for you to check out in the description below.",
+          "spoken": "video will be available for you to check out in the description below.",
+          "hero": "Credits & sources hold (cont.)",
+          "typed": ""
+        },
+        {
+          "id": 224,
+          "text": "And remember to ingest as much education as you can in this lifetime. Okay, bye.",
+          "spoken": "And remember to ingest as much education as you can in this lifetime. Okay, bye.",
+          "hero": "Final wide board hold",
+          "typed": ""
+        }
+      ]
+    }
+  ],
+  "fact_notes": [
+    "Battle of Karánsebes occurred on the night of September 21-22, 1788 during the Austro-Turkish War (1788-1791).",
+    "Emperor Joseph II mobilized ~200,000 men overall; ~100,000 in the Banat army near Karánsebes.",
+    "Ottoman Grand Vizier Koca Yusuf Pasha arrived on September 24, 1788 to find the camp abandoned.",
+    "Modern archival research (Austrian War Archives, Matthew Mayer) estimates 150-1,200 killed/wounded rather than the 10,000 figure popularized in 19th-century satire.",
+    "Joseph II died in Vienna in 1790 at age 48; his requested epitaph: 'Here lies Joseph the Second, who failed in all he undertook.'"
+  ]
+}
