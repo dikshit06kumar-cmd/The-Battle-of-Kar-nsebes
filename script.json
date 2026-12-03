@@ -1,0 +1,164 @@
+{
+  "title": "The Battle of Karánsebes (Preview)",
+  "takes": [
+    {
+      "take": "T01_preview",
+      "lines": [
+        {
+          "id": 1,
+          "text": "Hello. A lot of people have this really interesting concept in their heads whenever they think about",
+          "spoken": "Hello. A lot of people have this really interesting concept in their heads whenever they think about",
+          "hero": "Candlelit war room map table",
+          "typed": "MILITARY DISASTERS"
+        },
+        {
+          "id": 2,
+          "text": "military disasters. Usually when we picture an army suffering a catastrophic, humiliating defeat,",
+          "spoken": "military disasters. Usually when we picture an army suffering a catastrophic, humiliating defeat,",
+          "hero": "Aftermath of an 18th-century defeat",
+          "typed": ""
+        },
+        {
+          "id": 3,
+          "text": "our brains immediately imagine a brilliant enemy general executing a genius flanking manoeuvre,",
+          "spoken": "our brains immediately imagine a brilliant enemy general executing a genius flanking manoeuvre,",
+          "hero": "General directing flanking columns",
+          "typed": "FLANKING MANOEUVRE"
+        },
+        {
+          "id": 4,
+          "text": "a devastating surprise ambush in a foggy valley, or an overwhelming technological advantage.",
+          "spoken": "a devastating surprise ambush in a foggy valley, or an overwhelming technological advantage.",
+          "hero": "Foggy European mountain valley",
+          "typed": "FOGGY VALLEY"
+        },
+        {
+          "id": 5,
+          "text": "I cringe whenever people talk about military history like it's just a game of chess played",
+          "spoken": "I cringe whenever people talk about military history like it's just a game of chess played",
+          "hero": "18th-century chess game",
+          "typed": "NOT CHESS"
+        },
+        {
+          "id": 6,
+          "text": "by stone-faced masterminds who have complete god-like control over their troops. In reality,",
+          "spoken": "by stone-faced masterminds who have complete god-like control over their troops. In reality,",
+          "hero": "Commanders overlooking battlefield",
+          "typed": ""
+        },
+        {
+          "id": 7,
+          "text": "human beings in high-stress life-or-death situations do not behave like rational chess pieces on a",
+          "spoken": "human beings in high-stress life-or-death situations do not behave like rational chess pieces on a",
+          "hero": "Chaotic 18th-century battle",
+          "typed": ""
+        },
+        {
+          "id": 8,
+          "text": "board. Throughout history, fear, exhaustion, miscommunication, and plain old human stupidity",
+          "spoken": "board. Throughout history, fear, exhaustion, miscommunication, and plain old human stupidity",
+          "hero": "Wounded and exhausted soldiers",
+          "typed": "HUMAN STUPIDITY"
+        },
+        {
+          "id": 9,
+          "text": "have destroyed far more armies than tactical genius ever has. And there is perhaps no single",
+          "spoken": "have destroyed far more armies than tactical genius ever has. And there is perhaps no single",
+          "hero": "Chaotic river crossing retreat",
+          "typed": ""
+        },
+        {
+          "id": 10,
+          "text": "event in the entire military history of planet Earth that demonstrates this quite as spectacularly",
+          "spoken": "event in the entire military history of planet Earth that demonstrates this quite as spectacularly",
+          "hero": "Panoramic European battlefield",
+          "typed": ""
+        },
+        {
+          "id": 11,
+          "text": "as the Battle of Karánsebes in September 1788.",
+          "spoken": "as the Battle of Karánsebes in September seventeen eighty-eight.",
+          "hero": "Austrian camp + Karánsebes pin",
+          "typed": "SEPTEMBER 1788 · KARÁNSEBES"
+        },
+        {
+          "id": 12,
+          "text": "During the Austro-Turkish War, a massive professional imperial army of 100,000 men, commanded in person by the Holy Roman Emperor himself,",
+          "spoken": "During the Austro-Turkish War, a massive professional imperial army of one hundred thousand men, commanded in person by the Holy Roman Emperor himself,",
+          "hero": "Habsburg army column + 100,000 counter",
+          "typed": "100,000 MEN"
+        },
+        {
+          "id": 13,
+          "text": "was marching through the dark toward the Ottoman frontier in what is now modern-day Romania. They",
+          "spoken": "was marching through the dark toward the Ottoman frontier in what is now modern-day Romania. They",
+          "hero": "Night march toward frontier",
+          "typed": "OTTOMAN FRONTIER"
+        },
+        {
+          "id": 14,
+          "text": "did not get ambushed by elite Turkish janissaries. They did not walk into a tactical trap. In fact,",
+          "spoken": "did not get ambushed by elite Turkish janissaries. They did not walk into a tactical trap. In fact,",
+          "hero": "Empty misty forest clearing",
+          "typed": "NO AMBUSH"
+        },
+        {
+          "id": 15,
+          "text": "the Ottoman army wasn't even within miles of the battlefield. Instead, the Austrian army managed",
+          "spoken": "the Ottoman army wasn't even within miles of the battlefield. Instead, the Austrian army managed",
+          "hero": "Distant Ottoman camp",
+          "typed": "MILES AWAY"
+        },
+        {
+          "id": 16,
+          "text": "to get into a drunken brawl over a few barrels of schnapps, mishear their own officers' commands",
+          "spoken": "to get into a drunken brawl over a few barrels of schnapps, mishear their own officers' commands",
+          "hero": "Tavern brawl around barrels",
+          "typed": "SCHNAPPS BRAWL"
+        },
+        {
+          "id": 17,
+          "text": "across a language barrier, mistake their own retreating cavalry for Ottoman soldiers, open",
+          "spoken": "across a language barrier, mistake their own retreating cavalry for Ottoman soldiers, open",
+          "hero": "Austrian hussars galloping",
+          "typed": "FRIENDLY FIRE"
+        },
+        {
+          "id": 18,
+          "text": "fire on themselves with heavy artillery in the pitch dark, knock the Holy Roman Emperor off his",
+          "spoken": "fire on themselves with heavy artillery in the pitch dark, knock the Holy Roman Emperor off his",
+          "hero": "Heavy artillery firing in smoke",
+          "typed": "ARTILLERY FIRE"
+        },
+        {
+          "id": 19,
+          "text": "horse into a muddy creek, and completely rout in total pandemonium. By the time the actual Ottoman",
+          "spoken": "horse into a muddy creek, and completely rout in total pandemonium. By the time the actual Ottoman",
+          "hero": "Chaotic rout and pandemonium",
+          "typed": "PANDEMONIUM"
+        },
+        {
+          "id": 20,
+          "text": "army leisurely rode up to the town two days later, they found thousands of dead and wounded soldiers",
+          "spoken": "army leisurely rode up to the town two days later, they found thousands of dead and wounded soldiers",
+          "hero": "Ottoman scouts arriving two days later",
+          "typed": "TWO DAYS LATER"
+        },
+        {
+          "id": 21,
+          "text": "lying in the grass, surrounded by abandoned cannons, overturned baggage wagons, and shattered",
+          "spoken": "lying in the grass, surrounded by abandoned cannons, overturned baggage wagons, and shattered",
+          "hero": "Abandoned battlefield aftermath",
+          "typed": ""
+        },
+        {
+          "id": 22,
+          "text": "equipment. The Austrian army had fought a full-scale battle entirely against itself, and lost.",
+          "spoken": "equipment. The Austrian army had fought a full-scale battle entirely against itself, and lost.",
+          "hero": "Self-inflicted stamp + clean pull-back",
+          "typed": "SELF-INFLICTED"
+        }
+      ]
+    }
+  ]
+}

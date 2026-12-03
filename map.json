@@ -1,0 +1,20 @@
+{
+  "maps": [
+    {
+      "name": "balkans",
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+      "object": "countries",
+      "projection": {"type": "equirect", "lon0": 22, "lat0": 46},
+      "keep": ["Austria", "Hungary", "Romania", "Serbia", "Croatia", "Czechia", "Slovakia", "Poland", "Ukraine", "Moldova", "Bulgaria", "Turkey", "Greece", "Germany", "Italy", "Russia", "Bosnia and Herz.", "Slovenia"],
+      "frame": [10, 38, 37, 54],
+      "places": {
+        "Vienna": [48.21, 16.37],
+        "Karánsebes": [45.41, 22.22],
+        "Belgrade": [44.82, 20.46],
+        "Berlin": [52.52, 13.40],
+        "Crimea": [45.30, 34.10],
+        "Constantinople": [41.01, 28.98]
+      }
+    }
+  ]
+}

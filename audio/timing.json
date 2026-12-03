@@ -1,0 +1,206 @@
+{
+  "total_duration": 120.0,
+  "lead_in": 0.0,
+  "tail_out": 0.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_preview",
+      "caption": "Hello. A lot of people have this really interesting concept in their heads whenever they think about",
+      "vo": "Hello. A lot of people have this really interesting concept in their heads whenever they think about",
+      "start": 0.0,
+      "end": 5.0,
+      "duration": 5.0
+    },
+    {
+      "id": 2,
+      "scene": "T01_preview",
+      "caption": "military disasters. Usually when we picture an army suffering a catastrophic, humiliating defeat,",
+      "vo": "military disasters. Usually when we picture an army suffering a catastrophic, humiliating defeat,",
+      "start": 5.0,
+      "end": 11.0,
+      "duration": 6.0
+    },
+    {
+      "id": 3,
+      "scene": "T01_preview",
+      "caption": "our brains immediately imagine a brilliant enemy general executing a genius flanking manoeuvre,",
+      "vo": "our brains immediately imagine a brilliant enemy general executing a genius flanking manoeuvre,",
+      "start": 11.0,
+      "end": 17.0,
+      "duration": 6.0
+    },
+    {
+      "id": 4,
+      "scene": "T01_preview",
+      "caption": "a devastating surprise ambush in a foggy valley, or an overwhelming technological advantage.",
+      "vo": "a devastating surprise ambush in a foggy valley, or an overwhelming technological advantage.",
+      "start": 17.0,
+      "end": 23.0,
+      "duration": 6.0
+    },
+    {
+      "id": 5,
+      "scene": "T01_preview",
+      "caption": "I cringe whenever people talk about military history like it's just a game of chess played",
+      "vo": "I cringe whenever people talk about military history like it's just a game of chess played",
+      "start": 23.0,
+      "end": 28.0,
+      "duration": 5.0
+    },
+    {
+      "id": 6,
+      "scene": "T01_preview",
+      "caption": "by stone-faced masterminds who have complete god-like control over their troops. In reality,",
+      "vo": "by stone-faced masterminds who have complete god-like control over their troops. In reality,",
+      "start": 28.0,
+      "end": 33.0,
+      "duration": 5.0
+    },
+    {
+      "id": 7,
+      "scene": "T01_preview",
+      "caption": "human beings in high-stress life-or-death situations do not behave like rational chess pieces on a",
+      "vo": "human beings in high-stress life-or-death situations do not behave like rational chess pieces on a",
+      "start": 33.0,
+      "end": 39.0,
+      "duration": 6.0
+    },
+    {
+      "id": 8,
+      "scene": "T01_preview",
+      "caption": "board. Throughout history, fear, exhaustion, miscommunication, and plain old human stupidity",
+      "vo": "board. Throughout history, fear, exhaustion, miscommunication, and plain old human stupidity",
+      "start": 39.0,
+      "end": 45.0,
+      "duration": 6.0
+    },
+    {
+      "id": 9,
+      "scene": "T01_preview",
+      "caption": "have destroyed far more armies than tactical genius ever has. And there is perhaps no single",
+      "vo": "have destroyed far more armies than tactical genius ever has. And there is perhaps no single",
+      "start": 45.0,
+      "end": 51.0,
+      "duration": 6.0
+    },
+    {
+      "id": 10,
+      "scene": "T01_preview",
+      "caption": "event in the entire military history of planet Earth that demonstrates this quite as spectacularly",
+      "vo": "event in the entire military history of planet Earth that demonstrates this quite as spectacularly",
+      "start": 51.0,
+      "end": 57.0,
+      "duration": 6.0
+    },
+    {
+      "id": 11,
+      "scene": "T01_preview",
+      "caption": "as the Battle of Karánsebes in September 1788.",
+      "vo": "as the Battle of Karánsebes in September seventeen eighty-eight.",
+      "start": 57.0,
+      "end": 64.0,
+      "duration": 7.0
+    },
+    {
+      "id": 12,
+      "scene": "T01_preview",
+      "caption": "During the Austro-Turkish War, a massive professional imperial army of 100,000 men, commanded in person by the Holy Roman Emperor himself,",
+      "vo": "During the Austro-Turkish War, a massive professional imperial army of one hundred thousand men, commanded in person by the Holy Roman Emperor himself,",
+      "start": 64.0,
+      "end": 70.0,
+      "duration": 6.0
+    },
+    {
+      "id": 13,
+      "scene": "T01_preview",
+      "caption": "was marching through the dark toward the Ottoman frontier in what is now modern-day Romania. They",
+      "vo": "was marching through the dark toward the Ottoman frontier in what is now modern-day Romania. They",
+      "start": 70.0,
+      "end": 74.0,
+      "duration": 4.0
+    },
+    {
+      "id": 14,
+      "scene": "T01_preview",
+      "caption": "did not get ambushed by elite Turkish janissaries. They did not walk into a tactical trap. In fact,",
+      "vo": "did not get ambushed by elite Turkish janissaries. They did not walk into a tactical trap. In fact,",
+      "start": 74.0,
+      "end": 80.0,
+      "duration": 6.0
+    },
+    {
+      "id": 15,
+      "scene": "T01_preview",
+      "caption": "the Ottoman army wasn't even within miles of the battlefield. Instead, the Austrian army managed",
+      "vo": "the Ottoman army wasn't even within miles of the battlefield. Instead, the Austrian army managed",
+      "start": 80.0,
+      "end": 85.0,
+      "duration": 5.0
+    },
+    {
+      "id": 16,
+      "scene": "T01_preview",
+      "caption": "to get into a drunken brawl over a few barrels of schnapps, mishear their own officers' commands",
+      "vo": "to get into a drunken brawl over a few barrels of schnapps, mishear their own officers' commands",
+      "start": 85.0,
+      "end": 90.0,
+      "duration": 5.0
+    },
+    {
+      "id": 17,
+      "scene": "T01_preview",
+      "caption": "across a language barrier, mistake their own retreating cavalry for Ottoman soldiers, open",
+      "vo": "across a language barrier, mistake their own retreating cavalry for Ottoman soldiers, open",
+      "start": 90.0,
+      "end": 95.0,
+      "duration": 5.0
+    },
+    {
+      "id": 18,
+      "scene": "T01_preview",
+      "caption": "fire on themselves with heavy artillery in the pitch dark, knock the Holy Roman Emperor off his",
+      "vo": "fire on themselves with heavy artillery in the pitch dark, knock the Holy Roman Emperor off his",
+      "start": 95.0,
+      "end": 100.0,
+      "duration": 5.0
+    },
+    {
+      "id": 19,
+      "scene": "T01_preview",
+      "caption": "horse into a muddy creek, and completely rout in total pandemonium. By the time the actual Ottoman",
+      "vo": "horse into a muddy creek, and completely rout in total pandemonium. By the time the actual Ottoman",
+      "start": 100.0,
+      "end": 105.0,
+      "duration": 5.0
+    },
+    {
+      "id": 20,
+      "scene": "T01_preview",
+      "caption": "army leisurely rode up to the town two days later, they found thousands of dead and wounded soldiers",
+      "vo": "army leisurely rode up to the town two days later, they found thousands of dead and wounded soldiers",
+      "start": 105.0,
+      "end": 112.0,
+      "duration": 7.0
+    },
+    {
+      "id": 21,
+      "scene": "T01_preview",
+      "caption": "lying in the grass, surrounded by abandoned cannons, overturned baggage wagons, and shattered",
+      "vo": "lying in the grass, surrounded by abandoned cannons, overturned baggage wagons, and shattered",
+      "start": 112.0,
+      "end": 118.0,
+      "duration": 6.0
+    },
+    {
+      "id": 22,
+      "scene": "T01_preview",
+      "caption": "equipment. The Austrian army had fought a full-scale battle entirely against itself, and lost.",
+      "vo": "equipment. The Austrian army had fought a full-scale battle entirely against itself, and lost.",
+      "start": 118.0,
+      "end": 120.0,
+      "duration": 2.0
+    }
+  ]
+}
