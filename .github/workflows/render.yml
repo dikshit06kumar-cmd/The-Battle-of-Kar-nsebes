@@ -57,7 +57,7 @@ jobs:
       - name: Install dependencies and cinematic-film
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-liberation
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libgl1 libegl1 libfontconfig1
           pip install -q skia-python numpy pillow scipy
           git clone --depth 1 -q https://github.com/Moh4696/cinematic-skill.git /tmp/cinematic-skill
           python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/get_fonts.py --project .
@@ -93,7 +93,7 @@ jobs:
       - name: Join chunks and mux audio
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libgl1 libegl1 libfontconfig1
           pip install -q skia-python numpy pillow
           git clone --depth 1 -q https://github.com/Moh4696/cinematic-skill.git /tmp/cinematic-skill
           python3 /tmp/cinematic-skill/skills/cinematic-film/scripts/get_fonts.py --project .
