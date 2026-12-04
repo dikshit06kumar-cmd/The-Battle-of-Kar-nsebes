@@ -1,0 +1,738 @@
+{
+  "title": "The Pig War (1859)",
+  "takes": [
+    {
+      "take": "T01_full",
+      "lines": [
+        {
+          "id": 1,
+          "text": "In 1859, the United States came within a single bad decision of open war with the most powerful",
+          "spoken": "In 1859, the United States came within a single bad decision of open war with the most powerful",
+          "hero": "Beat 1 (0s)",
+          "typed": ""
+        },
+        {
+          "id": 2,
+          "text": "empire on earth. Not over slavery, not over trade, not over a king, a flag, or a gold mine.",
+          "spoken": "empire on earth. Not over slavery, not over trade, not over a king, a flag, or a gold mine.",
+          "hero": "Beat 2 (6s)",
+          "typed": ""
+        },
+        {
+          "id": 3,
+          "text": "Over a pig. A fat, black, potato-stealing pig. Within weeks of that pig's death,",
+          "spoken": "Over a pig. A fat, black, potato-stealing pig. Within weeks of that pig's death,",
+          "hero": "Beat 3 (13s)",
+          "typed": ""
+        },
+        {
+          "id": 4,
+          "text": "there were hundreds of American soldiers, thousands of British sailors and marines,",
+          "spoken": "there were hundreds of American soldiers, thousands of British sailors and marines,",
+          "hero": "Beat 4 (18s)",
+          "typed": ""
+        },
+        {
+          "id": 5,
+          "text": "and a fleet of warships pointed at a tiny island most people couldn't find on a map.",
+          "spoken": "and a fleet of warships pointed at a tiny island most people couldn't find on a map.",
+          "hero": "Beat 5 (22s)",
+          "typed": ""
+        },
+        {
+          "id": 6,
+          "text": "Cannons were aimed, officers were itching for a fight,",
+          "spoken": "Cannons were aimed, officers were itching for a fight,",
+          "hero": "Beat 6 (26s)",
+          "typed": ""
+        },
+        {
+          "id": 7,
+          "text": "and the only casualty of the entire war was the pig. Stay with me, because the way this ended",
+          "spoken": "and the only casualty of the entire war was the pig. Stay with me, because the way this ended",
+          "hero": "Beat 7 (29s)",
+          "typed": ""
+        },
+        {
+          "id": 8,
+          "text": "is even stranger than how it started. If you learned about the US-Canada border in school,",
+          "spoken": "is even stranger than how it started. If you learned about the US-Canada border in school,",
+          "hero": "Beat 8 (34s)",
+          "typed": ""
+        },
+        {
+          "id": 9,
+          "text": "you probably got a tidy version. Two friendly neighbours, a few polite diplomats, some treaties,",
+          "spoken": "you probably got a tidy version. Two friendly neighbours, a few polite diplomats, some treaties,",
+          "hero": "Beat 9 (38s)",
+          "typed": ""
+        },
+        {
+          "id": 10,
+          "text": "and a long straight line along the 49th parallel. It's a nice story, but the real border was argued",
+          "spoken": "and a long straight line along the 49th parallel. It's a nice story, but the real border was argued",
+          "hero": "Beat 10 (43s)",
+          "typed": ""
+        },
+        {
+          "id": 11,
+          "text": "over, haggled over, and occasionally nearly fought over for decades, and the pig war is",
+          "spoken": "over, haggled over, and occasionally nearly fought over for decades, and the pig war is",
+          "hero": "Beat 11 (48s)",
+          "typed": ""
+        },
+        {
+          "id": 12,
+          "text": "the most ridiculous example, and the most revealing. Rewind to 1846 and the Oregon Treaty,",
+          "spoken": "the most ridiculous example, and the most revealing. Rewind to 1846 and the Oregon Treaty,",
+          "hero": "Beat 12 (52s)",
+          "typed": ""
+        },
+        {
+          "id": 13,
+          "text": "when Britain and America finally agreed to split the Pacific Northwest. The border would run along",
+          "spoken": "when Britain and America finally agreed to split the Pacific Northwest. The border would run along",
+          "hero": "Beat 13 (58s)",
+          "typed": ""
+        },
+        {
+          "id": 14,
+          "text": "the 49th parallel all the way west to the water, and then follow the middle of the channel that",
+          "spoken": "the 49th parallel all the way west to the water, and then follow the middle of the channel that",
+          "hero": "Beat 14 (62s)",
+          "typed": ""
+        },
+        {
+          "id": 15,
+          "text": "separates the mainland from Vancouver Island. Here's the problem. There wasn't one channel,",
+          "spoken": "separates the mainland from Vancouver Island. Here's the problem. There wasn't one channel,",
+          "hero": "Beat 15 (66s)",
+          "typed": ""
+        },
+        {
+          "id": 16,
+          "text": "there were two. To the west was a wide passage called Harrow Strait, and to the east was Rosario",
+          "spoken": "there were two. To the west was a wide passage called Harrow Strait, and to the east was Rosario",
+          "hero": "Beat 16 (70s)",
+          "typed": ""
+        },
+        {
+          "id": 17,
+          "text": "Strait, and right between them sat the San Juan Islands. Lush, green, and strategically perfect,",
+          "spoken": "Strait, and right between them sat the San Juan Islands. Lush, green, and strategically perfect,",
+          "hero": "Beat 17 (75s)",
+          "typed": ""
+        },
+        {
+          "id": 18,
+          "text": "because whoever held them could control access to Puget Sound. If channel meant Harrow Strait,",
+          "spoken": "because whoever held them could control access to Puget Sound. If channel meant Harrow Strait,",
+          "hero": "Beat 18 (80s)",
+          "typed": ""
+        },
+        {
+          "id": 19,
+          "text": "the islands were American. If it meant Rosario Strait, they were British. The diplomats had",
+          "spoken": "the islands were American. If it meant Rosario Strait, they were British. The diplomats had",
+          "hero": "Beat 19 (85s)",
+          "typed": ""
+        },
+        {
+          "id": 20,
+          "text": "signed a treaty with a hole big enough to sail a warship through, and nobody noticed. So for years,",
+          "spoken": "signed a treaty with a hole big enough to sail a warship through, and nobody noticed. So for years,",
+          "hero": "Beat 20 (89s)",
+          "typed": ""
+        },
+        {
+          "id": 21,
+          "text": "both sides acted like the islands were theirs. In 1853, the Hudson's Bay Company, Britain's",
+          "spoken": "both sides acted like the islands were theirs. In 1853, the Hudson's Bay Company, Britain's",
+          "hero": "Beat 21 (94s)",
+          "typed": ""
+        },
+        {
+          "id": 22,
+          "text": "giant fur trading business, set up a sheep ranch on San Juan Island, and Britain said this was",
+          "spoken": "giant fur trading business, set up a sheep ranch on San Juan Island, and Britain said this was",
+          "hero": "Beat 22 (99s)",
+          "typed": ""
+        },
+        {
+          "id": 23,
+          "text": "land. Meanwhile, American settlers began wandering in, and by 1859, about two dozen of them were",
+          "spoken": "land. Meanwhile, American settlers began wandering in, and by 1859, about two dozen of them were",
+          "hero": "Beat 23 (104s)",
+          "typed": ""
+        },
+        {
+          "id": 24,
+          "text": "farming the island. Washington Territory said it was American, and even tried to tax the company's",
+          "spoken": "farming the island. Washington Territory said it was American, and even tried to tax the company's",
+          "hero": "Beat 24 (111s)",
+          "typed": ""
+        },
+        {
+          "id": 25,
+          "text": "sheep. Picture it. Two governments, one island, two sets of laws, and everybody just hoping it",
+          "spoken": "sheep. Picture it. Two governments, one island, two sets of laws, and everybody just hoping it",
+          "hero": "Beat 25 (116s)",
+          "typed": ""
+        },
+        {
+          "id": 26,
+          "text": "wouldn't come to a head. All it needed was a spark. It got a pig. Meet Lyman Cutlar, an American",
+          "spoken": "wouldn't come to a head. All it needed was a spark. It got a pig. Meet Lyman Cutlar, an American",
+          "hero": "Beat 26 (122s)",
+          "typed": ""
+        },
+        {
+          "id": 27,
+          "text": "from Kentucky trying to make a living on San Juan Island. He'd staked out a claim and planted a",
+          "spoken": "from Kentucky trying to make a living on San Juan Island. He'd staked out a claim and planted a",
+          "hero": "Beat 27 (127s)",
+          "typed": ""
+        },
+        {
+          "id": 28,
+          "text": "potato patch, and every so often, a big black boar wandered in and ate his crop. The pig belonged to",
+          "spoken": "potato patch, and every so often, a big black boar wandered in and ate his crop. The pig belonged to",
+          "hero": "Beat 28 (132s)",
+          "typed": ""
+        },
+        {
+          "id": 29,
+          "text": "an Irishman named Charles Griffin, who managed the Hudson's Bay Company's ranch. Cutlar had",
+          "spoken": "an Irishman named Charles Griffin, who managed the Hudson's Bay Company's ranch. Cutlar had",
+          "hero": "Beat 29 (138s)",
+          "typed": ""
+        },
+        {
+          "id": 30,
+          "text": "complained before, but the pig kept coming back. On the morning of June 15th, Cutlar walked outside,",
+          "spoken": "complained before, but the pig kept coming back. On the morning of June 15th, Cutlar walked outside,",
+          "hero": "Beat 30 (142s)",
+          "typed": ""
+        },
+        {
+          "id": 31,
+          "text": "saw the boar rooting through his potatoes again, and lost it. He grabbed his rifle, fired, and the",
+          "spoken": "saw the boar rooting through his potatoes again, and lost it. He grabbed his rifle, fired, and the",
+          "hero": "Beat 31 (148s)",
+          "typed": ""
+        },
+        {
+          "id": 32,
+          "text": "pig was dead. Now, here's where it could have ended. Cutlar, to his credit, went to Griffin",
+          "spoken": "pig was dead. Now, here's where it could have ended. Cutlar, to his credit, went to Griffin",
+          "hero": "Beat 32 (153s)",
+          "typed": ""
+        },
+        {
+          "id": 33,
+          "text": "and offered $10 in compensation. Griffin wanted $100. Cutlar said the pig was trespassing and",
+          "spoken": "and offered $10 in compensation. Griffin wanted $100. Cutlar said the pig was trespassing and",
+          "hero": "Beat 33 (157s)",
+          "typed": ""
+        },
+        {
+          "id": 34,
+          "text": "Griffin should have kept it fenced in. Insults flew, Griffin's bosses got involved, and the",
+          "spoken": "Griffin should have kept it fenced in. Insults flew, Griffin's bosses got involved, and the",
+          "hero": "Beat 34 (163s)",
+          "typed": ""
+        },
+        {
+          "id": 35,
+          "text": "British authorities warned Cutlar they would arrest him and haul him off for trial, which his",
+          "spoken": "British authorities warned Cutlar they would arrest him and haul him off for trial, which his",
+          "hero": "Beat 35 (167s)",
+          "typed": ""
+        },
+        {
+          "id": 36,
+          "text": "American neighbours saw as Britain treating American soil like British soil. The settlers panicked and",
+          "spoken": "American neighbours saw as Britain treating American soil like British soil. The settlers panicked and",
+          "hero": "Beat 36 (171s)",
+          "typed": ""
+        },
+        {
+          "id": 37,
+          "text": "signed a petition begging the U.S. military to protect them, and that petition landed on the",
+          "spoken": "signed a petition begging the U.S. military to protect them, and that petition landed on the",
+          "hero": "Beat 37 (177s)",
+          "typed": ""
+        },
+        {
+          "id": 38,
+          "text": "desk of Brigadier General William S. Harney, commander of the Department of Oregon. Harney",
+          "spoken": "desk of Brigadier General William S. Harney, commander of the Department of Oregon. Harney",
+          "hero": "Beat 38 (181s)",
+          "typed": ""
+        },
+        {
+          "id": 39,
+          "text": "was a veteran of the Seminole Wars, famously hot-tempered and known for his dislike of the",
+          "spoken": "was a veteran of the Seminole Wars, famously hot-tempered and known for his dislike of the",
+          "hero": "Beat 39 (186s)",
+          "typed": ""
+        },
+        {
+          "id": 40,
+          "text": "British. Where a calmer man would have sent a letter, Harney saw an opportunity. He ordered",
+          "spoken": "British. Where a calmer man would have sent a letter, Harney saw an opportunity. He ordered",
+          "hero": "Beat 40 (191s)",
+          "typed": ""
+        },
+        {
+          "id": 41,
+          "text": "a company of infantry to San Juan Island and put a young captain named George Pickett in charge.",
+          "spoken": "a company of infantry to San Juan Island and put a young captain named George Pickett in charge.",
+          "hero": "Beat 41 (195s)",
+          "typed": ""
+        },
+        {
+          "id": 42,
+          "text": "Yes, that George Pickett. We'll come back to him. On July 27th, Pickett and 66 soldiers landed on",
+          "spoken": "Yes, that George Pickett. We'll come back to him. On July 27th, Pickett and 66 soldiers landed on",
+          "hero": "Beat 42 (201s)",
+          "typed": ""
+        },
+        {
+          "id": 43,
+          "text": "the island, officially to protect American citizens. The British were furious. James Douglas,",
+          "spoken": "the island, officially to protect American citizens. The British were furious. James Douglas,",
+          "hero": "Beat 43 (207s)",
+          "typed": ""
+        },
+        {
+          "id": 44,
+          "text": "the governor of British Columbia and not a man known for backing down, demanded that Pickett",
+          "spoken": "the governor of British Columbia and not a man known for backing down, demanded that Pickett",
+          "hero": "Beat 44 (212s)",
+          "typed": ""
+        },
+        {
+          "id": 45,
+          "text": "leave, and Pickett refused. Legend has it he vowed to make a bunker hill of it, meaning he'd fight to",
+          "spoken": "leave, and Pickett refused. Legend has it he vowed to make a bunker hill of it, meaning he'd fight to",
+          "hero": "Beat 45 (216s)",
+          "typed": ""
+        },
+        {
+          "id": 46,
+          "text": "the last man against overwhelming odds. And whether or not those were his exact words, his actions",
+          "spoken": "the last man against overwhelming odds. And whether or not those were his exact words, his actions",
+          "hero": "Beat 46 (222s)",
+          "typed": ""
+        },
+        {
+          "id": 47,
+          "text": "matched. His company dug in. Britain's response was swift. Royal Navy warships began arriving",
+          "spoken": "matched. His company dug in. Britain's response was swift. Royal Navy warships began arriving",
+          "hero": "Beat 47 (226s)",
+          "typed": ""
+        },
+        {
+          "id": 48,
+          "text": "off San Juan. First one, then three, soon five. A British captain named Geoffrey Hornby anchored",
+          "spoken": "off San Juan. First one, then three, soon five. A British captain named Geoffrey Hornby anchored",
+          "hero": "Beat 48 (231s)",
+          "typed": ""
+        },
+        {
+          "id": 49,
+          "text": "his ship HMS Tribune right off the American position and pressed Pickett to withdraw,",
+          "spoken": "his ship HMS Tribune right off the American position and pressed Pickett to withdraw,",
+          "hero": "Beat 49 (237s)",
+          "typed": ""
+        },
+        {
+          "id": 50,
+          "text": "or at least share the island. Pickett refused again. Now it's spiralled. By mid-August,",
+          "spoken": "or at least share the island. Pickett refused again. Now it's spiralled. By mid-August,",
+          "hero": "Beat 50 (241s)",
+          "typed": ""
+        },
+        {
+          "id": 51,
+          "text": "there were about 460 US soldiers on the island with 14 cannon, facing five British warships",
+          "spoken": "there were about 460 US soldiers on the island with 14 cannon, facing five British warships",
+          "hero": "Beat 51 (246s)",
+          "typed": ""
+        },
+        {
+          "id": 52,
+          "text": "carrying around 70 guns and more than 2,000 sailors and marines. A small American camp",
+          "spoken": "carrying around 70 guns and more than 2,000 sailors and marines. A small American camp",
+          "hero": "Beat 52 (251s)",
+          "typed": ""
+        },
+        {
+          "id": 53,
+          "text": "dug in on open ground was facing a fleet that could blow it off the map. Both sides had orders,",
+          "spoken": "dug in on open ground was facing a fleet that could blow it off the map. Both sides had orders,",
+          "hero": "Beat 53 (256s)",
+          "typed": ""
+        },
+        {
+          "id": 54,
+          "text": "both had pride, and both had officers who weren't afraid of a fight. This was the point where one",
+          "spoken": "both had pride, and both had officers who weren't afraid of a fight. This was the point where one",
+          "hero": "Beat 54 (260s)",
+          "typed": ""
+        },
+        {
+          "id": 55,
+          "text": "nervous soldier, one misunderstood bugle call, or one itchy trigger finger could have started a war",
+          "spoken": "nervous soldier, one misunderstood bugle call, or one itchy trigger finger could have started a war",
+          "hero": "Beat 55 (265s)",
+          "typed": ""
+        },
+        {
+          "id": 56,
+          "text": "between the United States and Great Britain. Governor Douglas, furious, wanted Rear Admiral",
+          "spoken": "between the United States and Great Britain. Governor Douglas, furious, wanted Rear Admiral",
+          "hero": "Beat 56 (270s)",
+          "typed": ""
+        },
+        {
+          "id": 57,
+          "text": "Robert Lambert Baines to land his marines and drive the Americans off. Baines looked at the",
+          "spoken": "Robert Lambert Baines to land his marines and drive the Americans off. Baines looked at the",
+          "hero": "Beat 57 (275s)",
+          "typed": ""
+        },
+        {
+          "id": 58,
+          "text": "situation, looked at the tiny American force, looked at his orders, and refused. He reportedly",
+          "spoken": "situation, looked at the tiny American force, looked at his orders, and refused. He reportedly",
+          "hero": "Beat 58 (280s)",
+          "typed": ""
+        },
+        {
+          "id": 59,
+          "text": "said it would be absurd to plunge two great nations into war over a squabble about a pig.",
+          "spoken": "said it would be absurd to plunge two great nations into war over a squabble about a pig.",
+          "hero": "Beat 59 (284s)",
+          "typed": ""
+        },
+        {
+          "id": 60,
+          "text": "That one admiral's judgement may be the reason there is no Anglo-American War of 1859.",
+          "spoken": "That one admiral's judgement may be the reason there is no Anglo-American War of 1859.",
+          "hero": "Beat 60 (289s)",
+          "typed": ""
+        },
+        {
+          "id": 61,
+          "text": "When the news reached Washington, President James Buchanan, who already had a country sliding",
+          "spoken": "When the news reached Washington, President James Buchanan, who already had a country sliding",
+          "hero": "Beat 61 (294s)",
+          "typed": ""
+        },
+        {
+          "id": 62,
+          "text": "towards civil war, was alarmed. He didn't want a war with Britain, and he certainly didn't want",
+          "spoken": "towards civil war, was alarmed. He didn't want a war with Britain, and he certainly didn't want",
+          "hero": "Beat 62 (298s)",
+          "typed": ""
+        },
+        {
+          "id": 63,
+          "text": "one over livestock. So he sent the most senior officer in the American army, General Winfield",
+          "spoken": "one over livestock. So he sent the most senior officer in the American army, General Winfield",
+          "hero": "Beat 63 (302s)",
+          "typed": ""
+        },
+        {
+          "id": 64,
+          "text": "Scott, who was 73 years old, a hero of the War of 1812 and the Mexican-American War, and a diplomat",
+          "spoken": "Scott, who was 73 years old, a hero of the War of 1812 and the Mexican-American War, and a diplomat",
+          "hero": "Beat 64 (307s)",
+          "typed": ""
+        },
+        {
+          "id": 65,
+          "text": "as much as a soldier. Scott arrived in late 1859 and sat down with Governor Douglas, and they",
+          "spoken": "as much as a soldier. Scott arrived in late 1859 and sat down with Governor Douglas, and they",
+          "hero": "Beat 65 (314s)",
+          "typed": ""
+        },
+        {
+          "id": 66,
+          "text": "worked out a compromise. The island would be jointly occupied with no more than 100 soldiers from each",
+          "spoken": "worked out a compromise. The island would be jointly occupied with no more than 100 soldiers from each",
+          "hero": "Beat 66 (319s)",
+          "typed": ""
+        },
+        {
+          "id": 67,
+          "text": "nation until the final border could be sorted out. General Harney, whose hothead had started the",
+          "spoken": "nation until the final border could be sorted out. General Harney, whose hothead had started the",
+          "hero": "Beat 67 (324s)",
+          "typed": ""
+        },
+        {
+          "id": 68,
+          "text": "whole thing, was quietly pulled off the job. And here is where the story takes a turn nobody expects.",
+          "spoken": "whole thing, was quietly pulled off the job. And here is where the story takes a turn nobody expects.",
+          "hero": "Beat 68 (329s)",
+          "typed": ""
+        },
+        {
+          "id": 69,
+          "text": "The joint occupation lasted 12 years. You'd imagine 12 years of tension, with rival camps",
+          "spoken": "The joint occupation lasted 12 years. You'd imagine 12 years of tension, with rival camps",
+          "hero": "Beat 69 (335s)",
+          "typed": ""
+        },
+        {
+          "id": 70,
+          "text": "glaring at each other across a muddy field, but that's not what happened. The British Royal",
+          "spoken": "glaring at each other across a muddy field, but that's not what happened. The British Royal",
+          "hero": "Beat 70 (340s)",
+          "typed": ""
+        },
+        {
+          "id": 71,
+          "text": "Marines built their camp on the north end of the island. The Americans settled at the south end,",
+          "spoken": "Marines built their camp on the north end of the island. The Americans settled at the south end,",
+          "hero": "Beat 71 (344s)",
+          "typed": ""
+        },
+        {
+          "id": 72,
+          "text": "and almost immediately, the soldiers on both sides got along. They visited each other's camps,",
+          "spoken": "and almost immediately, the soldiers on both sides got along. They visited each other's camps,",
+          "hero": "Beat 72 (348s)",
+          "typed": ""
+        },
+        {
+          "id": 73,
+          "text": "shared meals, held sporting competitions, and threw parties. The Americans celebrated the 4th",
+          "spoken": "shared meals, held sporting competitions, and threw parties. The Americans celebrated the 4th",
+          "hero": "Beat 73 (353s)",
+          "typed": ""
+        },
+        {
+          "id": 74,
+          "text": "of July, and the British came as guests. The British celebrated Queen Victoria's birthday,",
+          "spoken": "of July, and the British came as guests. The British celebrated Queen Victoria's birthday,",
+          "hero": "Beat 74 (358s)",
+          "typed": ""
+        },
+        {
+          "id": 75,
+          "text": "and the Americans came as guests. The two armies that nearly went to war spent 12 years as neighbours",
+          "spoken": "and the Americans came as guests. The two armies that nearly went to war spent 12 years as neighbours",
+          "hero": "Beat 75 (362s)",
+          "typed": ""
+        },
+        {
+          "id": 76,
+          "text": "sharing a very unusual pasture. The war that nearly broke out was never between the soldiers.",
+          "spoken": "sharing a very unusual pasture. The war that nearly broke out was never between the soldiers.",
+          "hero": "Beat 76 (367s)",
+          "typed": ""
+        },
+        {
+          "id": 77,
+          "text": "It was between the people with desks, far from the island, who had never touched the dirt.",
+          "spoken": "It was between the people with desks, far from the island, who had never touched the dirt.",
+          "hero": "Beat 77 (373s)",
+          "typed": ""
+        },
+        {
+          "id": 78,
+          "text": "In those 12 years, a lot happened. The American Civil War came and went, and Pickett, the very",
+          "spoken": "In those 12 years, a lot happened. The American Civil War came and went, and Pickett, the very",
+          "hero": "Beat 78 (377s)",
+          "typed": ""
+        },
+        {
+          "id": 79,
+          "text": "captain who landed on San Juan Island, led the doomed charge at Gettysburg that bears his name.",
+          "spoken": "captain who landed on San Juan Island, led the doomed charge at Gettysburg that bears his name.",
+          "hero": "Beat 79 (381s)",
+          "typed": ""
+        },
+        {
+          "id": 80,
+          "text": "After the tensions of the Civil War years, Britain and America decided to settle their",
+          "spoken": "After the tensions of the Civil War years, Britain and America decided to settle their",
+          "hero": "Beat 80 (386s)",
+          "typed": ""
+        },
+        {
+          "id": 81,
+          "text": "remaining disputes. And in 1871, they signed the Treaty of Washington, which sent the San Juan",
+          "spoken": "remaining disputes. And in 1871, they signed the Treaty of Washington, which sent the San Juan",
+          "hero": "Beat 81 (390s)",
+          "typed": ""
+        },
+        {
+          "id": 82,
+          "text": "question to a neutral referee. The referee they chose was Wilhelm I, the German emperor,",
+          "spoken": "question to a neutral referee. The referee they chose was Wilhelm I, the German emperor,",
+          "hero": "Beat 82 (395s)",
+          "typed": ""
+        },
+        {
+          "id": 83,
+          "text": "a ruler with no stake in the fight. The Kaiser didn't personally pore over maps. He appointed",
+          "spoken": "a ruler with no stake in the fight. The Kaiser didn't personally pore over maps. He appointed",
+          "hero": "Beat 83 (400s)",
+          "typed": ""
+        },
+        {
+          "id": 84,
+          "text": "a commission of three experts to study the treaty language, the old maps, and both sides' arguments.",
+          "spoken": "a commission of three experts to study the treaty language, the old maps, and both sides' arguments.",
+          "hero": "Beat 84 (405s)",
+          "typed": ""
+        },
+        {
+          "id": 85,
+          "text": "On October 21st, 1872, the verdict came in. The Channel in the 1846 treaty meant Harrow",
+          "spoken": "On October 21st, 1872, the verdict came in. The Channel in the 1846 treaty meant Harrow",
+          "hero": "Beat 85 (410s)",
+          "typed": ""
+        },
+        {
+          "id": 86,
+          "text": "Strait, and the San Juan Islands belonged to the United States. The Royal Marines packed up and",
+          "spoken": "Strait, and the San Juan Islands belonged to the United States. The Royal Marines packed up and",
+          "hero": "Beat 86 (418s)",
+          "typed": ""
+        },
+        {
+          "id": 87,
+          "text": "left that November. The Americans stayed until 1874, and the border was finally settled without",
+          "spoken": "left that November. The Americans stayed until 1874, and the border was finally settled without",
+          "hero": "Beat 87 (422s)",
+          "typed": ""
+        },
+        {
+          "id": 88,
+          "text": "a single shot fired at a human being. The whole fiasco took about 13 years to resolve, with a",
+          "spoken": "a single shot fired at a human being. The whole fiasco took about 13 years to resolve, with a",
+          "hero": "Beat 88 (427s)",
+          "typed": ""
+        },
+        {
+          "id": 89,
+          "text": "total body count of one pig. So when someone tells you the US-Canada border was drawn by calm,",
+          "spoken": "total body count of one pig. So when someone tells you the US-Canada border was drawn by calm,",
+          "hero": "Beat 89 (434s)",
+          "typed": ""
+        },
+        {
+          "id": 90,
+          "text": "rational statesmen, now you know better. It was drawn by sloppy treaty language, local pride,",
+          "spoken": "rational statesmen, now you know better. It was drawn by sloppy treaty language, local pride,",
+          "hero": "Beat 90 (439s)",
+          "typed": ""
+        },
+        {
+          "id": 91,
+          "text": "a hotheaded general, a stubborn farmer, a sensible admiral, and a pig who just wanted",
+          "spoken": "a hotheaded general, a stubborn farmer, a sensible admiral, and a pig who just wanted",
+          "hero": "Beat 91 (445s)",
+          "typed": ""
+        },
+        {
+          "id": 92,
+          "text": "some potatoes. Today you can visit San Juan Island National Historical Park and walk the",
+          "spoken": "some potatoes. Today you can visit San Juan Island National Historical Park and walk the",
+          "hero": "Beat 92 (450s)",
+          "typed": ""
+        },
+        {
+          "id": 93,
+          "text": "grounds of both camps. There's a quiet garden the British soldiers once tended, and an old",
+          "spoken": "grounds of both camps. There's a quiet garden the British soldiers once tended, and an old",
+          "hero": "Beat 93 (455s)",
+          "typed": ""
+        },
+        {
+          "id": 94,
+          "text": "American readout overlooking the water. It's peaceful and beautiful, and hard to believe two",
+          "spoken": "American readout overlooking the water. It's peaceful and beautiful, and hard to believe two",
+          "hero": "Beat 94 (459s)",
+          "typed": ""
+        },
+        {
+          "id": 95,
+          "text": "empires once stared each other down there over a hog. But that's the thing about history. The",
+          "spoken": "empires once stared each other down there over a hog. But that's the thing about history. The",
+          "hero": "Beat 95 (464s)",
+          "typed": ""
+        },
+        {
+          "id": 96,
+          "text": "world-changing moments often come down to small ridiculous things, and to whether the right person",
+          "spoken": "world-changing moments often come down to small ridiculous things, and to whether the right person",
+          "hero": "Beat 96 (469s)",
+          "typed": ""
+        },
+        {
+          "id": 97,
+          "text": "on the right day decides to say this isn't worth it. Admiral Baines said it wasn't, and because of",
+          "spoken": "on the right day decides to say this isn't worth it. Admiral Baines said it wasn't, and because of",
+          "hero": "Beat 97 (474s)",
+          "typed": ""
+        },
+        {
+          "id": 98,
+          "text": "that, we get to tell this story as a comedy instead of a tragedy. Now here's my challenge for you. In",
+          "spoken": "that, we get to tell this story as a comedy instead of a tragedy. Now here's my challenge for you. In",
+          "hero": "Beat 98 (479s)",
+          "typed": ""
+        },
+        {
+          "id": 99,
+          "text": "the comments, tell me the pettiest, silliest thing you've ever seen escalate way out of control.",
+          "spoken": "the comments, tell me the pettiest, silliest thing you've ever seen escalate way out of control.",
+          "hero": "Beat 99 (484s)",
+          "typed": ""
+        },
+        {
+          "id": 100,
+          "text": "Whether it's a neighbour feud, a family argument, or a group chat meltdown. I'll pin my favourite,",
+          "spoken": "Whether it's a neighbour feud, a family argument, or a group chat meltdown. I'll pin my favourite,",
+          "hero": "Beat 100 (489s)",
+          "typed": ""
+        },
+        {
+          "id": 101,
+          "text": "and if it's good enough, it might show up in a future episode. And if you want to know what",
+          "spoken": "and if it's good enough, it might show up in a future episode. And if you want to know what",
+          "hero": "Beat 101 (494s)",
+          "typed": ""
+        },
+        {
+          "id": 102,
+          "text": "happened the last time two superpowers nearly went to war over something unbelievably small,",
+          "spoken": "happened the last time two superpowers nearly went to war over something unbelievably small,",
+          "hero": "Beat 102 (498s)",
+          "typed": ""
+        },
+        {
+          "id": 103,
+          "text": "subscribe, because the next story is even weirder. Thanks for watching,",
+          "spoken": "subscribe, because the next story is even weirder. Thanks for watching,",
+          "hero": "Beat 103 (502s)",
+          "typed": ""
+        },
+        {
+          "id": 104,
+          "text": "and remember, always keep your pigs fenced in.",
+          "spoken": "and remember, always keep your pigs fenced in.",
+          "hero": "Beat 104 (506s)",
+          "typed": ""
+        }
+      ]
+    }
+  ]
+}

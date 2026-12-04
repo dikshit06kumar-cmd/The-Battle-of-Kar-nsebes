@@ -1,0 +1,25 @@
+{
+  "maps": [
+    {
+      "name": "pacific_northwest",
+      "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-10m.json",
+      "object": "countries",
+      "keep": ["United States of America", "Canada"],
+      "projection": {
+        "type": "equirect",
+        "lon0": -123.2,
+        "lat0": 48.6
+      },
+      "frame": [-126.5, 46.5, -120.5, 50.5],
+      "places": {
+        "San Juan Island": [48.51, -123.06],
+        "Vancouver Island": [49.40, -125.20],
+        "Victoria": [48.43, -123.37],
+        "Puget Sound": [47.75, -122.45],
+        "Haro Strait": [48.55, -123.22],
+        "Rosario Strait": [48.50, -122.73],
+        "49th Parallel": [49.00, -122.00]
+      }
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "total_duration": 507.6,
+  "lead_in": 0.0,
+  "tail_out": 0.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "pig_war",
+      "caption": "In 1859, the United States came within a single bad decision of open war with the most powerful",
+      "vo": "In 1859, the United States came within a single bad decision of open war with the most powerful",
+      "start": 0.0,
+      "end": 6.0,
+      "duration": 6.0
+    },
+    {
+      "id": 2,
+      "scene": "pig_war",
+      "caption": "empire on earth. Not over slavery, not over trade, not over a king, a flag, or a gold mine.",
+      "vo": "empire on earth. Not over slavery, not over trade, not over a king, a flag, or a gold mine.",
+      "start": 6.0,
+      "end": 13.0,
+      "duration": 7.0
+    },
+    {
+      "id": 3,
+      "scene": "pig_war",
+      "caption": "Over a pig. A fat, black, potato-stealing pig. Within weeks of that pig's death,",
+      "vo": "Over a pig. A fat, black, potato-stealing pig. Within weeks of that pig's death,",
+      "start": 13.0,
+      "end": 18.0,
+      "duration": 5.0
+    },
+    {
+      "id": 4,
+      "scene": "pig_war",
+      "caption": "there were hundreds of American soldiers, thousands of British sailors and marines,",
+      "vo": "there were hundreds of American soldiers, thousands of British sailors and marines,",
+      "start": 18.0,
+      "end": 22.0,
+      "duration": 4.0
+    },
+    {
+      "id": 5,
+      "scene": "pig_war",
+      "caption": "and a fleet of warships pointed at a tiny island most people couldn't find on a map.",
+      "vo": "and a fleet of warships pointed at a tiny island most people couldn't find on a map.",
+      "start": 22.0,
+      "end": 26.0,
+      "duration": 4.0
+    },
+    {
+      "id": 6,
+      "scene": "pig_war",
+      "caption": "Cannons were aimed, officers were itching for a fight,",
+      "vo": "Cannons were aimed, officers were itching for a fight,",
+      "start": 26.0,
+      "end": 29.0,
+      "duration": 3.0
+    },
+    {
+      "id": 7,
+      "scene": "pig_war",
+      "caption": "and the only casualty of the entire war was the pig. Stay with me, because the way this ended",
+      "vo": "and the only casualty of the entire war was the pig. Stay with me, because the way this ended",
+      "start": 29.0,
+      "end": 34.0,
+      "duration": 5.0
+    },
+    {
+      "id": 8,
+      "scene": "pig_war",
+      "caption": "is even stranger than how it started. If you learned about the US-Canada border in school,",
+      "vo": "is even stranger than how it started. If you learned about the US-Canada border in school,",
+      "start": 34.0,
+      "end": 38.0,
+      "duration": 4.0
+    },
+    {
+      "id": 9,
+      "scene": "pig_war",
+      "caption": "you probably got a tidy version. Two friendly neighbours, a few polite diplomats, some treaties,",
+      "vo": "you probably got a tidy version. Two friendly neighbours, a few polite diplomats, some treaties,",
+      "start": 38.0,
+      "end": 43.0,
+      "duration": 5.0
+    },
+    {
+      "id": 10,
+      "scene": "pig_war",
+      "caption": "and a long straight line along the 49th parallel. It's a nice story, but the real border was argued",
+      "vo": "and a long straight line along the 49th parallel. It's a nice story, but the real border was argued",
+      "start": 43.0,
+      "end": 48.0,
+      "duration": 5.0
+    },
+    {
+      "id": 11,
+      "scene": "pig_war",
+      "caption": "over, haggled over, and occasionally nearly fought over for decades, and the pig war is",
+      "vo": "over, haggled over, and occasionally nearly fought over for decades, and the pig war is",
+      "start": 48.0,
+      "end": 52.0,
+      "duration": 4.0
+    },
+    {
+      "id": 12,
+      "scene": "pig_war",
+      "caption": "the most ridiculous example, and the most revealing. Rewind to 1846 and the Oregon Treaty,",
+      "vo": "the most ridiculous example, and the most revealing. Rewind to 1846 and the Oregon Treaty,",
+      "start": 52.0,
+      "end": 58.0,
+      "duration": 6.0
+    },
+    {
+      "id": 13,
+      "scene": "pig_war",
+      "caption": "when Britain and America finally agreed to split the Pacific Northwest. The border would run along",
+      "vo": "when Britain and America finally agreed to split the Pacific Northwest. The border would run along",
+      "start": 58.0,
+      "end": 62.0,
+      "duration": 4.0
+    },
+    {
+      "id": 14,
+      "scene": "pig_war",
+      "caption": "the 49th parallel all the way west to the water, and then follow the middle of the channel that",
+      "vo": "the 49th parallel all the way west to the water, and then follow the middle of the channel that",
+      "start": 62.0,
+      "end": 66.0,
+      "duration": 4.0
+    },
+    {
+      "id": 15,
+      "scene": "pig_war",
+      "caption": "separates the mainland from Vancouver Island. Here's the problem. There wasn't one channel,",
+      "vo": "separates the mainland from Vancouver Island. Here's the problem. There wasn't one channel,",
+      "start": 66.0,
+      "end": 70.0,
+      "duration": 4.0
+    },
+    {
+      "id": 16,
+      "scene": "pig_war",
+      "caption": "there were two. To the west was a wide passage called Harrow Strait, and to the east was Rosario",
+      "vo": "there were two. To the west was a wide passage called Harrow Strait, and to the east was Rosario",
+      "start": 70.0,
+      "end": 75.0,
+      "duration": 5.0
+    },
+    {
+      "id": 17,
+      "scene": "pig_war",
+      "caption": "Strait, and right between them sat the San Juan Islands. Lush, green, and strategically perfect,",
+      "vo": "Strait, and right between them sat the San Juan Islands. Lush, green, and strategically perfect,",
+      "start": 75.0,
+      "end": 80.0,
+      "duration": 5.0
+    },
+    {
+      "id": 18,
+      "scene": "pig_war",
+      "caption": "because whoever held them could control access to Puget Sound. If channel meant Harrow Strait,",
+      "vo": "because whoever held them could control access to Puget Sound. If channel meant Harrow Strait,",
+      "start": 80.0,
+      "end": 85.0,
+      "duration": 5.0
+    },
+    {
+      "id": 19,
+      "scene": "pig_war",
+      "caption": "the islands were American. If it meant Rosario Strait, they were British. The diplomats had",
+      "vo": "the islands were American. If it meant Rosario Strait, they were British. The diplomats had",
+      "start": 85.0,
+      "end": 89.0,
+      "duration": 4.0
+    },
+    {
+      "id": 20,
+      "scene": "pig_war",
+      "caption": "signed a treaty with a hole big enough to sail a warship through, and nobody noticed. So for years,",
+      "vo": "signed a treaty with a hole big enough to sail a warship through, and nobody noticed. So for years,",
+      "start": 89.0,
+      "end": 94.0,
+      "duration": 5.0
+    },
+    {
+      "id": 21,
+      "scene": "pig_war",
+      "caption": "both sides acted like the islands were theirs. In 1853, the Hudson's Bay Company, Britain's",
+      "vo": "both sides acted like the islands were theirs. In 1853, the Hudson's Bay Company, Britain's",
+      "start": 94.0,
+      "end": 99.0,
+      "duration": 5.0
+    },
+    {
+      "id": 22,
+      "scene": "pig_war",
+      "caption": "giant fur trading business, set up a sheep ranch on San Juan Island, and Britain said this was",
+      "vo": "giant fur trading business, set up a sheep ranch on San Juan Island, and Britain said this was",
+      "start": 99.0,
+      "end": 104.0,
+      "duration": 5.0
+    },
+    {
+      "id": 23,
+      "scene": "pig_war",
+      "caption": "land. Meanwhile, American settlers began wandering in, and by 1859, about two dozen of them were",
+      "vo": "land. Meanwhile, American settlers began wandering in, and by 1859, about two dozen of them were",
+      "start": 104.0,
+      "end": 111.0,
+      "duration": 7.0
+    },
+    {
+      "id": 24,
+      "scene": "pig_war",
+      "caption": "farming the island. Washington Territory said it was American, and even tried to tax the company's",
+      "vo": "farming the island. Washington Territory said it was American, and even tried to tax the company's",
+      "start": 111.0,
+      "end": 116.0,
+      "duration": 5.0
+    },
+    {
+      "id": 25,
+      "scene": "pig_war",
+      "caption": "sheep. Picture it. Two governments, one island, two sets of laws, and everybody just hoping it",
+      "vo": "sheep. Picture it. Two governments, one island, two sets of laws, and everybody just hoping it",
+      "start": 116.0,
+      "end": 122.0,
+      "duration": 6.0
+    },
+    {
+      "id": 26,
+      "scene": "pig_war",
+      "caption": "wouldn't come to a head. All it needed was a spark. It got a pig. Meet Lyman Cutlar, an American",
+      "vo": "wouldn't come to a head. All it needed was a spark. It got a pig. Meet Lyman Cutlar, an American",
+      "start": 122.0,
+      "end": 127.0,
+      "duration": 5.0
+    },
+    {
+      "id": 27,
+      "scene": "pig_war",
+      "caption": "from Kentucky trying to make a living on San Juan Island. He'd staked out a claim and planted a",
+      "vo": "from Kentucky trying to make a living on San Juan Island. He'd staked out a claim and planted a",
+      "start": 127.0,
+      "end": 132.0,
+      "duration": 5.0
+    },
+    {
+      "id": 28,
+      "scene": "pig_war",
+      "caption": "potato patch, and every so often, a big black boar wandered in and ate his crop. The pig belonged to",
+      "vo": "potato patch, and every so often, a big black boar wandered in and ate his crop. The pig belonged to",
+      "start": 132.0,
+      "end": 138.0,
+      "duration": 6.0
+    },
+    {
+      "id": 29,
+      "scene": "pig_war",
+      "caption": "an Irishman named Charles Griffin, who managed the Hudson's Bay Company's ranch. Cutlar had",
+      "vo": "an Irishman named Charles Griffin, who managed the Hudson's Bay Company's ranch. Cutlar had",
+      "start": 138.0,
+      "end": 142.0,
+      "duration": 4.0
+    },
+    {
+      "id": 30,
+      "scene": "pig_war",
+      "caption": "complained before, but the pig kept coming back. On the morning of June 15th, Cutlar walked outside,",
+      "vo": "complained before, but the pig kept coming back. On the morning of June 15th, Cutlar walked outside,",
+      "start": 142.0,
+      "end": 148.0,
+      "duration": 6.0
+    },
+    {
+      "id": 31,
+      "scene": "pig_war",
+      "caption": "saw the boar rooting through his potatoes again, and lost it. He grabbed his rifle, fired, and the",
+      "vo": "saw the boar rooting through his potatoes again, and lost it. He grabbed his rifle, fired, and the",
+      "start": 148.0,
+      "end": 153.0,
+      "duration": 5.0
+    },
+    {
+      "id": 32,
+      "scene": "pig_war",
+      "caption": "pig was dead. Now, here's where it could have ended. Cutlar, to his credit, went to Griffin",
+      "vo": "pig was dead. Now, here's where it could have ended. Cutlar, to his credit, went to Griffin",
+      "start": 153.0,
+      "end": 157.0,
+      "duration": 4.0
+    },
+    {
+      "id": 33,
+      "scene": "pig_war",
+      "caption": "and offered $10 in compensation. Griffin wanted $100. Cutlar said the pig was trespassing and",
+      "vo": "and offered $10 in compensation. Griffin wanted $100. Cutlar said the pig was trespassing and",
+      "start": 157.0,
+      "end": 163.0,
+      "duration": 6.0
+    },
+    {
+      "id": 34,
+      "scene": "pig_war",
+      "caption": "Griffin should have kept it fenced in. Insults flew, Griffin's bosses got involved, and the",
+      "vo": "Griffin should have kept it fenced in. Insults flew, Griffin's bosses got involved, and the",
+      "start": 163.0,
+      "end": 167.0,
+      "duration": 4.0
+    },
+    {
+      "id": 35,
+      "scene": "pig_war",
+      "caption": "British authorities warned Cutlar they would arrest him and haul him off for trial, which his",
+      "vo": "British authorities warned Cutlar they would arrest him and haul him off for trial, which his",
+      "start": 167.0,
+      "end": 171.0,
+      "duration": 4.0
+    },
+    {
+      "id": 36,
+      "scene": "pig_war",
+      "caption": "American neighbours saw as Britain treating American soil like British soil. The settlers panicked and",
+      "vo": "American neighbours saw as Britain treating American soil like British soil. The settlers panicked and",
+      "start": 171.0,
+      "end": 177.0,
+      "duration": 6.0
+    },
+    {
+      "id": 37,
+      "scene": "pig_war",
+      "caption": "signed a petition begging the U.S. military to protect them, and that petition landed on the",
+      "vo": "signed a petition begging the U.S. military to protect them, and that petition landed on the",
+      "start": 177.0,
+      "end": 181.0,
+      "duration": 4.0
+    },
+    {
+      "id": 38,
+      "scene": "pig_war",
+      "caption": "desk of Brigadier General William S. Harney, commander of the Department of Oregon. Harney",
+      "vo": "desk of Brigadier General William S. Harney, commander of the Department of Oregon. Harney",
+      "start": 181.0,
+      "end": 186.0,
+      "duration": 5.0
+    },
+    {
+      "id": 39,
+      "scene": "pig_war",
+      "caption": "was a veteran of the Seminole Wars, famously hot-tempered and known for his dislike of the",
+      "vo": "was a veteran of the Seminole Wars, famously hot-tempered and known for his dislike of the",
+      "start": 186.0,
+      "end": 191.0,
+      "duration": 5.0
+    },
+    {
+      "id": 40,
+      "scene": "pig_war",
+      "caption": "British. Where a calmer man would have sent a letter, Harney saw an opportunity. He ordered",
+      "vo": "British. Where a calmer man would have sent a letter, Harney saw an opportunity. He ordered",
+      "start": 191.0,
+      "end": 195.0,
+      "duration": 4.0
+    },
+    {
+      "id": 41,
+      "scene": "pig_war",
+      "caption": "a company of infantry to San Juan Island and put a young captain named George Pickett in charge.",
+      "vo": "a company of infantry to San Juan Island and put a young captain named George Pickett in charge.",
+      "start": 195.0,
+      "end": 201.0,
+      "duration": 6.0
+    },
+    {
+      "id": 42,
+      "scene": "pig_war",
+      "caption": "Yes, that George Pickett. We'll come back to him. On July 27th, Pickett and 66 soldiers landed on",
+      "vo": "Yes, that George Pickett. We'll come back to him. On July 27th, Pickett and 66 soldiers landed on",
+      "start": 201.0,
+      "end": 207.0,
+      "duration": 6.0
+    },
+    {
+      "id": 43,
+      "scene": "pig_war",
+      "caption": "the island, officially to protect American citizens. The British were furious. James Douglas,",
+      "vo": "the island, officially to protect American citizens. The British were furious. James Douglas,",
+      "start": 207.0,
+      "end": 212.0,
+      "duration": 5.0
+    },
+    {
+      "id": 44,
+      "scene": "pig_war",
+      "caption": "the governor of British Columbia and not a man known for backing down, demanded that Pickett",
+      "vo": "the governor of British Columbia and not a man known for backing down, demanded that Pickett",
+      "start": 212.0,
+      "end": 216.0,
+      "duration": 4.0
+    },
+    {
+      "id": 45,
+      "scene": "pig_war",
+      "caption": "leave, and Pickett refused. Legend has it he vowed to make a bunker hill of it, meaning he'd fight to",
+      "vo": "leave, and Pickett refused. Legend has it he vowed to make a bunker hill of it, meaning he'd fight to",
+      "start": 216.0,
+      "end": 222.0,
+      "duration": 6.0
+    },
+    {
+      "id": 46,
+      "scene": "pig_war",
+      "caption": "the last man against overwhelming odds. And whether or not those were his exact words, his actions",
+      "vo": "the last man against overwhelming odds. And whether or not those were his exact words, his actions",
+      "start": 222.0,
+      "end": 226.0,
+      "duration": 4.0
+    },
+    {
+      "id": 47,
+      "scene": "pig_war",
+      "caption": "matched. His company dug in. Britain's response was swift. Royal Navy warships began arriving",
+      "vo": "matched. His company dug in. Britain's response was swift. Royal Navy warships began arriving",
+      "start": 226.0,
+      "end": 231.0,
+      "duration": 5.0
+    },
+    {
+      "id": 48,
+      "scene": "pig_war",
+      "caption": "off San Juan. First one, then three, soon five. A British captain named Geoffrey Hornby anchored",
+      "vo": "off San Juan. First one, then three, soon five. A British captain named Geoffrey Hornby anchored",
+      "start": 231.0,
+      "end": 237.0,
+      "duration": 6.0
+    },
+    {
+      "id": 49,
+      "scene": "pig_war",
+      "caption": "his ship HMS Tribune right off the American position and pressed Pickett to withdraw,",
+      "vo": "his ship HMS Tribune right off the American position and pressed Pickett to withdraw,",
+      "start": 237.0,
+      "end": 241.0,
+      "duration": 4.0
+    },
+    {
+      "id": 50,
+      "scene": "pig_war",
+      "caption": "or at least share the island. Pickett refused again. Now it's spiralled. By mid-August,",
+      "vo": "or at least share the island. Pickett refused again. Now it's spiralled. By mid-August,",
+      "start": 241.0,
+      "end": 246.0,
+      "duration": 5.0
+    },
+    {
+      "id": 51,
+      "scene": "pig_war",
+      "caption": "there were about 460 US soldiers on the island with 14 cannon, facing five British warships",
+      "vo": "there were about 460 US soldiers on the island with 14 cannon, facing five British warships",
+      "start": 246.0,
+      "end": 251.0,
+      "duration": 5.0
+    },
+    {
+      "id": 52,
+      "scene": "pig_war",
+      "caption": "carrying around 70 guns and more than 2,000 sailors and marines. A small American camp",
+      "vo": "carrying around 70 guns and more than 2,000 sailors and marines. A small American camp",
+      "start": 251.0,
+      "end": 256.0,
+      "duration": 5.0
+    },
+    {
+      "id": 53,
+      "scene": "pig_war",
+      "caption": "dug in on open ground was facing a fleet that could blow it off the map. Both sides had orders,",
+      "vo": "dug in on open ground was facing a fleet that could blow it off the map. Both sides had orders,",
+      "start": 256.0,
+      "end": 260.0,
+      "duration": 4.0
+    },
+    {
+      "id": 54,
+      "scene": "pig_war",
+      "caption": "both had pride, and both had officers who weren't afraid of a fight. This was the point where one",
+      "vo": "both had pride, and both had officers who weren't afraid of a fight. This was the point where one",
+      "start": 260.0,
+      "end": 265.0,
+      "duration": 5.0
+    },
+    {
+      "id": 55,
+      "scene": "pig_war",
+      "caption": "nervous soldier, one misunderstood bugle call, or one itchy trigger finger could have started a war",
+      "vo": "nervous soldier, one misunderstood bugle call, or one itchy trigger finger could have started a war",
+      "start": 265.0,
+      "end": 270.0,
+      "duration": 5.0
+    },
+    {
+      "id": 56,
+      "scene": "pig_war",
+      "caption": "between the United States and Great Britain. Governor Douglas, furious, wanted Rear Admiral",
+      "vo": "between the United States and Great Britain. Governor Douglas, furious, wanted Rear Admiral",
+      "start": 270.0,
+      "end": 275.0,
+      "duration": 5.0
+    },
+    {
+      "id": 57,
+      "scene": "pig_war",
+      "caption": "Robert Lambert Baines to land his marines and drive the Americans off. Baines looked at the",
+      "vo": "Robert Lambert Baines to land his marines and drive the Americans off. Baines looked at the",
+      "start": 275.0,
+      "end": 280.0,
+      "duration": 5.0
+    },
+    {
+      "id": 58,
+      "scene": "pig_war",
+      "caption": "situation, looked at the tiny American force, looked at his orders, and refused. He reportedly",
+      "vo": "situation, looked at the tiny American force, looked at his orders, and refused. He reportedly",
+      "start": 280.0,
+      "end": 284.0,
+      "duration": 4.0
+    },
+    {
+      "id": 59,
+      "scene": "pig_war",
+      "caption": "said it would be absurd to plunge two great nations into war over a squabble about a pig.",
+      "vo": "said it would be absurd to plunge two great nations into war over a squabble about a pig.",
+      "start": 284.0,
+      "end": 289.0,
+      "duration": 5.0
+    },
+    {
+      "id": 60,
+      "scene": "pig_war",
+      "caption": "That one admiral's judgement may be the reason there is no Anglo-American War of 1859.",
+      "vo": "That one admiral's judgement may be the reason there is no Anglo-American War of 1859.",
+      "start": 289.0,
+      "end": 294.0,
+      "duration": 5.0
+    },
+    {
+      "id": 61,
+      "scene": "pig_war",
+      "caption": "When the news reached Washington, President James Buchanan, who already had a country sliding",
+      "vo": "When the news reached Washington, President James Buchanan, who already had a country sliding",
+      "start": 294.0,
+      "end": 298.0,
+      "duration": 4.0
+    },
+    {
+      "id": 62,
+      "scene": "pig_war",
+      "caption": "towards civil war, was alarmed. He didn't want a war with Britain, and he certainly didn't want",
+      "vo": "towards civil war, was alarmed. He didn't want a war with Britain, and he certainly didn't want",
+      "start": 298.0,
+      "end": 302.0,
+      "duration": 4.0
+    },
+    {
+      "id": 63,
+      "scene": "pig_war",
+      "caption": "one over livestock. So he sent the most senior officer in the American army, General Winfield",
+      "vo": "one over livestock. So he sent the most senior officer in the American army, General Winfield",
+      "start": 302.0,
+      "end": 307.0,
+      "duration": 5.0
+    },
+    {
+      "id": 64,
+      "scene": "pig_war",
+      "caption": "Scott, who was 73 years old, a hero of the War of 1812 and the Mexican-American War, and a diplomat",
+      "vo": "Scott, who was 73 years old, a hero of the War of 1812 and the Mexican-American War, and a diplomat",
+      "start": 307.0,
+      "end": 314.0,
+      "duration": 7.0
+    },
+    {
+      "id": 65,
+      "scene": "pig_war",
+      "caption": "as much as a soldier. Scott arrived in late 1859 and sat down with Governor Douglas, and they",
+      "vo": "as much as a soldier. Scott arrived in late 1859 and sat down with Governor Douglas, and they",
+      "start": 314.0,
+      "end": 319.0,
+      "duration": 5.0
+    },
+    {
+      "id": 66,
+      "scene": "pig_war",
+      "caption": "worked out a compromise. The island would be jointly occupied with no more than 100 soldiers from each",
+      "vo": "worked out a compromise. The island would be jointly occupied with no more than 100 soldiers from each",
+      "start": 319.0,
+      "end": 324.0,
+      "duration": 5.0
+    },
+    {
+      "id": 67,
+      "scene": "pig_war",
+      "caption": "nation until the final border could be sorted out. General Harney, whose hothead had started the",
+      "vo": "nation until the final border could be sorted out. General Harney, whose hothead had started the",
+      "start": 324.0,
+      "end": 329.0,
+      "duration": 5.0
+    },
+    {
+      "id": 68,
+      "scene": "pig_war",
+      "caption": "whole thing, was quietly pulled off the job. And here is where the story takes a turn nobody expects.",
+      "vo": "whole thing, was quietly pulled off the job. And here is where the story takes a turn nobody expects.",
+      "start": 329.0,
+      "end": 335.0,
+      "duration": 6.0
+    },
+    {
+      "id": 69,
+      "scene": "pig_war",
+      "caption": "The joint occupation lasted 12 years. You'd imagine 12 years of tension, with rival camps",
+      "vo": "The joint occupation lasted 12 years. You'd imagine 12 years of tension, with rival camps",
+      "start": 335.0,
+      "end": 340.0,
+      "duration": 5.0
+    },
+    {
+      "id": 70,
+      "scene": "pig_war",
+      "caption": "glaring at each other across a muddy field, but that's not what happened. The British Royal",
+      "vo": "glaring at each other across a muddy field, but that's not what happened. The British Royal",
+      "start": 340.0,
+      "end": 344.0,
+      "duration": 4.0
+    },
+    {
+      "id": 71,
+      "scene": "pig_war",
+      "caption": "Marines built their camp on the north end of the island. The Americans settled at the south end,",
+      "vo": "Marines built their camp on the north end of the island. The Americans settled at the south end,",
+      "start": 344.0,
+      "end": 348.0,
+      "duration": 4.0
+    },
+    {
+      "id": 72,
+      "scene": "pig_war",
+      "caption": "and almost immediately, the soldiers on both sides got along. They visited each other's camps,",
+      "vo": "and almost immediately, the soldiers on both sides got along. They visited each other's camps,",
+      "start": 348.0,
+      "end": 353.0,
+      "duration": 5.0
+    },
+    {
+      "id": 73,
+      "scene": "pig_war",
+      "caption": "shared meals, held sporting competitions, and threw parties. The Americans celebrated the 4th",
+      "vo": "shared meals, held sporting competitions, and threw parties. The Americans celebrated the 4th",
+      "start": 353.0,
+      "end": 358.0,
+      "duration": 5.0
+    },
+    {
+      "id": 74,
+      "scene": "pig_war",
+      "caption": "of July, and the British came as guests. The British celebrated Queen Victoria's birthday,",
+      "vo": "of July, and the British came as guests. The British celebrated Queen Victoria's birthday,",
+      "start": 358.0,
+      "end": 362.0,
+      "duration": 4.0
+    },
+    {
+      "id": 75,
+      "scene": "pig_war",
+      "caption": "and the Americans came as guests. The two armies that nearly went to war spent 12 years as neighbours",
+      "vo": "and the Americans came as guests. The two armies that nearly went to war spent 12 years as neighbours",
+      "start": 362.0,
+      "end": 367.0,
+      "duration": 5.0
+    },
+    {
+      "id": 76,
+      "scene": "pig_war",
+      "caption": "sharing a very unusual pasture. The war that nearly broke out was never between the soldiers.",
+      "vo": "sharing a very unusual pasture. The war that nearly broke out was never between the soldiers.",
+      "start": 367.0,
+      "end": 373.0,
+      "duration": 6.0
+    },
+    {
+      "id": 77,
+      "scene": "pig_war",
+      "caption": "It was between the people with desks, far from the island, who had never touched the dirt.",
+      "vo": "It was between the people with desks, far from the island, who had never touched the dirt.",
+      "start": 373.0,
+      "end": 377.0,
+      "duration": 4.0
+    },
+    {
+      "id": 78,
+      "scene": "pig_war",
+      "caption": "In those 12 years, a lot happened. The American Civil War came and went, and Pickett, the very",
+      "vo": "In those 12 years, a lot happened. The American Civil War came and went, and Pickett, the very",
+      "start": 377.0,
+      "end": 381.0,
+      "duration": 4.0
+    },
+    {
+      "id": 79,
+      "scene": "pig_war",
+      "caption": "captain who landed on San Juan Island, led the doomed charge at Gettysburg that bears his name.",
+      "vo": "captain who landed on San Juan Island, led the doomed charge at Gettysburg that bears his name.",
+      "start": 381.0,
+      "end": 386.0,
+      "duration": 5.0
+    },
+    {
+      "id": 80,
+      "scene": "pig_war",
+      "caption": "After the tensions of the Civil War years, Britain and America decided to settle their",
+      "vo": "After the tensions of the Civil War years, Britain and America decided to settle their",
+      "start": 386.0,
+      "end": 390.0,
+      "duration": 4.0
+    },
+    {
+      "id": 81,
+      "scene": "pig_war",
+      "caption": "remaining disputes. And in 1871, they signed the Treaty of Washington, which sent the San Juan",
+      "vo": "remaining disputes. And in 1871, they signed the Treaty of Washington, which sent the San Juan",
+      "start": 390.0,
+      "end": 395.0,
+      "duration": 5.0
+    },
+    {
+      "id": 82,
+      "scene": "pig_war",
+      "caption": "question to a neutral referee. The referee they chose was Wilhelm I, the German emperor,",
+      "vo": "question to a neutral referee. The referee they chose was Wilhelm I, the German emperor,",
+      "start": 395.0,
+      "end": 400.0,
+      "duration": 5.0
+    },
+    {
+      "id": 83,
+      "scene": "pig_war",
+      "caption": "a ruler with no stake in the fight. The Kaiser didn't personally pore over maps. He appointed",
+      "vo": "a ruler with no stake in the fight. The Kaiser didn't personally pore over maps. He appointed",
+      "start": 400.0,
+      "end": 405.0,
+      "duration": 5.0
+    },
+    {
+      "id": 84,
+      "scene": "pig_war",
+      "caption": "a commission of three experts to study the treaty language, the old maps, and both sides' arguments.",
+      "vo": "a commission of three experts to study the treaty language, the old maps, and both sides' arguments.",
+      "start": 405.0,
+      "end": 410.0,
+      "duration": 5.0
+    },
+    {
+      "id": 85,
+      "scene": "pig_war",
+      "caption": "On October 21st, 1872, the verdict came in. The Channel in the 1846 treaty meant Harrow",
+      "vo": "On October 21st, 1872, the verdict came in. The Channel in the 1846 treaty meant Harrow",
+      "start": 410.0,
+      "end": 418.0,
+      "duration": 8.0
+    },
+    {
+      "id": 86,
+      "scene": "pig_war",
+      "caption": "Strait, and the San Juan Islands belonged to the United States. The Royal Marines packed up and",
+      "vo": "Strait, and the San Juan Islands belonged to the United States. The Royal Marines packed up and",
+      "start": 418.0,
+      "end": 422.0,
+      "duration": 4.0
+    },
+    {
+      "id": 87,
+      "scene": "pig_war",
+      "caption": "left that November. The Americans stayed until 1874, and the border was finally settled without",
+      "vo": "left that November. The Americans stayed until 1874, and the border was finally settled without",
+      "start": 422.0,
+      "end": 427.0,
+      "duration": 5.0
+    },
+    {
+      "id": 88,
+      "scene": "pig_war",
+      "caption": "a single shot fired at a human being. The whole fiasco took about 13 years to resolve, with a",
+      "vo": "a single shot fired at a human being. The whole fiasco took about 13 years to resolve, with a",
+      "start": 427.0,
+      "end": 434.0,
+      "duration": 7.0
+    },
+    {
+      "id": 89,
+      "scene": "pig_war",
+      "caption": "total body count of one pig. So when someone tells you the US-Canada border was drawn by calm,",
+      "vo": "total body count of one pig. So when someone tells you the US-Canada border was drawn by calm,",
+      "start": 434.0,
+      "end": 439.0,
+      "duration": 5.0
+    },
+    {
+      "id": 90,
+      "scene": "pig_war",
+      "caption": "rational statesmen, now you know better. It was drawn by sloppy treaty language, local pride,",
+      "vo": "rational statesmen, now you know better. It was drawn by sloppy treaty language, local pride,",
+      "start": 439.0,
+      "end": 445.0,
+      "duration": 6.0
+    },
+    {
+      "id": 91,
+      "scene": "pig_war",
+      "caption": "a hotheaded general, a stubborn farmer, a sensible admiral, and a pig who just wanted",
+      "vo": "a hotheaded general, a stubborn farmer, a sensible admiral, and a pig who just wanted",
+      "start": 445.0,
+      "end": 450.0,
+      "duration": 5.0
+    },
+    {
+      "id": 92,
+      "scene": "pig_war",
+      "caption": "some potatoes. Today you can visit San Juan Island National Historical Park and walk the",
+      "vo": "some potatoes. Today you can visit San Juan Island National Historical Park and walk the",
+      "start": 450.0,
+      "end": 455.0,
+      "duration": 5.0
+    },
+    {
+      "id": 93,
+      "scene": "pig_war",
+      "caption": "grounds of both camps. There's a quiet garden the British soldiers once tended, and an old",
+      "vo": "grounds of both camps. There's a quiet garden the British soldiers once tended, and an old",
+      "start": 455.0,
+      "end": 459.0,
+      "duration": 4.0
+    },
+    {
+      "id": 94,
+      "scene": "pig_war",
+      "caption": "American readout overlooking the water. It's peaceful and beautiful, and hard to believe two",
+      "vo": "American readout overlooking the water. It's peaceful and beautiful, and hard to believe two",
+      "start": 459.0,
+      "end": 464.0,
+      "duration": 5.0
+    },
+    {
+      "id": 95,
+      "scene": "pig_war",
+      "caption": "empires once stared each other down there over a hog. But that's the thing about history. The",
+      "vo": "empires once stared each other down there over a hog. But that's the thing about history. The",
+      "start": 464.0,
+      "end": 469.0,
+      "duration": 5.0
+    },
+    {
+      "id": 96,
+      "scene": "pig_war",
+      "caption": "world-changing moments often come down to small ridiculous things, and to whether the right person",
+      "vo": "world-changing moments often come down to small ridiculous things, and to whether the right person",
+      "start": 469.0,
+      "end": 474.0,
+      "duration": 5.0
+    },
+    {
+      "id": 97,
+      "scene": "pig_war",
+      "caption": "on the right day decides to say this isn't worth it. Admiral Baines said it wasn't, and because of",
+      "vo": "on the right day decides to say this isn't worth it. Admiral Baines said it wasn't, and because of",
+      "start": 474.0,
+      "end": 479.0,
+      "duration": 5.0
+    },
+    {
+      "id": 98,
+      "scene": "pig_war",
+      "caption": "that, we get to tell this story as a comedy instead of a tragedy. Now here's my challenge for you. In",
+      "vo": "that, we get to tell this story as a comedy instead of a tragedy. Now here's my challenge for you. In",
+      "start": 479.0,
+      "end": 484.0,
+      "duration": 5.0
+    },
+    {
+      "id": 99,
+      "scene": "pig_war",
+      "caption": "the comments, tell me the pettiest, silliest thing you've ever seen escalate way out of control.",
+      "vo": "the comments, tell me the pettiest, silliest thing you've ever seen escalate way out of control.",
+      "start": 484.0,
+      "end": 489.0,
+      "duration": 5.0
+    },
+    {
+      "id": 100,
+      "scene": "pig_war",
+      "caption": "Whether it's a neighbour feud, a family argument, or a group chat meltdown. I'll pin my favourite,",
+      "vo": "Whether it's a neighbour feud, a family argument, or a group chat meltdown. I'll pin my favourite,",
+      "start": 489.0,
+      "end": 494.0,
+      "duration": 5.0
+    },
+    {
+      "id": 101,
+      "scene": "pig_war",
+      "caption": "and if it's good enough, it might show up in a future episode. And if you want to know what",
+      "vo": "and if it's good enough, it might show up in a future episode. And if you want to know what",
+      "start": 494.0,
+      "end": 498.0,
+      "duration": 4.0
+    },
+    {
+      "id": 102,
+      "scene": "pig_war",
+      "caption": "happened the last time two superpowers nearly went to war over something unbelievably small,",
+      "vo": "happened the last time two superpowers nearly went to war over something unbelievably small,",
+      "start": 498.0,
+      "end": 502.0,
+      "duration": 4.0
+    },
+    {
+      "id": 103,
+      "scene": "pig_war",
+      "caption": "subscribe, because the next story is even weirder. Thanks for watching,",
+      "vo": "subscribe, because the next story is even weirder. Thanks for watching,",
+      "start": 502.0,
+      "end": 506.0,
+      "duration": 4.0
+    },
+    {
+      "id": 104,
+      "scene": "pig_war",
+      "caption": "and remember, always keep your pigs fenced in.",
+      "vo": "and remember, always keep your pigs fenced in.",
+      "start": 506.0,
+      "end": 507.6,
+      "duration": 1.6
+    }
+  ]
+}
