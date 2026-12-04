@@ -17,7 +17,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           mkdir -p out/parts
-          gh run download 47319390827 --repo ${{ github.repository }} --pattern "pw-*" -D out/parts
+          gh run download 47339211549 --repo ${{ github.repository }} --pattern "pw-*" -D out/parts
           find out/parts -name "part_*.mp4" | sort | sed "s|^|file '$(pwd)/|" | sed "s|$|'|" > out/concat.txt
           ffmpeg -y -v error -f concat -safe 0 -i out/concat.txt -c copy out/video_only.mp4
           ffmpeg -y -v error -i out/video_only.mp4 -i audio/mix.m4a \
