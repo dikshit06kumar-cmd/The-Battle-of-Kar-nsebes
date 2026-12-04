@@ -37,3 +37,36 @@
 | P33 | American Camp landscape, San Juan Island | Buidhe | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:American_Camp,_San_Juan_Island_(12812).jpg |
 | P34 | HMS Tribune galley 1858 | Harry Edmund Edgell | Public domain | https://commons.wikimedia.org/wiki/File:Tribune%27s_galley_off_Chuenpee.jpg |
 | P35 | Pig War Sign at English Camp | HoneyKnut | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pig_War_Sign.png |
+| P36 | Palace of Westminster / British Empire seat | George Johann Scharf | Public domain | https://commons.wikimedia.org/wiki/File:George_Johann_Scharf_(1788-1860)_-_Panorama_of_the_Ruins_of_the_Old_Palace_of_Westminster,_1834_-_WOA_3793_-_Parliamentary_Art_Collection.jpg |
+| P37 | Warship Sam Dunning 1857 | Egide Linnig | Public domain | https://commons.wikimedia.org/wiki/File:Egide_Linnig_-_Warship_Sam_Dunning_(1857).jpg |
+| P38 | British Columbia 1859 Royal Engineers map | Royal Engineers | Public domain | https://commons.wikimedia.org/wiki/File:British_Columbia_1859.jpg |
+| P39 | Steamer Water Lily Puget Sound 1850s | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Water_Lily_(steamer_Puget_Sound)_news_story.jpg |
+| P40 | Donald Manson Hudson's Bay Company chief trader | Unknown | Public domain | https://commons.wikimedia.org/wiki/File:Donald_Manson,_chief_trader,_Hudson%27s_Bay_Company,_fur_trade.jpg |
+| P41 | Hudson's Bay Company brass token set 1854 | Jimtrethewey | CC0 | https://commons.wikimedia.org/wiki/File:Hudson%27s_Bay_Company_brass_token_set.jpg |
+| P42 | Fort Vancouver 1859 | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Fort_Vancouver1859.jpg |
+| P43 | 19th century rural cabin 1860 | NPS Photo | Public domain | https://commons.wikimedia.org/wiki/File:The_Sweeney_cabin_was_built_around_1860._This_is_one_of_the_remaining_rural_cabins_built_in_during_the_19th_century._Of_these_(cbe78c04-d0b4-74ae-ef87-df710904d064).JPG |
+| P44 | Mary Locher historic cabin | https://www.loc.gov/pictures/item/md0837.photos.380275p | Public domain | https://commons.wikimedia.org/wiki/File:Mary_Locher_Cabin,_Route_65_(Hagerstown_Pike),_Sharpsburg,_Washington_County,_MD_HABS_MD,22-ANTI.V,2-12.tif |
+| P45 | 19th century flintlock rifle mechanism | Somerset County Council, Laura Burnett, 2011-07-19 14:00:54 | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Post_Medieval_flintlock_mechanism_(FindID_453377).jpg |
+| P46 | Farm with wooden fence | Scan by NYPL | Public domain | https://commons.wikimedia.org/wiki/File:Farm_in_Indiana_(NYPL_b11707465-G90F188_020F).tiff |
+| P47 | 19th century British commons / authorities | https://www.britishmuseum.org/collection/object/P_1868-0808-9313 | Public domain | https://commons.wikimedia.org/wiki/File:Reformers_of_the_19th_century._Dedicated_to_Sir_R.Ingle-ass._(BM_1868,0808.9313).jpg |
+| P48 | 19th century courthouse | Andre Carrotflower | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ontario_County_Courthouse,_Canandaigua,_New_York_-_20210610.jpg |
+| P49 | 19th century British officer Sir John Bell | Henry Cousins / After John Lucas | Public domain | https://commons.wikimedia.org/wiki/File:Sir_John_Bell.jpg |
+| P50 | 1860s US infantry camp 44th NY | Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Camp_of_44th_New_York_Infantry_near_Alexandria,_Va_-_NARA_-_524438.jpg |
+| P51 | Battle of Bunker Hill painting | John Trumbull | Public domain | https://commons.wikimedia.org/wiki/File:Battle_of_Bunker_Hill,_John_Trumbull.png |
+| P52 | Sailing frigate Akbar 1859 | Joseph Swain / After Edwin Weedon | Public domain | https://commons.wikimedia.org/wiki/File:Frigate_Akbar_as_Reformatory.jpg |
+| P53 | Naval battery at Yorktown 1862 | George N. Barnard (1819—1902) | Public domain | https://commons.wikimedia.org/wiki/File:Naval_battery_in_Yorktown.jpg |
+| P54 | Civil War light artillery battery | Excel23 | Public domain | https://commons.wikimedia.org/wiki/File:JacksonvilleCivilWarLGHTBTTY.jpg |
+| P55 | 1850s harbour ships Esquimalt | Charles Macmunn | Public domain | https://commons.wikimedia.org/wiki/File:Ships_in_Esquimalt_Harbour,_between_1893_and_1900_(AL%2BCA_800).jpg |
+| P56 | US Capitol Dome 1859 | USCapitol | Public domain | https://commons.wikimedia.org/wiki/File:U.S._Capitol_Dome_Section._Drawing_by_Thomas_Walter,_1859_(6915560084).jpg |
+| P57 | Peace conference delegation 1850 | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Departure_of_English_members_of_the_Peace_Conference,_1850.jpg |
+| P58 | 19th century military camp | Philip Halling | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:American_Civil_War_re-enactors%27_camp_-_geograph.org.uk_-_7882069.jpg |
+| P59 | Camp Curtin 1862 | "Harper's Weekly," September 1862 (public domain, courtesy of “Explore PA History," Pennsylvania Historical and Museum Commission: http://explorepahistory.com/displayimage.php?imgId=1-2-1FED). | Public domain | https://commons.wikimedia.org/wiki/File:Camp_Curtin,_Harrisburg,_Pennsylvania_(Harper%27s_Weekly,_September_1862).jpg |
+| P60 | Queen Victoria 1860 portrait | John Jabez Edwin Mayall | Public domain | https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_JJE_Mayall,_1860.png |
+| P61 | Gettysburg battlefield 1863 map | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Sketch_of_the_battlefield_of_Gettysburg,_July_1st_and_2nd,_1863._LOC_2005625069.jpg |
+| P62 | American contingent Treaty of Washington 1871 | M.B. Brady. | Public domain | https://commons.wikimedia.org/wiki/File:American_contigent_to_the_Treaty_of_Washington_of_1871.jpg |
+| P63 | Kaiser Wilhelm I 1883 | Jungmann & Schorn | Public domain | https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_I_von_Preu%C3%9Fen_und_seine_Schwester_Alexandrine_von_Mecklenburg.jpg |
+| P64 | International arbitration / peace conference | Unknown photographer | Public domain | https://commons.wikimedia.org/wiki/File:Delegates_of_the_First_International_Peace_Conference_at_The_Hague,_1899.png |
+| P65 | Friday Harbor San Juan Island historic | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Port_of_Friday_Harbor,_San_Juan_Island,_ca_1910s_(WASTATE_2586).jpeg |
+| P66 | Friday Harbor San Juan Island | John Trainor from Roswell, GA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Friday_Harbor_San_Juan_Island_(7483572238).jpg |
+| P67 | Lime Kiln Lighthouse San Juan Island | Glenn Gilbert | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Lime_Kiln_Lighthouse,_overlooking_Haro_Strait,_San_Juan_Island,_Washington_State.jpg |
+| P68 | Beach near Redoubt San Juan Island 1910s | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Beach_from_the_redoubt_near_the_American_Camp,_San_Juan_Island,_ca_1910s_(WASTATE_2612).jpeg |
