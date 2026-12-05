@@ -1,0 +1,27 @@
+{
+  "maps": [
+    {
+      "name": "us_1907",
+      "source": "https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json",
+      "object": "states",
+      "projection": {"type": "albers", "lon0": -96, "lat0": 37.5, "p1": 29.5, "p2": 45.5},
+      "drop": ["Alaska", "Hawaii", "Puerto Rico"],
+      "neighbors": {
+        "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+        "object": "countries",
+        "keep": ["Canada", "Mexico"],
+        "dark": ["Canada", "Mexico"],
+        "clip": [-130, 20, -60, 55]
+      },
+      "frame": [-125, 24, -66, 50],
+      "places": {
+        "New York": [40.71, -74.01],
+        "Washington": [38.90, -77.04],
+        "Richmond": [37.54, -77.43],
+        "Louisiana": [31.17, -91.87],
+        "Philadelphia": [39.95, -75.17],
+        "Chicago": [41.88, -87.63]
+      }
+    }
+  ]
+}

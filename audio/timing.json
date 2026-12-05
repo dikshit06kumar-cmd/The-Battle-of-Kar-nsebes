@@ -1,0 +1,1061 @@
+{
+  "total_duration": 559.8,
+  "lead_in": 0.0,
+  "tail_out": 0.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "panic_1907",
+      "caption": "It's the early hours of Sunday morning, November 3rd, 1907. Inside a marble library in Manhattan,",
+      "vo": "It's the early hours of Sunday morning, November 3rd, 1907. Inside a marble library in Manhattan,",
+      "start": 0.0,
+      "end": 7.0,
+      "duration": 7.0
+    },
+    {
+      "id": 2,
+      "scene": "panic_1907",
+      "caption": "about 50 trust company presidents, among roughly 120 bankers in the building that night,",
+      "vo": "about 50 trust company presidents, among roughly 120 bankers in the building that night,",
+      "start": 7.0,
+      "end": 13.0,
+      "duration": 6.0
+    },
+    {
+      "id": 3,
+      "scene": "panic_1907",
+      "caption": "are sitting in a room. They want to go home. They can't. Because according to the famous story,",
+      "vo": "are sitting in a room. They want to go home. They can't. Because according to the famous story,",
+      "start": 13.0,
+      "end": 17.0,
+      "duration": 4.0
+    },
+    {
+      "id": 4,
+      "scene": "panic_1907",
+      "caption": "the 70-year-old man at the head of the room has locked the door, put the key in his pocket,",
+      "vo": "the 70-year-old man at the head of the room has locked the door, put the key in his pocket,",
+      "start": 17.0,
+      "end": 22.0,
+      "duration": 5.0
+    },
+    {
+      "id": 5,
+      "scene": "panic_1907",
+      "caption": "and told them no one is leaving until they agree to save the American economy.",
+      "vo": "and told them no one is leaving until they agree to save the American economy.",
+      "start": 22.0,
+      "end": 27.0,
+      "duration": 5.0
+    },
+    {
+      "id": 6,
+      "scene": "panic_1907",
+      "caption": "This is not the start of the panic. This is two weeks in, the final weekend of it. There was no",
+      "vo": "This is not the start of the panic. This is two weeks in, the final weekend of it. There was no",
+      "start": 27.0,
+      "end": 32.0,
+      "duration": 5.0
+    },
+    {
+      "id": 7,
+      "scene": "panic_1907",
+      "caption": "Federal Reserve, no government rescue plan, no safety net of any kind. Just one man, one library,",
+      "vo": "Federal Reserve, no government rescue plan, no safety net of any kind. Just one man, one library,",
+      "start": 32.0,
+      "end": 38.0,
+      "duration": 6.0
+    },
+    {
+      "id": 8,
+      "scene": "panic_1907",
+      "caption": "and a banking system collapsing outside. Stay with me, because the way this night ended",
+      "vo": "and a banking system collapsing outside. Stay with me, because the way this night ended",
+      "start": 38.0,
+      "end": 43.0,
+      "duration": 5.0
+    },
+    {
+      "id": 9,
+      "scene": "panic_1907",
+      "caption": "changed American money forever. Ask most people how America handles a financial crisis,",
+      "vo": "changed American money forever. Ask most people how America handles a financial crisis,",
+      "start": 43.0,
+      "end": 48.0,
+      "duration": 5.0
+    },
+    {
+      "id": 10,
+      "scene": "panic_1907",
+      "caption": "and they'll say the Federal Reserve steps in. Cut rates, print money, backstop the banks.",
+      "vo": "and they'll say the Federal Reserve steps in. Cut rates, print money, backstop the banks.",
+      "start": 48.0,
+      "end": 53.0,
+      "duration": 5.0
+    },
+    {
+      "id": 11,
+      "scene": "panic_1907",
+      "caption": "That's the playbook we've watched in 2008, in 2020, over and over. So it's easy to assume the",
+      "vo": "That's the playbook we've watched in 2008, in 2020, over and over. So it's easy to assume the",
+      "start": 53.0,
+      "end": 59.0,
+      "duration": 6.0
+    },
+    {
+      "id": 12,
+      "scene": "panic_1907",
+      "caption": "Fed has always been there, guarding the economy like a fire department. It hasn't. The Federal",
+      "vo": "Fed has always been there, guarding the economy like a fire department. It hasn't. The Federal",
+      "start": 59.0,
+      "end": 64.0,
+      "duration": 5.0
+    },
+    {
+      "id": 13,
+      "scene": "panic_1907",
+      "caption": "Reserve didn't exist until 1913. And six years before that, when the whole system nearly went",
+      "vo": "Reserve didn't exist until 1913. And six years before that, when the whole system nearly went",
+      "start": 64.0,
+      "end": 69.0,
+      "duration": 5.0
+    },
+    {
+      "id": 14,
+      "scene": "panic_1907",
+      "caption": "up in flames, the fire department was a single private citizen. Here's something that surprises",
+      "vo": "up in flames, the fire department was a single private citizen. Here's something that surprises",
+      "start": 69.0,
+      "end": 74.0,
+      "duration": 5.0
+    },
+    {
+      "id": 15,
+      "scene": "panic_1907",
+      "caption": "people. By 1907, America was the biggest economy in the world, and it had no central bank. America",
+      "vo": "people. By 1907, America was the biggest economy in the world, and it had no central bank. America",
+      "start": 74.0,
+      "end": 81.0,
+      "duration": 7.0
+    },
+    {
+      "id": 16,
+      "scene": "panic_1907",
+      "caption": "had tried it. The first and second banks of the United States had both been created and both been",
+      "vo": "had tried it. The first and second banks of the United States had both been created and both been",
+      "start": 81.0,
+      "end": 86.0,
+      "duration": 5.0
+    },
+    {
+      "id": 17,
+      "scene": "panic_1907",
+      "caption": "killed off, thanks to a deep national distrust of concentrated financial power. By the early 1900s,",
+      "vo": "killed off, thanks to a deep national distrust of concentrated financial power. By the early 1900s,",
+      "start": 86.0,
+      "end": 93.0,
+      "duration": 7.0
+    },
+    {
+      "id": 18,
+      "scene": "panic_1907",
+      "caption": "the country had thousands of separate banks, no lender of last resort, and a currency that",
+      "vo": "the country had thousands of separate banks, no lender of last resort, and a currency that",
+      "start": 93.0,
+      "end": 97.0,
+      "duration": 4.0
+    },
+    {
+      "id": 19,
+      "scene": "panic_1907",
+      "caption": "couldn't expand when the economy needed it to. What that meant in practise was panics, big ones,",
+      "vo": "couldn't expand when the economy needed it to. What that meant in practise was panics, big ones,",
+      "start": 97.0,
+      "end": 102.0,
+      "duration": 5.0
+    },
+    {
+      "id": 20,
+      "scene": "panic_1907",
+      "caption": "again and again, 1873, 1893. Each time, banks failed, savings vanished, and everyone ran for",
+      "vo": "again and again, 1873, 1893. Each time, banks failed, savings vanished, and everyone ran for",
+      "start": 102.0,
+      "end": 109.0,
+      "duration": 7.0
+    },
+    {
+      "id": 21,
+      "scene": "panic_1907",
+      "caption": "the exits at once. And the problem was getting worse because a new kind of institution had grown",
+      "vo": "the exits at once. And the problem was getting worse because a new kind of institution had grown",
+      "start": 109.0,
+      "end": 114.0,
+      "duration": 5.0
+    },
+    {
+      "id": 22,
+      "scene": "panic_1907",
+      "caption": "up in the gaps, the trust company. Trust companies were like banks, but with looser rules. They held",
+      "vo": "up in the gaps, the trust company. Trust companies were like banks, but with looser rules. They held",
+      "start": 114.0,
+      "end": 118.0,
+      "duration": 4.0
+    },
+    {
+      "id": 23,
+      "scene": "panic_1907",
+      "caption": "less cash in reserve, and they could invest in riskier things like real estate and stocks.",
+      "vo": "less cash in reserve, and they could invest in riskier things like real estate and stocks.",
+      "start": 118.0,
+      "end": 123.0,
+      "duration": 5.0
+    },
+    {
+      "id": 24,
+      "scene": "panic_1907",
+      "caption": "They were growing fast because their risky investments paid higher interest. They also",
+      "vo": "They were growing fast because their risky investments paid higher interest. They also",
+      "start": 123.0,
+      "end": 126.0,
+      "duration": 3.0
+    },
+    {
+      "id": 25,
+      "scene": "panic_1907",
+      "caption": "weren't part of the New York Clearing House, the club of big banks that helped one another in",
+      "vo": "weren't part of the New York Clearing House, the club of big banks that helped one another in",
+      "start": 126.0,
+      "end": 129.0,
+      "duration": 3.0
+    },
+    {
+      "id": 26,
+      "scene": "panic_1907",
+      "caption": "emergencies. So when trouble hit a trust company, nobody was officially obligated to help, which",
+      "vo": "emergencies. So when trouble hit a trust company, nobody was officially obligated to help, which",
+      "start": 129.0,
+      "end": 134.0,
+      "duration": 5.0
+    },
+    {
+      "id": 27,
+      "scene": "panic_1907",
+      "caption": "brings us to J.P. Morgan. By 1907, he was 70 years old, the most powerful banker in the world.",
+      "vo": "brings us to J.P. Morgan. By 1907, he was 70 years old, the most powerful banker in the world.",
+      "start": 134.0,
+      "end": 140.0,
+      "duration": 6.0
+    },
+    {
+      "id": 28,
+      "scene": "panic_1907",
+      "caption": "He'd financed railroads, built U.S. Steel, and back in 1895, personally organised a rescue of",
+      "vo": "He'd financed railroads, built U.S. Steel, and back in 1895, personally organised a rescue of",
+      "start": 140.0,
+      "end": 145.0,
+      "duration": 5.0
+    },
+    {
+      "id": 29,
+      "scene": "panic_1907",
+      "caption": "the U.S. Treasury's gold reserves when the government itself was nearly out of money.",
+      "vo": "the U.S. Treasury's gold reserves when the government itself was nearly out of money.",
+      "start": 145.0,
+      "end": 149.0,
+      "duration": 4.0
+    },
+    {
+      "id": 30,
+      "scene": "panic_1907",
+      "caption": "He was gruff, intimidating, famous for a badly disfigured nose that people were afraid to stare",
+      "vo": "He was gruff, intimidating, famous for a badly disfigured nose that people were afraid to stare",
+      "start": 149.0,
+      "end": 153.0,
+      "duration": 4.0
+    },
+    {
+      "id": 31,
+      "scene": "panic_1907",
+      "caption": "at, and for relentlessly puffing cigars. And he was about to be handed the worst week of his life.",
+      "vo": "at, and for relentlessly puffing cigars. And he was about to be handed the worst week of his life.",
+      "start": 153.0,
+      "end": 158.0,
+      "duration": 5.0
+    },
+    {
+      "id": 32,
+      "scene": "panic_1907",
+      "caption": "It starts with a stock scheme. In October 1907, Otto Heinze, acting for his brother,",
+      "vo": "It starts with a stock scheme. In October 1907, Otto Heinze, acting for his brother,",
+      "start": 158.0,
+      "end": 163.0,
+      "duration": 5.0
+    },
+    {
+      "id": 33,
+      "scene": "panic_1907",
+      "caption": "speculator F. Augustus Heinze, together with a banker named Charles Morse,",
+      "vo": "speculator F. Augustus Heinze, together with a banker named Charles Morse,",
+      "start": 163.0,
+      "end": 167.0,
+      "duration": 4.0
+    },
+    {
+      "id": 34,
+      "scene": "panic_1907",
+      "caption": "tried to corner the stock of a company called United Copper. Otto devised the scheme. A corner",
+      "vo": "tried to corner the stock of a company called United Copper. Otto devised the scheme. A corner",
+      "start": 167.0,
+      "end": 171.0,
+      "duration": 4.0
+    },
+    {
+      "id": 35,
+      "scene": "panic_1907",
+      "caption": "means you buy up so much of a stock that short sellers have to pay whatever you ask, a bet that",
+      "vo": "means you buy up so much of a stock that short sellers have to pay whatever you ask, a bet that",
+      "start": 171.0,
+      "end": 175.0,
+      "duration": 4.0
+    },
+    {
+      "id": 36,
+      "scene": "panic_1907",
+      "caption": "can make you rich overnight. It failed spectacularly. The stock crashed instead of soaring,",
+      "vo": "can make you rich overnight. It failed spectacularly. The stock crashed instead of soaring,",
+      "start": 175.0,
+      "end": 179.0,
+      "duration": 4.0
+    },
+    {
+      "id": 37,
+      "scene": "panic_1907",
+      "caption": "and because Heinze and Morse controlled banks, the damage spread. Depositors panicked. The",
+      "vo": "and because Heinze and Morse controlled banks, the damage spread. Depositors panicked. The",
+      "start": 179.0,
+      "end": 184.0,
+      "duration": 5.0
+    },
+    {
+      "id": 38,
+      "scene": "panic_1907",
+      "caption": "Clearing House stepped in and forced both men out, but the rumours had already started. And rumours",
+      "vo": "Clearing House stepped in and forced both men out, but the rumours had already started. And rumours",
+      "start": 184.0,
+      "end": 188.0,
+      "duration": 4.0
+    },
+    {
+      "id": 39,
+      "scene": "panic_1907",
+      "caption": "in a banking system can be lethal. The Knickerbocker Trust Company was the third largest",
+      "vo": "in a banking system can be lethal. The Knickerbocker Trust Company was the third largest",
+      "start": 188.0,
+      "end": 192.0,
+      "duration": 4.0
+    },
+    {
+      "id": 40,
+      "scene": "panic_1907",
+      "caption": "trust in New York, with a grand headquarters on Fifth Avenue. And its president, Charles Barney,",
+      "vo": "trust in New York, with a grand headquarters on Fifth Avenue. And its president, Charles Barney,",
+      "start": 192.0,
+      "end": 196.0,
+      "duration": 4.0
+    },
+    {
+      "id": 41,
+      "scene": "panic_1907",
+      "caption": "was linked to Morse. On October 18th, word got out that Barney was an associate of Morse.",
+      "vo": "was linked to Morse. On October 18th, word got out that Barney was an associate of Morse.",
+      "start": 196.0,
+      "end": 200.0,
+      "duration": 4.0
+    },
+    {
+      "id": 42,
+      "scene": "panic_1907",
+      "caption": "Lines of depositors formed outside, then stretched down the block. Withdrawals poured out at a",
+      "vo": "Lines of depositors formed outside, then stretched down the block. Withdrawals poured out at a",
+      "start": 200.0,
+      "end": 205.0,
+      "duration": 5.0
+    },
+    {
+      "id": 43,
+      "scene": "panic_1907",
+      "caption": "staggering pace. And on October 22nd, in just a few hours, about $8 million was gone. Then the",
+      "vo": "staggering pace. And on October 22nd, in just a few hours, about $8 million was gone. Then the",
+      "start": 205.0,
+      "end": 211.0,
+      "duration": 6.0
+    },
+    {
+      "id": 44,
+      "scene": "panic_1907",
+      "caption": "Knickerbocker closed its doors. Weeks later, on November 14th, Barney, disgraced though not ruined",
+      "vo": "Knickerbocker closed its doors. Weeks later, on November 14th, Barney, disgraced though not ruined",
+      "start": 211.0,
+      "end": 217.0,
+      "duration": 6.0
+    },
+    {
+      "id": 45,
+      "scene": "panic_1907",
+      "caption": "financially, he still had about $2.5 million in assets, shot himself. And now the fear was spreading",
+      "vo": "financially, he still had about $2.5 million in assets, shot himself. And now the fear was spreading",
+      "start": 217.0,
+      "end": 223.0,
+      "duration": 6.0
+    },
+    {
+      "id": 46,
+      "scene": "panic_1907",
+      "caption": "to every trust company in the city. Morgan was away at a church convention in Richmond, Virginia,",
+      "vo": "to every trust company in the city. Morgan was away at a church convention in Richmond, Virginia,",
+      "start": 223.0,
+      "end": 228.0,
+      "duration": 5.0
+    },
+    {
+      "id": 47,
+      "scene": "panic_1907",
+      "caption": "and he rushed back to New York. The federal government's response? The Treasury Secretary",
+      "vo": "and he rushed back to New York. The federal government's response? The Treasury Secretary",
+      "start": 228.0,
+      "end": 233.0,
+      "duration": 5.0
+    },
+    {
+      "id": 48,
+      "scene": "panic_1907",
+      "caption": "came to town and deposited $25 million of government funds in the banks. It helped,",
+      "vo": "came to town and deposited $25 million of government funds in the banks. It helped,",
+      "start": 233.0,
+      "end": 238.0,
+      "duration": 5.0
+    },
+    {
+      "id": 49,
+      "scene": "panic_1907",
+      "caption": "but it wasn't nearly enough. The president, Theodore Roosevelt, was off hunting in Louisiana.",
+      "vo": "but it wasn't nearly enough. The president, Theodore Roosevelt, was off hunting in Louisiana.",
+      "start": 238.0,
+      "end": 243.0,
+      "duration": 5.0
+    },
+    {
+      "id": 50,
+      "scene": "panic_1907",
+      "caption": "So New York's bankers did the only thing they could think of. They went to Morgan.",
+      "vo": "So New York's bankers did the only thing they could think of. They went to Morgan.",
+      "start": 243.0,
+      "end": 246.0,
+      "duration": 3.0
+    },
+    {
+      "id": 51,
+      "scene": "panic_1907",
+      "caption": "Every night, they crowded into his library on 36th Street, a palace of books, art, and old",
+      "vo": "Every night, they crowded into his library on 36th Street, a palace of books, art, and old",
+      "start": 246.0,
+      "end": 252.0,
+      "duration": 6.0
+    },
+    {
+      "id": 52,
+      "scene": "panic_1907",
+      "caption": "manuscripts completed in 1906. And most nights, he sat in his study, while his team worked through",
+      "vo": "manuscripts completed in 1906. And most nights, he sat in his study, while his team worked through",
+      "start": 252.0,
+      "end": 257.0,
+      "duration": 5.0
+    },
+    {
+      "id": 53,
+      "scene": "panic_1907",
+      "caption": "the books of failing banks, deciding who could be saved and who couldn't. On the final night,",
+      "vo": "the books of failing banks, deciding who could be saved and who couldn't. On the final night,",
+      "start": 257.0,
+      "end": 261.0,
+      "duration": 4.0
+    },
+    {
+      "id": 54,
+      "scene": "panic_1907",
+      "caption": "he famously sat playing solitaire while he waited. On October 24th, the crisis hit the stock market.",
+      "vo": "he famously sat playing solitaire while he waited. On October 24th, the crisis hit the stock market.",
+      "start": 261.0,
+      "end": 267.0,
+      "duration": 6.0
+    },
+    {
+      "id": 55,
+      "scene": "panic_1907",
+      "caption": "Banks stopped lending. Interest rates on short-term loans soared to as high as 100 percent.",
+      "vo": "Banks stopped lending. Interest rates on short-term loans soared to as high as 100 percent.",
+      "start": 267.0,
+      "end": 272.0,
+      "duration": 5.0
+    },
+    {
+      "id": 56,
+      "scene": "panic_1907",
+      "caption": "Brokers couldn't borrow money. And without borrowed money, trading itself was about to",
+      "vo": "Brokers couldn't borrow money. And without borrowed money, trading itself was about to",
+      "start": 272.0,
+      "end": 276.0,
+      "duration": 4.0
+    },
+    {
+      "id": 57,
+      "scene": "panic_1907",
+      "caption": "stop. The president of the New York Stock Exchange ran to Morgan and told him the",
+      "vo": "stop. The president of the New York Stock Exchange ran to Morgan and told him the",
+      "start": 276.0,
+      "end": 279.0,
+      "duration": 3.0
+    },
+    {
+      "id": 58,
+      "scene": "panic_1907",
+      "caption": "exchange might have to close. Morgan summoned the city's bank presidents, got them to pledge",
+      "vo": "exchange might have to close. Morgan summoned the city's bank presidents, got them to pledge",
+      "start": 279.0,
+      "end": 283.0,
+      "duration": 4.0
+    },
+    {
+      "id": 59,
+      "scene": "panic_1907",
+      "caption": "$25 million within minutes, and had the money announced on the exchange floor. Trading kept",
+      "vo": "$25 million within minutes, and had the money announced on the exchange floor. Trading kept",
+      "start": 283.0,
+      "end": 288.0,
+      "duration": 5.0
+    },
+    {
+      "id": 60,
+      "scene": "panic_1907",
+      "caption": "going. It bought time, but it wasn't over. By Saturday night, November 2nd, nine days later,",
+      "vo": "going. It bought time, but it wasn't over. By Saturday night, November 2nd, nine days later,",
+      "start": 288.0,
+      "end": 293.0,
+      "duration": 5.0
+    },
+    {
+      "id": 61,
+      "scene": "panic_1907",
+      "caption": "the trust companies were still in trouble. And a new crisis had emerged that same day.",
+      "vo": "the trust companies were still in trouble. And a new crisis had emerged that same day.",
+      "start": 293.0,
+      "end": 298.0,
+      "duration": 5.0
+    },
+    {
+      "id": 62,
+      "scene": "panic_1907",
+      "caption": "A brokerage firm was close to failing. Morgan linked the two problems. He would",
+      "vo": "A brokerage firm was close to failing. Morgan linked the two problems. He would",
+      "start": 298.0,
+      "end": 301.0,
+      "duration": 3.0
+    },
+    {
+      "id": 63,
+      "scene": "panic_1907",
+      "caption": "help save the brokerage only if the trust presidents put up a $25 million rescue fund",
+      "vo": "help save the brokerage only if the trust presidents put up a $25 million rescue fund",
+      "start": 301.0,
+      "end": 306.0,
+      "duration": 5.0
+    },
+    {
+      "id": 64,
+      "scene": "panic_1907",
+      "caption": "for the weaker trusts. They resisted. Everyone wanted someone else to pay.",
+      "vo": "for the weaker trusts. They resisted. Everyone wanted someone else to pay.",
+      "start": 306.0,
+      "end": 311.0,
+      "duration": 5.0
+    },
+    {
+      "id": 65,
+      "scene": "panic_1907",
+      "caption": "So Morgan, according to the famous story, called them all into his library,",
+      "vo": "So Morgan, according to the famous story, called them all into his library,",
+      "start": 311.0,
+      "end": 315.0,
+      "duration": 4.0
+    },
+    {
+      "id": 66,
+      "scene": "panic_1907",
+      "caption": "made sure they stayed, and reportedly locked the door and pocketed the key.",
+      "vo": "made sure they stayed, and reportedly locked the door and pocketed the key.",
+      "start": 315.0,
+      "end": 318.0,
+      "duration": 3.0
+    },
+    {
+      "id": 67,
+      "scene": "panic_1907",
+      "caption": "At around 4.45 in the morning, Morgan turned to Edward King, head of Union Trust, and said,",
+      "vo": "At around 4.45 in the morning, Morgan turned to Edward King, head of Union Trust, and said,",
+      "start": 318.0,
+      "end": 323.0,
+      "duration": 5.0
+    },
+    {
+      "id": 68,
+      "scene": "panic_1907",
+      "caption": "There's the place, King, and here's the pen. King signed first, the others followed,",
+      "vo": "There's the place, King, and here's the pen. King signed first, the others followed,",
+      "start": 323.0,
+      "end": 327.0,
+      "duration": 4.0
+    },
+    {
+      "id": 69,
+      "scene": "panic_1907",
+      "caption": "and the deal was done. The rescue worked, at least well enough. Over the next days,",
+      "vo": "and the deal was done. The rescue worked, at least well enough. Over the next days,",
+      "start": 327.0,
+      "end": 332.0,
+      "duration": 5.0
+    },
+    {
+      "id": 70,
+      "scene": "panic_1907",
+      "caption": "the runs eased, banks used clearinghouse certificates as makeshift money,",
+      "vo": "the runs eased, banks used clearinghouse certificates as makeshift money,",
+      "start": 332.0,
+      "end": 336.0,
+      "duration": 4.0
+    },
+    {
+      "id": 71,
+      "scene": "panic_1907",
+      "caption": "and the worst of the panic passed. But the economy still took a hit. The stock market",
+      "vo": "and the worst of the panic passed. But the economy still took a hit. The stock market",
+      "start": 336.0,
+      "end": 340.0,
+      "duration": 4.0
+    },
+    {
+      "id": 72,
+      "scene": "panic_1907",
+      "caption": "had fallen roughly 50% from its 1906 peak, and the country was already in a sharp recession.",
+      "vo": "had fallen roughly 50% from its 1906 peak, and the country was already in a sharp recession.",
+      "start": 340.0,
+      "end": 345.0,
+      "duration": 5.0
+    },
+    {
+      "id": 73,
+      "scene": "panic_1907",
+      "caption": "It had begun in May 1907, months before the panic, and the panic made it worse.",
+      "vo": "It had begun in May 1907, months before the panic, and the panic made it worse.",
+      "start": 345.0,
+      "end": 350.0,
+      "duration": 5.0
+    },
+    {
+      "id": 74,
+      "scene": "panic_1907",
+      "caption": "Still, the system hadn't collapsed. The New York banking world had been saved,",
+      "vo": "Still, the system hadn't collapsed. The New York banking world had been saved,",
+      "start": 350.0,
+      "end": 353.0,
+      "duration": 3.0
+    },
+    {
+      "id": 75,
+      "scene": "panic_1907",
+      "caption": "by Morgan at the centre of it, with Baker, Stillman, the Treasury, and other bankers behind",
+      "vo": "by Morgan at the centre of it, with Baker, Stillman, the Treasury, and other bankers behind",
+      "start": 353.0,
+      "end": 358.0,
+      "duration": 5.0
+    },
+    {
+      "id": 76,
+      "scene": "panic_1907",
+      "caption": "him. And here's where the story gets complicated. Morgan didn't save everyone. He and his team made",
+      "vo": "him. And here's where the story gets complicated. Morgan didn't save everyone. He and his team made",
+      "start": 358.0,
+      "end": 363.0,
+      "duration": 5.0
+    },
+    {
+      "id": 77,
+      "scene": "panic_1907",
+      "caption": "life-or-death decisions about which institutions lived, and the knickerbocker they let die.",
+      "vo": "life-or-death decisions about which institutions lived, and the knickerbocker they let die.",
+      "start": 363.0,
+      "end": 368.0,
+      "duration": 5.0
+    },
+    {
+      "id": 78,
+      "scene": "panic_1907",
+      "caption": "And in the middle of the chaos, a brokerage firm called Moorenshlae was close to failing.",
+      "vo": "And in the middle of the chaos, a brokerage firm called Moorenshlae was close to failing.",
+      "start": 368.0,
+      "end": 372.0,
+      "duration": 4.0
+    },
+    {
+      "id": 79,
+      "scene": "panic_1907",
+      "caption": "It held a huge amount of stock in the Tennessee Coal and Iron Company as collateral. And if",
+      "vo": "It held a huge amount of stock in the Tennessee Coal and Iron Company as collateral. And if",
+      "start": 372.0,
+      "end": 377.0,
+      "duration": 5.0
+    },
+    {
+      "id": 80,
+      "scene": "panic_1907",
+      "caption": "Moorenshlae fell, it could drag down more banks. Morgan had a solution. U.S. Steel,",
+      "vo": "Moorenshlae fell, it could drag down more banks. Morgan had a solution. U.S. Steel,",
+      "start": 377.0,
+      "end": 382.0,
+      "duration": 5.0
+    },
+    {
+      "id": 81,
+      "scene": "panic_1907",
+      "caption": "the company he'd created, would buy Tennessee Coal and Iron. There was one problem. That deal",
+      "vo": "the company he'd created, would buy Tennessee Coal and Iron. There was one problem. That deal",
+      "start": 382.0,
+      "end": 386.0,
+      "duration": 4.0
+    },
+    {
+      "id": 82,
+      "scene": "panic_1907",
+      "caption": "might violate antitrust law, and the man who enforced it was President Roosevelt. So U.S.",
+      "vo": "might violate antitrust law, and the man who enforced it was President Roosevelt. So U.S.",
+      "start": 386.0,
+      "end": 391.0,
+      "duration": 5.0
+    },
+    {
+      "id": 83,
+      "scene": "panic_1907",
+      "caption": "Steel executives raced to Washington on Monday morning, November 4th, and pitched Roosevelt",
+      "vo": "Steel executives raced to Washington on Monday morning, November 4th, and pitched Roosevelt",
+      "start": 391.0,
+      "end": 395.0,
+      "duration": 4.0
+    },
+    {
+      "id": 84,
+      "scene": "panic_1907",
+      "caption": "directly. They told him it would calm the panic. And Roosevelt, facing a crisis and needing a quick",
+      "vo": "directly. They told him it would calm the panic. And Roosevelt, facing a crisis and needing a quick",
+      "start": 395.0,
+      "end": 400.0,
+      "duration": 5.0
+    },
+    {
+      "id": 85,
+      "scene": "panic_1907",
+      "caption": "answer, told them he could not advise the deal, but felt it was not his duty to tell them not to.",
+      "vo": "answer, told them he could not advise the deal, but felt it was not his duty to tell them not to.",
+      "start": 400.0,
+      "end": 406.0,
+      "duration": 6.0
+    },
+    {
+      "id": 86,
+      "scene": "panic_1907",
+      "caption": "In effect, he declined to block it. Morgan helped save the market. U.S. Steel also got",
+      "vo": "In effect, he declined to block it. Morgan helped save the market. U.S. Steel also got",
+      "start": 406.0,
+      "end": 410.0,
+      "duration": 4.0
+    },
+    {
+      "id": 87,
+      "scene": "panic_1907",
+      "caption": "bigger and tightened its grip on an entire industry. Whether that was rescue, advantage,",
+      "vo": "bigger and tightened its grip on an entire industry. Whether that was rescue, advantage,",
+      "start": 410.0,
+      "end": 415.0,
+      "duration": 5.0
+    },
+    {
+      "id": 88,
+      "scene": "panic_1907",
+      "caption": "or both is still debated. That's the part that stuck with people. A private citizen",
+      "vo": "or both is still debated. That's the part that stuck with people. A private citizen",
+      "start": 415.0,
+      "end": 419.0,
+      "duration": 4.0
+    },
+    {
+      "id": 89,
+      "scene": "panic_1907",
+      "caption": "had held the whole economy in his hands and used his position to make decisions that were good for",
+      "vo": "had held the whole economy in his hands and used his position to make decisions that were good for",
+      "start": 419.0,
+      "end": 424.0,
+      "duration": 5.0
+    },
+    {
+      "id": 90,
+      "scene": "panic_1907",
+      "caption": "the country and, critics said, good for his own interests as well. And Americans started asking",
+      "vo": "the country and, critics said, good for his own interests as well. And Americans started asking",
+      "start": 424.0,
+      "end": 429.0,
+      "duration": 5.0
+    },
+    {
+      "id": 91,
+      "scene": "panic_1907",
+      "caption": "a question that would change history. What happens next time when there's no J.P. Morgan?",
+      "vo": "a question that would change history. What happens next time when there's no J.P. Morgan?",
+      "start": 429.0,
+      "end": 434.0,
+      "duration": 5.0
+    },
+    {
+      "id": 92,
+      "scene": "panic_1907",
+      "caption": "Because Morgan was 70 and he wouldn't be around forever. The country couldn't count on one banker's",
+      "vo": "Because Morgan was 70 and he wouldn't be around forever. The country couldn't count on one banker's",
+      "start": 434.0,
+      "end": 439.0,
+      "duration": 5.0
+    },
+    {
+      "id": 93,
+      "scene": "panic_1907",
+      "caption": "personal wealth, personal relationships, and personal judgement to hold the economy together.",
+      "vo": "personal wealth, personal relationships, and personal judgement to hold the economy together.",
+      "start": 439.0,
+      "end": 443.0,
+      "duration": 4.0
+    },
+    {
+      "id": 94,
+      "scene": "panic_1907",
+      "caption": "Congress responded in 1908 by creating the National Monetary Commission to study the problem.",
+      "vo": "Congress responded in 1908 by creating the National Monetary Commission to study the problem.",
+      "start": 443.0,
+      "end": 448.0,
+      "duration": 5.0
+    },
+    {
+      "id": 95,
+      "scene": "panic_1907",
+      "caption": "And it spent years looking at how other countries handled banking crises. The politics were fierce.",
+      "vo": "And it spent years looking at how other countries handled banking crises. The politics were fierce.",
+      "start": 448.0,
+      "end": 453.0,
+      "duration": 5.0
+    },
+    {
+      "id": 96,
+      "scene": "panic_1907",
+      "caption": "Many Americans still distrusted any central authority over money, especially one tied to",
+      "vo": "Many Americans still distrusted any central authority over money, especially one tied to",
+      "start": 453.0,
+      "end": 458.0,
+      "duration": 5.0
+    },
+    {
+      "id": 97,
+      "scene": "panic_1907",
+      "caption": "Wall Street. The result was a compromise. Not one central bank, but a system of regional reserve",
+      "vo": "Wall Street. The result was a compromise. Not one central bank, but a system of regional reserve",
+      "start": 458.0,
+      "end": 463.0,
+      "duration": 5.0
+    },
+    {
+      "id": 98,
+      "scene": "panic_1907",
+      "caption": "banks overseen by a federal board. On December 23rd, 1913, President Woodrow Wilson signed the",
+      "vo": "banks overseen by a federal board. On December 23rd, 1913, President Woodrow Wilson signed the",
+      "start": 463.0,
+      "end": 468.0,
+      "duration": 5.0
+    },
+    {
+      "id": 99,
+      "scene": "panic_1907",
+      "caption": "Federal Reserve Act. Morgan never saw it because he died in March 1913, months before it passed.",
+      "vo": "Federal Reserve Act. Morgan never saw it because he died in March 1913, months before it passed.",
+      "start": 468.0,
+      "end": 474.0,
+      "duration": 6.0
+    },
+    {
+      "id": 100,
+      "scene": "panic_1907",
+      "caption": "But one of the men who'd worked beside him in his library during the 1907 crisis,",
+      "vo": "But one of the men who'd worked beside him in his library during the 1907 crisis,",
+      "start": 474.0,
+      "end": 478.0,
+      "duration": 4.0
+    },
+    {
+      "id": 101,
+      "scene": "panic_1907",
+      "caption": "a banker named Benjamin Strong, went on to become the first head of the New York Federal Reserve",
+      "vo": "a banker named Benjamin Strong, went on to become the first head of the New York Federal Reserve",
+      "start": 478.0,
+      "end": 483.0,
+      "duration": 5.0
+    },
+    {
+      "id": 102,
+      "scene": "panic_1907",
+      "caption": "Bank. The system built to replace Morgan was designed by people who had watched him do the job.",
+      "vo": "Bank. The system built to replace Morgan was designed by people who had watched him do the job.",
+      "start": 483.0,
+      "end": 488.0,
+      "duration": 5.0
+    },
+    {
+      "id": 103,
+      "scene": "panic_1907",
+      "caption": "So the next time you hear about the Fed cutting rates or stepping into common crisis,",
+      "vo": "So the next time you hear about the Fed cutting rates or stepping into common crisis,",
+      "start": 488.0,
+      "end": 492.0,
+      "duration": 4.0
+    },
+    {
+      "id": 104,
+      "scene": "panic_1907",
+      "caption": "remember where it came from. It didn't come from a theory. It came from a terrifying week",
+      "vo": "remember where it came from. It didn't come from a theory. It came from a terrifying week",
+      "start": 492.0,
+      "end": 497.0,
+      "duration": 5.0
+    },
+    {
+      "id": 105,
+      "scene": "panic_1907",
+      "caption": "in October 1907, when a country with the world's biggest economy realised its entire financial",
+      "vo": "in October 1907, when a country with the world's biggest economy realised its entire financial",
+      "start": 497.0,
+      "end": 503.0,
+      "duration": 6.0
+    },
+    {
+      "id": 106,
+      "scene": "panic_1907",
+      "caption": "safety net was one 70-year-old man at the centre of it with a cigar and, according to the famous",
+      "vo": "safety net was one 70-year-old man at the centre of it with a cigar and, according to the famous",
+      "start": 503.0,
+      "end": 509.0,
+      "duration": 6.0
+    },
+    {
+      "id": 107,
+      "scene": "panic_1907",
+      "caption": "story, a key. Today, the library where it happened is a museum. You can walk in, look up at the",
+      "vo": "story, a key. Today, the library where it happened is a museum. You can walk in, look up at the",
+      "start": 509.0,
+      "end": 514.0,
+      "duration": 5.0
+    },
+    {
+      "id": 108,
+      "scene": "panic_1907",
+      "caption": "painted ceilings, and picture a room full of the richest men in America being told they couldn't",
+      "vo": "painted ceilings, and picture a room full of the richest men in America being told they couldn't",
+      "start": 514.0,
+      "end": 519.0,
+      "duration": 5.0
+    },
+    {
+      "id": 109,
+      "scene": "panic_1907",
+      "caption": "leave. And whether you think Morgan was a hero, a power broker, or both, the lesson stands. When no",
+      "vo": "leave. And whether you think Morgan was a hero, a power broker, or both, the lesson stands. When no",
+      "start": 519.0,
+      "end": 525.0,
+      "duration": 6.0
+    },
+    {
+      "id": 110,
+      "scene": "panic_1907",
+      "caption": "one is in charge of the system, someone ends up in charge anyway. The question is whether they",
+      "vo": "one is in charge of the system, someone ends up in charge anyway. The question is whether they",
+      "start": 525.0,
+      "end": 530.0,
+      "duration": 5.0
+    },
+    {
+      "id": 111,
+      "scene": "panic_1907",
+      "caption": "were chosen by the public, or just happened to have the money. Here's my challenge for you. In",
+      "vo": "were chosen by the public, or just happened to have the money. Here's my challenge for you. In",
+      "start": 530.0,
+      "end": 535.0,
+      "duration": 5.0
+    },
+    {
+      "id": 112,
+      "scene": "panic_1907",
+      "caption": "the comments, tell me, should one person ever have that much power over the economy, even if they use",
+      "vo": "the comments, tell me, should one person ever have that much power over the economy, even if they use",
+      "start": 535.0,
+      "end": 541.0,
+      "duration": 6.0
+    },
+    {
+      "id": 113,
+      "scene": "panic_1907",
+      "caption": "it to save everyone? Hero, villain, or somewhere in between? I'll pin the best answer, and I'll",
+      "vo": "it to save everyone? Hero, villain, or somewhere in between? I'll pin the best answer, and I'll",
+      "start": 541.0,
+      "end": 545.0,
+      "duration": 4.0
+    },
+    {
+      "id": 114,
+      "scene": "panic_1907",
+      "caption": "read the most interesting ones in the next video. And if you want another story about a moment when",
+      "vo": "read the most interesting ones in the next video. And if you want another story about a moment when",
+      "start": 545.0,
+      "end": 549.0,
+      "duration": 4.0
+    },
+    {
+      "id": 115,
+      "scene": "panic_1907",
+      "caption": "the whole system teetered on the edge, subscribe. Because the next one will make you rethink how",
+      "vo": "the whole system teetered on the edge, subscribe. Because the next one will make you rethink how",
+      "start": 549.0,
+      "end": 554.0,
+      "duration": 5.0
+    },
+    {
+      "id": 116,
+      "scene": "panic_1907",
+      "caption": "fragile things really are. Thanks for watching, and remember, if a billionaire locks the door,",
+      "vo": "fragile things really are. Thanks for watching, and remember, if a billionaire locks the door,",
+      "start": 554.0,
+      "end": 559.0,
+      "duration": 5.0
+    },
+    {
+      "id": 117,
+      "scene": "panic_1907",
+      "caption": "read the fine print.",
+      "vo": "read the fine print.",
+      "start": 559.0,
+      "end": 559.8,
+      "duration": 0.8
+    }
+  ]
+}

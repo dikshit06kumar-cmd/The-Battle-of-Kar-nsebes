@@ -1,0 +1,829 @@
+{
+  "title": "The Panic of 1907 (J.P. Morgan)",
+  "takes": [
+    {
+      "take": "T01_full",
+      "lines": [
+        {
+          "id": 1,
+          "text": "It's the early hours of Sunday morning, November 3rd, 1907. Inside a marble library in Manhattan,",
+          "spoken": "It's the early hours of Sunday morning, November 3rd, 1907. Inside a marble library in Manhattan,",
+          "hero": "Beat 1 (0s)",
+          "typed": ""
+        },
+        {
+          "id": 2,
+          "text": "about 50 trust company presidents, among roughly 120 bankers in the building that night,",
+          "spoken": "about 50 trust company presidents, among roughly 120 bankers in the building that night,",
+          "hero": "Beat 2 (7s)",
+          "typed": ""
+        },
+        {
+          "id": 3,
+          "text": "are sitting in a room. They want to go home. They can't. Because according to the famous story,",
+          "spoken": "are sitting in a room. They want to go home. They can't. Because according to the famous story,",
+          "hero": "Beat 3 (13s)",
+          "typed": ""
+        },
+        {
+          "id": 4,
+          "text": "the 70-year-old man at the head of the room has locked the door, put the key in his pocket,",
+          "spoken": "the 70-year-old man at the head of the room has locked the door, put the key in his pocket,",
+          "hero": "Beat 4 (17s)",
+          "typed": ""
+        },
+        {
+          "id": 5,
+          "text": "and told them no one is leaving until they agree to save the American economy.",
+          "spoken": "and told them no one is leaving until they agree to save the American economy.",
+          "hero": "Beat 5 (22s)",
+          "typed": ""
+        },
+        {
+          "id": 6,
+          "text": "This is not the start of the panic. This is two weeks in, the final weekend of it. There was no",
+          "spoken": "This is not the start of the panic. This is two weeks in, the final weekend of it. There was no",
+          "hero": "Beat 6 (27s)",
+          "typed": ""
+        },
+        {
+          "id": 7,
+          "text": "Federal Reserve, no government rescue plan, no safety net of any kind. Just one man, one library,",
+          "spoken": "Federal Reserve, no government rescue plan, no safety net of any kind. Just one man, one library,",
+          "hero": "Beat 7 (32s)",
+          "typed": ""
+        },
+        {
+          "id": 8,
+          "text": "and a banking system collapsing outside. Stay with me, because the way this night ended",
+          "spoken": "and a banking system collapsing outside. Stay with me, because the way this night ended",
+          "hero": "Beat 8 (38s)",
+          "typed": ""
+        },
+        {
+          "id": 9,
+          "text": "changed American money forever. Ask most people how America handles a financial crisis,",
+          "spoken": "changed American money forever. Ask most people how America handles a financial crisis,",
+          "hero": "Beat 9 (43s)",
+          "typed": ""
+        },
+        {
+          "id": 10,
+          "text": "and they'll say the Federal Reserve steps in. Cut rates, print money, backstop the banks.",
+          "spoken": "and they'll say the Federal Reserve steps in. Cut rates, print money, backstop the banks.",
+          "hero": "Beat 10 (48s)",
+          "typed": ""
+        },
+        {
+          "id": 11,
+          "text": "That's the playbook we've watched in 2008, in 2020, over and over. So it's easy to assume the",
+          "spoken": "That's the playbook we've watched in 2008, in 2020, over and over. So it's easy to assume the",
+          "hero": "Beat 11 (53s)",
+          "typed": ""
+        },
+        {
+          "id": 12,
+          "text": "Fed has always been there, guarding the economy like a fire department. It hasn't. The Federal",
+          "spoken": "Fed has always been there, guarding the economy like a fire department. It hasn't. The Federal",
+          "hero": "Beat 12 (59s)",
+          "typed": ""
+        },
+        {
+          "id": 13,
+          "text": "Reserve didn't exist until 1913. And six years before that, when the whole system nearly went",
+          "spoken": "Reserve didn't exist until 1913. And six years before that, when the whole system nearly went",
+          "hero": "Beat 13 (64s)",
+          "typed": ""
+        },
+        {
+          "id": 14,
+          "text": "up in flames, the fire department was a single private citizen. Here's something that surprises",
+          "spoken": "up in flames, the fire department was a single private citizen. Here's something that surprises",
+          "hero": "Beat 14 (69s)",
+          "typed": ""
+        },
+        {
+          "id": 15,
+          "text": "people. By 1907, America was the biggest economy in the world, and it had no central bank. America",
+          "spoken": "people. By 1907, America was the biggest economy in the world, and it had no central bank. America",
+          "hero": "Beat 15 (74s)",
+          "typed": ""
+        },
+        {
+          "id": 16,
+          "text": "had tried it. The first and second banks of the United States had both been created and both been",
+          "spoken": "had tried it. The first and second banks of the United States had both been created and both been",
+          "hero": "Beat 16 (81s)",
+          "typed": ""
+        },
+        {
+          "id": 17,
+          "text": "killed off, thanks to a deep national distrust of concentrated financial power. By the early 1900s,",
+          "spoken": "killed off, thanks to a deep national distrust of concentrated financial power. By the early 1900s,",
+          "hero": "Beat 17 (86s)",
+          "typed": ""
+        },
+        {
+          "id": 18,
+          "text": "the country had thousands of separate banks, no lender of last resort, and a currency that",
+          "spoken": "the country had thousands of separate banks, no lender of last resort, and a currency that",
+          "hero": "Beat 18 (93s)",
+          "typed": ""
+        },
+        {
+          "id": 19,
+          "text": "couldn't expand when the economy needed it to. What that meant in practise was panics, big ones,",
+          "spoken": "couldn't expand when the economy needed it to. What that meant in practise was panics, big ones,",
+          "hero": "Beat 19 (97s)",
+          "typed": ""
+        },
+        {
+          "id": 20,
+          "text": "again and again, 1873, 1893. Each time, banks failed, savings vanished, and everyone ran for",
+          "spoken": "again and again, 1873, 1893. Each time, banks failed, savings vanished, and everyone ran for",
+          "hero": "Beat 20 (102s)",
+          "typed": ""
+        },
+        {
+          "id": 21,
+          "text": "the exits at once. And the problem was getting worse because a new kind of institution had grown",
+          "spoken": "the exits at once. And the problem was getting worse because a new kind of institution had grown",
+          "hero": "Beat 21 (109s)",
+          "typed": ""
+        },
+        {
+          "id": 22,
+          "text": "up in the gaps, the trust company. Trust companies were like banks, but with looser rules. They held",
+          "spoken": "up in the gaps, the trust company. Trust companies were like banks, but with looser rules. They held",
+          "hero": "Beat 22 (114s)",
+          "typed": ""
+        },
+        {
+          "id": 23,
+          "text": "less cash in reserve, and they could invest in riskier things like real estate and stocks.",
+          "spoken": "less cash in reserve, and they could invest in riskier things like real estate and stocks.",
+          "hero": "Beat 23 (118s)",
+          "typed": ""
+        },
+        {
+          "id": 24,
+          "text": "They were growing fast because their risky investments paid higher interest. They also",
+          "spoken": "They were growing fast because their risky investments paid higher interest. They also",
+          "hero": "Beat 24 (123s)",
+          "typed": ""
+        },
+        {
+          "id": 25,
+          "text": "weren't part of the New York Clearing House, the club of big banks that helped one another in",
+          "spoken": "weren't part of the New York Clearing House, the club of big banks that helped one another in",
+          "hero": "Beat 25 (126s)",
+          "typed": ""
+        },
+        {
+          "id": 26,
+          "text": "emergencies. So when trouble hit a trust company, nobody was officially obligated to help, which",
+          "spoken": "emergencies. So when trouble hit a trust company, nobody was officially obligated to help, which",
+          "hero": "Beat 26 (129s)",
+          "typed": ""
+        },
+        {
+          "id": 27,
+          "text": "brings us to J.P. Morgan. By 1907, he was 70 years old, the most powerful banker in the world.",
+          "spoken": "brings us to J.P. Morgan. By 1907, he was 70 years old, the most powerful banker in the world.",
+          "hero": "Beat 27 (134s)",
+          "typed": ""
+        },
+        {
+          "id": 28,
+          "text": "He'd financed railroads, built U.S. Steel, and back in 1895, personally organised a rescue of",
+          "spoken": "He'd financed railroads, built U.S. Steel, and back in 1895, personally organised a rescue of",
+          "hero": "Beat 28 (140s)",
+          "typed": ""
+        },
+        {
+          "id": 29,
+          "text": "the U.S. Treasury's gold reserves when the government itself was nearly out of money.",
+          "spoken": "the U.S. Treasury's gold reserves when the government itself was nearly out of money.",
+          "hero": "Beat 29 (145s)",
+          "typed": ""
+        },
+        {
+          "id": 30,
+          "text": "He was gruff, intimidating, famous for a badly disfigured nose that people were afraid to stare",
+          "spoken": "He was gruff, intimidating, famous for a badly disfigured nose that people were afraid to stare",
+          "hero": "Beat 30 (149s)",
+          "typed": ""
+        },
+        {
+          "id": 31,
+          "text": "at, and for relentlessly puffing cigars. And he was about to be handed the worst week of his life.",
+          "spoken": "at, and for relentlessly puffing cigars. And he was about to be handed the worst week of his life.",
+          "hero": "Beat 31 (153s)",
+          "typed": ""
+        },
+        {
+          "id": 32,
+          "text": "It starts with a stock scheme. In October 1907, Otto Heinze, acting for his brother,",
+          "spoken": "It starts with a stock scheme. In October 1907, Otto Heinze, acting for his brother,",
+          "hero": "Beat 32 (158s)",
+          "typed": ""
+        },
+        {
+          "id": 33,
+          "text": "speculator F. Augustus Heinze, together with a banker named Charles Morse,",
+          "spoken": "speculator F. Augustus Heinze, together with a banker named Charles Morse,",
+          "hero": "Beat 33 (163s)",
+          "typed": ""
+        },
+        {
+          "id": 34,
+          "text": "tried to corner the stock of a company called United Copper. Otto devised the scheme. A corner",
+          "spoken": "tried to corner the stock of a company called United Copper. Otto devised the scheme. A corner",
+          "hero": "Beat 34 (167s)",
+          "typed": ""
+        },
+        {
+          "id": 35,
+          "text": "means you buy up so much of a stock that short sellers have to pay whatever you ask, a bet that",
+          "spoken": "means you buy up so much of a stock that short sellers have to pay whatever you ask, a bet that",
+          "hero": "Beat 35 (171s)",
+          "typed": ""
+        },
+        {
+          "id": 36,
+          "text": "can make you rich overnight. It failed spectacularly. The stock crashed instead of soaring,",
+          "spoken": "can make you rich overnight. It failed spectacularly. The stock crashed instead of soaring,",
+          "hero": "Beat 36 (175s)",
+          "typed": ""
+        },
+        {
+          "id": 37,
+          "text": "and because Heinze and Morse controlled banks, the damage spread. Depositors panicked. The",
+          "spoken": "and because Heinze and Morse controlled banks, the damage spread. Depositors panicked. The",
+          "hero": "Beat 37 (179s)",
+          "typed": ""
+        },
+        {
+          "id": 38,
+          "text": "Clearing House stepped in and forced both men out, but the rumours had already started. And rumours",
+          "spoken": "Clearing House stepped in and forced both men out, but the rumours had already started. And rumours",
+          "hero": "Beat 38 (184s)",
+          "typed": ""
+        },
+        {
+          "id": 39,
+          "text": "in a banking system can be lethal. The Knickerbocker Trust Company was the third largest",
+          "spoken": "in a banking system can be lethal. The Knickerbocker Trust Company was the third largest",
+          "hero": "Beat 39 (188s)",
+          "typed": ""
+        },
+        {
+          "id": 40,
+          "text": "trust in New York, with a grand headquarters on Fifth Avenue. And its president, Charles Barney,",
+          "spoken": "trust in New York, with a grand headquarters on Fifth Avenue. And its president, Charles Barney,",
+          "hero": "Beat 40 (192s)",
+          "typed": ""
+        },
+        {
+          "id": 41,
+          "text": "was linked to Morse. On October 18th, word got out that Barney was an associate of Morse.",
+          "spoken": "was linked to Morse. On October 18th, word got out that Barney was an associate of Morse.",
+          "hero": "Beat 41 (196s)",
+          "typed": ""
+        },
+        {
+          "id": 42,
+          "text": "Lines of depositors formed outside, then stretched down the block. Withdrawals poured out at a",
+          "spoken": "Lines of depositors formed outside, then stretched down the block. Withdrawals poured out at a",
+          "hero": "Beat 42 (200s)",
+          "typed": ""
+        },
+        {
+          "id": 43,
+          "text": "staggering pace. And on October 22nd, in just a few hours, about $8 million was gone. Then the",
+          "spoken": "staggering pace. And on October 22nd, in just a few hours, about $8 million was gone. Then the",
+          "hero": "Beat 43 (205s)",
+          "typed": ""
+        },
+        {
+          "id": 44,
+          "text": "Knickerbocker closed its doors. Weeks later, on November 14th, Barney, disgraced though not ruined",
+          "spoken": "Knickerbocker closed its doors. Weeks later, on November 14th, Barney, disgraced though not ruined",
+          "hero": "Beat 44 (211s)",
+          "typed": ""
+        },
+        {
+          "id": 45,
+          "text": "financially, he still had about $2.5 million in assets, shot himself. And now the fear was spreading",
+          "spoken": "financially, he still had about $2.5 million in assets, shot himself. And now the fear was spreading",
+          "hero": "Beat 45 (217s)",
+          "typed": ""
+        },
+        {
+          "id": 46,
+          "text": "to every trust company in the city. Morgan was away at a church convention in Richmond, Virginia,",
+          "spoken": "to every trust company in the city. Morgan was away at a church convention in Richmond, Virginia,",
+          "hero": "Beat 46 (223s)",
+          "typed": ""
+        },
+        {
+          "id": 47,
+          "text": "and he rushed back to New York. The federal government's response? The Treasury Secretary",
+          "spoken": "and he rushed back to New York. The federal government's response? The Treasury Secretary",
+          "hero": "Beat 47 (228s)",
+          "typed": ""
+        },
+        {
+          "id": 48,
+          "text": "came to town and deposited $25 million of government funds in the banks. It helped,",
+          "spoken": "came to town and deposited $25 million of government funds in the banks. It helped,",
+          "hero": "Beat 48 (233s)",
+          "typed": ""
+        },
+        {
+          "id": 49,
+          "text": "but it wasn't nearly enough. The president, Theodore Roosevelt, was off hunting in Louisiana.",
+          "spoken": "but it wasn't nearly enough. The president, Theodore Roosevelt, was off hunting in Louisiana.",
+          "hero": "Beat 49 (238s)",
+          "typed": ""
+        },
+        {
+          "id": 50,
+          "text": "So New York's bankers did the only thing they could think of. They went to Morgan.",
+          "spoken": "So New York's bankers did the only thing they could think of. They went to Morgan.",
+          "hero": "Beat 50 (243s)",
+          "typed": ""
+        },
+        {
+          "id": 51,
+          "text": "Every night, they crowded into his library on 36th Street, a palace of books, art, and old",
+          "spoken": "Every night, they crowded into his library on 36th Street, a palace of books, art, and old",
+          "hero": "Beat 51 (246s)",
+          "typed": ""
+        },
+        {
+          "id": 52,
+          "text": "manuscripts completed in 1906. And most nights, he sat in his study, while his team worked through",
+          "spoken": "manuscripts completed in 1906. And most nights, he sat in his study, while his team worked through",
+          "hero": "Beat 52 (252s)",
+          "typed": ""
+        },
+        {
+          "id": 53,
+          "text": "the books of failing banks, deciding who could be saved and who couldn't. On the final night,",
+          "spoken": "the books of failing banks, deciding who could be saved and who couldn't. On the final night,",
+          "hero": "Beat 53 (257s)",
+          "typed": ""
+        },
+        {
+          "id": 54,
+          "text": "he famously sat playing solitaire while he waited. On October 24th, the crisis hit the stock market.",
+          "spoken": "he famously sat playing solitaire while he waited. On October 24th, the crisis hit the stock market.",
+          "hero": "Beat 54 (261s)",
+          "typed": ""
+        },
+        {
+          "id": 55,
+          "text": "Banks stopped lending. Interest rates on short-term loans soared to as high as 100 percent.",
+          "spoken": "Banks stopped lending. Interest rates on short-term loans soared to as high as 100 percent.",
+          "hero": "Beat 55 (267s)",
+          "typed": ""
+        },
+        {
+          "id": 56,
+          "text": "Brokers couldn't borrow money. And without borrowed money, trading itself was about to",
+          "spoken": "Brokers couldn't borrow money. And without borrowed money, trading itself was about to",
+          "hero": "Beat 56 (272s)",
+          "typed": ""
+        },
+        {
+          "id": 57,
+          "text": "stop. The president of the New York Stock Exchange ran to Morgan and told him the",
+          "spoken": "stop. The president of the New York Stock Exchange ran to Morgan and told him the",
+          "hero": "Beat 57 (276s)",
+          "typed": ""
+        },
+        {
+          "id": 58,
+          "text": "exchange might have to close. Morgan summoned the city's bank presidents, got them to pledge",
+          "spoken": "exchange might have to close. Morgan summoned the city's bank presidents, got them to pledge",
+          "hero": "Beat 58 (279s)",
+          "typed": ""
+        },
+        {
+          "id": 59,
+          "text": "$25 million within minutes, and had the money announced on the exchange floor. Trading kept",
+          "spoken": "$25 million within minutes, and had the money announced on the exchange floor. Trading kept",
+          "hero": "Beat 59 (283s)",
+          "typed": ""
+        },
+        {
+          "id": 60,
+          "text": "going. It bought time, but it wasn't over. By Saturday night, November 2nd, nine days later,",
+          "spoken": "going. It bought time, but it wasn't over. By Saturday night, November 2nd, nine days later,",
+          "hero": "Beat 60 (288s)",
+          "typed": ""
+        },
+        {
+          "id": 61,
+          "text": "the trust companies were still in trouble. And a new crisis had emerged that same day.",
+          "spoken": "the trust companies were still in trouble. And a new crisis had emerged that same day.",
+          "hero": "Beat 61 (293s)",
+          "typed": ""
+        },
+        {
+          "id": 62,
+          "text": "A brokerage firm was close to failing. Morgan linked the two problems. He would",
+          "spoken": "A brokerage firm was close to failing. Morgan linked the two problems. He would",
+          "hero": "Beat 62 (298s)",
+          "typed": ""
+        },
+        {
+          "id": 63,
+          "text": "help save the brokerage only if the trust presidents put up a $25 million rescue fund",
+          "spoken": "help save the brokerage only if the trust presidents put up a $25 million rescue fund",
+          "hero": "Beat 63 (301s)",
+          "typed": ""
+        },
+        {
+          "id": 64,
+          "text": "for the weaker trusts. They resisted. Everyone wanted someone else to pay.",
+          "spoken": "for the weaker trusts. They resisted. Everyone wanted someone else to pay.",
+          "hero": "Beat 64 (306s)",
+          "typed": ""
+        },
+        {
+          "id": 65,
+          "text": "So Morgan, according to the famous story, called them all into his library,",
+          "spoken": "So Morgan, according to the famous story, called them all into his library,",
+          "hero": "Beat 65 (311s)",
+          "typed": ""
+        },
+        {
+          "id": 66,
+          "text": "made sure they stayed, and reportedly locked the door and pocketed the key.",
+          "spoken": "made sure they stayed, and reportedly locked the door and pocketed the key.",
+          "hero": "Beat 66 (315s)",
+          "typed": ""
+        },
+        {
+          "id": 67,
+          "text": "At around 4.45 in the morning, Morgan turned to Edward King, head of Union Trust, and said,",
+          "spoken": "At around 4.45 in the morning, Morgan turned to Edward King, head of Union Trust, and said,",
+          "hero": "Beat 67 (318s)",
+          "typed": ""
+        },
+        {
+          "id": 68,
+          "text": "There's the place, King, and here's the pen. King signed first, the others followed,",
+          "spoken": "There's the place, King, and here's the pen. King signed first, the others followed,",
+          "hero": "Beat 68 (323s)",
+          "typed": ""
+        },
+        {
+          "id": 69,
+          "text": "and the deal was done. The rescue worked, at least well enough. Over the next days,",
+          "spoken": "and the deal was done. The rescue worked, at least well enough. Over the next days,",
+          "hero": "Beat 69 (327s)",
+          "typed": ""
+        },
+        {
+          "id": 70,
+          "text": "the runs eased, banks used clearinghouse certificates as makeshift money,",
+          "spoken": "the runs eased, banks used clearinghouse certificates as makeshift money,",
+          "hero": "Beat 70 (332s)",
+          "typed": ""
+        },
+        {
+          "id": 71,
+          "text": "and the worst of the panic passed. But the economy still took a hit. The stock market",
+          "spoken": "and the worst of the panic passed. But the economy still took a hit. The stock market",
+          "hero": "Beat 71 (336s)",
+          "typed": ""
+        },
+        {
+          "id": 72,
+          "text": "had fallen roughly 50% from its 1906 peak, and the country was already in a sharp recession.",
+          "spoken": "had fallen roughly 50% from its 1906 peak, and the country was already in a sharp recession.",
+          "hero": "Beat 72 (340s)",
+          "typed": ""
+        },
+        {
+          "id": 73,
+          "text": "It had begun in May 1907, months before the panic, and the panic made it worse.",
+          "spoken": "It had begun in May 1907, months before the panic, and the panic made it worse.",
+          "hero": "Beat 73 (345s)",
+          "typed": ""
+        },
+        {
+          "id": 74,
+          "text": "Still, the system hadn't collapsed. The New York banking world had been saved,",
+          "spoken": "Still, the system hadn't collapsed. The New York banking world had been saved,",
+          "hero": "Beat 74 (350s)",
+          "typed": ""
+        },
+        {
+          "id": 75,
+          "text": "by Morgan at the centre of it, with Baker, Stillman, the Treasury, and other bankers behind",
+          "spoken": "by Morgan at the centre of it, with Baker, Stillman, the Treasury, and other bankers behind",
+          "hero": "Beat 75 (353s)",
+          "typed": ""
+        },
+        {
+          "id": 76,
+          "text": "him. And here's where the story gets complicated. Morgan didn't save everyone. He and his team made",
+          "spoken": "him. And here's where the story gets complicated. Morgan didn't save everyone. He and his team made",
+          "hero": "Beat 76 (358s)",
+          "typed": ""
+        },
+        {
+          "id": 77,
+          "text": "life-or-death decisions about which institutions lived, and the knickerbocker they let die.",
+          "spoken": "life-or-death decisions about which institutions lived, and the knickerbocker they let die.",
+          "hero": "Beat 77 (363s)",
+          "typed": ""
+        },
+        {
+          "id": 78,
+          "text": "And in the middle of the chaos, a brokerage firm called Moorenshlae was close to failing.",
+          "spoken": "And in the middle of the chaos, a brokerage firm called Moorenshlae was close to failing.",
+          "hero": "Beat 78 (368s)",
+          "typed": ""
+        },
+        {
+          "id": 79,
+          "text": "It held a huge amount of stock in the Tennessee Coal and Iron Company as collateral. And if",
+          "spoken": "It held a huge amount of stock in the Tennessee Coal and Iron Company as collateral. And if",
+          "hero": "Beat 79 (372s)",
+          "typed": ""
+        },
+        {
+          "id": 80,
+          "text": "Moorenshlae fell, it could drag down more banks. Morgan had a solution. U.S. Steel,",
+          "spoken": "Moorenshlae fell, it could drag down more banks. Morgan had a solution. U.S. Steel,",
+          "hero": "Beat 80 (377s)",
+          "typed": ""
+        },
+        {
+          "id": 81,
+          "text": "the company he'd created, would buy Tennessee Coal and Iron. There was one problem. That deal",
+          "spoken": "the company he'd created, would buy Tennessee Coal and Iron. There was one problem. That deal",
+          "hero": "Beat 81 (382s)",
+          "typed": ""
+        },
+        {
+          "id": 82,
+          "text": "might violate antitrust law, and the man who enforced it was President Roosevelt. So U.S.",
+          "spoken": "might violate antitrust law, and the man who enforced it was President Roosevelt. So U.S.",
+          "hero": "Beat 82 (386s)",
+          "typed": ""
+        },
+        {
+          "id": 83,
+          "text": "Steel executives raced to Washington on Monday morning, November 4th, and pitched Roosevelt",
+          "spoken": "Steel executives raced to Washington on Monday morning, November 4th, and pitched Roosevelt",
+          "hero": "Beat 83 (391s)",
+          "typed": ""
+        },
+        {
+          "id": 84,
+          "text": "directly. They told him it would calm the panic. And Roosevelt, facing a crisis and needing a quick",
+          "spoken": "directly. They told him it would calm the panic. And Roosevelt, facing a crisis and needing a quick",
+          "hero": "Beat 84 (395s)",
+          "typed": ""
+        },
+        {
+          "id": 85,
+          "text": "answer, told them he could not advise the deal, but felt it was not his duty to tell them not to.",
+          "spoken": "answer, told them he could not advise the deal, but felt it was not his duty to tell them not to.",
+          "hero": "Beat 85 (400s)",
+          "typed": ""
+        },
+        {
+          "id": 86,
+          "text": "In effect, he declined to block it. Morgan helped save the market. U.S. Steel also got",
+          "spoken": "In effect, he declined to block it. Morgan helped save the market. U.S. Steel also got",
+          "hero": "Beat 86 (406s)",
+          "typed": ""
+        },
+        {
+          "id": 87,
+          "text": "bigger and tightened its grip on an entire industry. Whether that was rescue, advantage,",
+          "spoken": "bigger and tightened its grip on an entire industry. Whether that was rescue, advantage,",
+          "hero": "Beat 87 (410s)",
+          "typed": ""
+        },
+        {
+          "id": 88,
+          "text": "or both is still debated. That's the part that stuck with people. A private citizen",
+          "spoken": "or both is still debated. That's the part that stuck with people. A private citizen",
+          "hero": "Beat 88 (415s)",
+          "typed": ""
+        },
+        {
+          "id": 89,
+          "text": "had held the whole economy in his hands and used his position to make decisions that were good for",
+          "spoken": "had held the whole economy in his hands and used his position to make decisions that were good for",
+          "hero": "Beat 89 (419s)",
+          "typed": ""
+        },
+        {
+          "id": 90,
+          "text": "the country and, critics said, good for his own interests as well. And Americans started asking",
+          "spoken": "the country and, critics said, good for his own interests as well. And Americans started asking",
+          "hero": "Beat 90 (424s)",
+          "typed": ""
+        },
+        {
+          "id": 91,
+          "text": "a question that would change history. What happens next time when there's no J.P. Morgan?",
+          "spoken": "a question that would change history. What happens next time when there's no J.P. Morgan?",
+          "hero": "Beat 91 (429s)",
+          "typed": ""
+        },
+        {
+          "id": 92,
+          "text": "Because Morgan was 70 and he wouldn't be around forever. The country couldn't count on one banker's",
+          "spoken": "Because Morgan was 70 and he wouldn't be around forever. The country couldn't count on one banker's",
+          "hero": "Beat 92 (434s)",
+          "typed": ""
+        },
+        {
+          "id": 93,
+          "text": "personal wealth, personal relationships, and personal judgement to hold the economy together.",
+          "spoken": "personal wealth, personal relationships, and personal judgement to hold the economy together.",
+          "hero": "Beat 93 (439s)",
+          "typed": ""
+        },
+        {
+          "id": 94,
+          "text": "Congress responded in 1908 by creating the National Monetary Commission to study the problem.",
+          "spoken": "Congress responded in 1908 by creating the National Monetary Commission to study the problem.",
+          "hero": "Beat 94 (443s)",
+          "typed": ""
+        },
+        {
+          "id": 95,
+          "text": "And it spent years looking at how other countries handled banking crises. The politics were fierce.",
+          "spoken": "And it spent years looking at how other countries handled banking crises. The politics were fierce.",
+          "hero": "Beat 95 (448s)",
+          "typed": ""
+        },
+        {
+          "id": 96,
+          "text": "Many Americans still distrusted any central authority over money, especially one tied to",
+          "spoken": "Many Americans still distrusted any central authority over money, especially one tied to",
+          "hero": "Beat 96 (453s)",
+          "typed": ""
+        },
+        {
+          "id": 97,
+          "text": "Wall Street. The result was a compromise. Not one central bank, but a system of regional reserve",
+          "spoken": "Wall Street. The result was a compromise. Not one central bank, but a system of regional reserve",
+          "hero": "Beat 97 (458s)",
+          "typed": ""
+        },
+        {
+          "id": 98,
+          "text": "banks overseen by a federal board. On December 23rd, 1913, President Woodrow Wilson signed the",
+          "spoken": "banks overseen by a federal board. On December 23rd, 1913, President Woodrow Wilson signed the",
+          "hero": "Beat 98 (463s)",
+          "typed": ""
+        },
+        {
+          "id": 99,
+          "text": "Federal Reserve Act. Morgan never saw it because he died in March 1913, months before it passed.",
+          "spoken": "Federal Reserve Act. Morgan never saw it because he died in March 1913, months before it passed.",
+          "hero": "Beat 99 (468s)",
+          "typed": ""
+        },
+        {
+          "id": 100,
+          "text": "But one of the men who'd worked beside him in his library during the 1907 crisis,",
+          "spoken": "But one of the men who'd worked beside him in his library during the 1907 crisis,",
+          "hero": "Beat 100 (474s)",
+          "typed": ""
+        },
+        {
+          "id": 101,
+          "text": "a banker named Benjamin Strong, went on to become the first head of the New York Federal Reserve",
+          "spoken": "a banker named Benjamin Strong, went on to become the first head of the New York Federal Reserve",
+          "hero": "Beat 101 (478s)",
+          "typed": ""
+        },
+        {
+          "id": 102,
+          "text": "Bank. The system built to replace Morgan was designed by people who had watched him do the job.",
+          "spoken": "Bank. The system built to replace Morgan was designed by people who had watched him do the job.",
+          "hero": "Beat 102 (483s)",
+          "typed": ""
+        },
+        {
+          "id": 103,
+          "text": "So the next time you hear about the Fed cutting rates or stepping into common crisis,",
+          "spoken": "So the next time you hear about the Fed cutting rates or stepping into common crisis,",
+          "hero": "Beat 103 (488s)",
+          "typed": ""
+        },
+        {
+          "id": 104,
+          "text": "remember where it came from. It didn't come from a theory. It came from a terrifying week",
+          "spoken": "remember where it came from. It didn't come from a theory. It came from a terrifying week",
+          "hero": "Beat 104 (492s)",
+          "typed": ""
+        },
+        {
+          "id": 105,
+          "text": "in October 1907, when a country with the world's biggest economy realised its entire financial",
+          "spoken": "in October 1907, when a country with the world's biggest economy realised its entire financial",
+          "hero": "Beat 105 (497s)",
+          "typed": ""
+        },
+        {
+          "id": 106,
+          "text": "safety net was one 70-year-old man at the centre of it with a cigar and, according to the famous",
+          "spoken": "safety net was one 70-year-old man at the centre of it with a cigar and, according to the famous",
+          "hero": "Beat 106 (503s)",
+          "typed": ""
+        },
+        {
+          "id": 107,
+          "text": "story, a key. Today, the library where it happened is a museum. You can walk in, look up at the",
+          "spoken": "story, a key. Today, the library where it happened is a museum. You can walk in, look up at the",
+          "hero": "Beat 107 (509s)",
+          "typed": ""
+        },
+        {
+          "id": 108,
+          "text": "painted ceilings, and picture a room full of the richest men in America being told they couldn't",
+          "spoken": "painted ceilings, and picture a room full of the richest men in America being told they couldn't",
+          "hero": "Beat 108 (514s)",
+          "typed": ""
+        },
+        {
+          "id": 109,
+          "text": "leave. And whether you think Morgan was a hero, a power broker, or both, the lesson stands. When no",
+          "spoken": "leave. And whether you think Morgan was a hero, a power broker, or both, the lesson stands. When no",
+          "hero": "Beat 109 (519s)",
+          "typed": ""
+        },
+        {
+          "id": 110,
+          "text": "one is in charge of the system, someone ends up in charge anyway. The question is whether they",
+          "spoken": "one is in charge of the system, someone ends up in charge anyway. The question is whether they",
+          "hero": "Beat 110 (525s)",
+          "typed": ""
+        },
+        {
+          "id": 111,
+          "text": "were chosen by the public, or just happened to have the money. Here's my challenge for you. In",
+          "spoken": "were chosen by the public, or just happened to have the money. Here's my challenge for you. In",
+          "hero": "Beat 111 (530s)",
+          "typed": ""
+        },
+        {
+          "id": 112,
+          "text": "the comments, tell me, should one person ever have that much power over the economy, even if they use",
+          "spoken": "the comments, tell me, should one person ever have that much power over the economy, even if they use",
+          "hero": "Beat 112 (535s)",
+          "typed": ""
+        },
+        {
+          "id": 113,
+          "text": "it to save everyone? Hero, villain, or somewhere in between? I'll pin the best answer, and I'll",
+          "spoken": "it to save everyone? Hero, villain, or somewhere in between? I'll pin the best answer, and I'll",
+          "hero": "Beat 113 (541s)",
+          "typed": ""
+        },
+        {
+          "id": 114,
+          "text": "read the most interesting ones in the next video. And if you want another story about a moment when",
+          "spoken": "read the most interesting ones in the next video. And if you want another story about a moment when",
+          "hero": "Beat 114 (545s)",
+          "typed": ""
+        },
+        {
+          "id": 115,
+          "text": "the whole system teetered on the edge, subscribe. Because the next one will make you rethink how",
+          "spoken": "the whole system teetered on the edge, subscribe. Because the next one will make you rethink how",
+          "hero": "Beat 115 (549s)",
+          "typed": ""
+        },
+        {
+          "id": 116,
+          "text": "fragile things really are. Thanks for watching, and remember, if a billionaire locks the door,",
+          "spoken": "fragile things really are. Thanks for watching, and remember, if a billionaire locks the door,",
+          "hero": "Beat 116 (554s)",
+          "typed": ""
+        },
+        {
+          "id": 117,
+          "text": "read the fine print.",
+          "spoken": "read the fine print.",
+          "hero": "Beat 117 (559s)",
+          "typed": ""
+        }
+      ]
+    }
+  ]
+}
