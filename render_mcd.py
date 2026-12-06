@@ -584,9 +584,9 @@ def render_board_frame(t: float) -> np.ndarray:
     canvas = surface.getCanvas()
 
     if tmpl.startswith("S_"):
-        s_off = max(0.0, t - seg["start"])
+        s_off = max(0.0, t - seg["start"]) % 6.5
         raw = subprocess.run(
-            ["ffmpeg", "-v", "error", "-ss", f"{s_off:.2f}", "-i", str(CLIPS_DIR / args["clip"]),
+            ["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{s_off:.2f}", "-i", str(CLIPS_DIR / args["clip"]),
              "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
             capture_output=True, check=True,
         ).stdout
@@ -738,9 +738,9 @@ def main():
                     if cur_clip_proc is not None:
                         cur_clip_proc.stdout.close()
                         cur_clip_proc.wait()
-                    s_off = max(0.0, t - seg["start"])
+                    s_off = max(0.0, t - seg["start"]) % 6.5
                     cur_clip_proc = subprocess.Popen(
-                        ["ffmpeg", "-v", "error", "-ss", f"{s_off:.3f}", "-i", str(CLIPS_DIR / bargs["clip"]),
+                        ["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{s_off:.3f}", "-i", str(CLIPS_DIR / bargs["clip"]),
                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                         stdout=subprocess.PIPE,
                     )
