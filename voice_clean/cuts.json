@@ -1,0 +1,9 @@
+{
+  "sample_rate": 48000,
+  "input_samples": 36949056,
+  "output_samples": 36949056,
+  "input_duration": 769.772,
+  "output_duration": 769.772,
+  "crossfade_samples": 192,
+  "cuts": []
+}
