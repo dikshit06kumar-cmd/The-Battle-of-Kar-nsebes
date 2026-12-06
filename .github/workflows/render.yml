@@ -1,0 +1,81 @@
+name: Render TubeRise McDonalds 1080p
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: calc
+        run: |
+          python3 - << 'EOF'
+          import json, math, os
+          dur = json.load(open("timing.json"))["duration"]
+          total_frames = math.ceil(dur * 30)
+          n = 20
+          slices = [{"idx": f"{i:02d}", "f0": str(total_frames*i//n), "f1": str(total_frames*(i+1)//n)} for i in range(n)]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(slices) + "\n")
+          EOF
+
+  render_chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        slice: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libgl1 libglib2.0-0
+          pip install -q numpy opencv-python-headless pillow
+          mkdir -p out
+          python3 board_engine.py full ${{ matrix.slice.f0 }} ${{ matrix.slice.f1 }} out/part_${{ matrix.slice.idx }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tr-mcd-${{ matrix.slice.idx }}
+          path: out/part_${{ matrix.slice.idx }}.mp4
+          retention-days: 3
+
+  publish:
+    needs: render_chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tr-mcd-*
+          path: out/parts
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libgl1 libglib2.0-0
+          pip install -q numpy opencv-python-headless pillow
+          ls -1 out/parts/part_*.mp4 | sort | sed "s|^|file '$(pwd)/|" | sed "s|$|'|" > out/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i out/concat.txt -c copy out/board.mp4
+          python3 vintage_engine.py full
+          bash scripts/splice.sh out/board.mp4 vintage.mp4 12750 13260 out/spliced.mp4
+          bash scripts/mix_and_mux.sh out/spliced.mp4 voice_clean/voiceover-trimmed.wav bed.wav out/mcdonalds_tuberise_final.mp4
+          gh release create "v1.0-mcdonalds-tuberise-${{ github.run_number }}" \
+            out/mcdonalds_tuberise_final.mp4 \
+            --repo ${{ github.repository }} \
+            --title "How McDonald's Really Makes Money — TubeRise DocMaker" \
+            --notes "Built strictly with TubeRise-DocMaker (1080p 30fps evidence board, vintage 2D insert, sound_bed.py)."
